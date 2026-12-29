@@ -1,0 +1,20 @@
+timestamp,dataset,llm,init,split_seed,try,train_seed,status 
+Sat 10/31/2026 12:38:55.63,citeseer,llama_3.2_1B,orthogonal,42,1,142,collapsed
+Sat 10/31/2026 12:51:40.38,citeseer,llama_3.2_1B,orthogonal,42,2,242,collapsed
+Sat 10/31/2026 13:04:34.70,citeseer,llama_3.2_1B,orthogonal,42,3,342,collapsed
+Sat 10/31/2026 13:17:37.26,citeseer,llama_3.2_1B,orthogonal,44,1,144,collapsed
+Sat 10/31/2026 13:30:28.45,citeseer,llama_3.2_1B,orthogonal,44,2,244,collapsed
+Tue 11/03/2026  9:26:27.19,citeseer,llama_3.2_1B,orthogonal,42,4,442,collapsed
+Tue 11/03/2026  9:38:52.86,citeseer,llama_3.2_1B,orthogonal,42,5,542,collapsed
+Tue 11/03/2026  9:39:09.43,citeseer,llama_3.2_1B,orthogonal,42,6,642,collapsed
+Tue 11/03/2026  9:39:10.51,citeseer,llama_3.2_1B,orthogonal,42,7,742,collapsed
+Tue 11/03/2026  9:39:10.63,citeseer,llama_3.2_1B,orthogonal,42,8,842,collapsed
+Tue 11/03/2026  9:39:10.71,citeseer,llama_3.2_1B,orthogonal,42,9,942,collapsed
+Tue 11/03/2026  9:39:10.84,citeseer,llama_3.2_1B,orthogonal,44,4,444,collapsed
+Tue 11/03/2026  9:39:10.92,citeseer,llama_3.2_1B,orthogonal,44,5,544,collapsed
+Tue 11/03/2026  9:39:11.07,citeseer,llama_3.2_1B,orthogonal,44,6,644,collapsed
+Tue 11/03/2026  9:39:11.16,citeseer,llama_3.2_1B,orthogonal,44,7,744,collapsed
+Tue 11/03/2026  9:39:11.29,citeseer,llama_3.2_1B,orthogonal,44,8,844,collapsed
+Tue 11/03/2026  9:39:11.39,citeseer,llama_3.2_1B,orthogonal,44,9,944,collapsed
+Tue 11/03/2026 09:45:08,citeseer,llama_3.2_1B,orthogonal,42,recovered,342,fixed_best_val_checkpoint
+Tue 11/03/2026 09:45:08,citeseer,llama_3.2_1B,orthogonal,44,recovered,144,fixed_best_val_checkpoint

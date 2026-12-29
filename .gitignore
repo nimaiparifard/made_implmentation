@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+/artifacts/
+/datasets/
+/local_models/
+/made_research/results/diversity_regression_subsets.csv
+/made_research/results/diversity_regression_subsets_screened.csv

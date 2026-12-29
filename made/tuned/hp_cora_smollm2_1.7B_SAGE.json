@@ -1,0 +1,298 @@
+{
+ "best": {
+  "hidden_dim": 256,
+  "num_layers": 3,
+  "dropout": 0.7,
+  "lr": 0.001,
+  "weight_decay": 5e-05,
+  "batch_norm": 1,
+  "epochs": 200,
+  "early_stop": 30
+ },
+ "val": 90.61249999999998,
+ "trials": [
+  {
+   "params": {
+    "hidden_dim": 128,
+    "num_layers": 3,
+    "dropout": 0.0,
+    "lr": 0.01,
+    "weight_decay": 0.01,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 20
+   },
+   "val": 89.89875
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.005,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.565
+  },
+  {
+   "params": {
+    "hidden_dim": 512,
+    "num_layers": 3,
+    "dropout": 0.3,
+    "lr": 0.02,
+    "weight_decay": 0.0005,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 89.83
+  },
+  {
+   "params": {
+    "hidden_dim": 512,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 89.52875
+  },
+  {
+   "params": {
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 5e-05,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.05875
+  },
+  {
+   "params": {
+    "hidden_dim": 128,
+    "num_layers": 3,
+    "dropout": 0.1,
+    "lr": 0.005,
+    "weight_decay": 0.05,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 89.69125
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.0005,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.58874999999999
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "dropout": 0.7,
+    "lr": 0.02,
+    "weight_decay": 0.005,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.10625
+  },
+  {
+   "params": {
+    "hidden_dim": 512,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "lr": 0.005,
+    "weight_decay": 5e-05,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 89.55250000000001
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "dropout": 0.5,
+    "lr": 0.05,
+    "weight_decay": 0.005,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 82.08125000000001
+  },
+  {
+   "params": {
+    "hidden_dim": 512,
+    "num_layers": 2,
+    "dropout": 0.7,
+    "lr": 0.05,
+    "weight_decay": 0.0005,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 88.95125
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.08250000000001
+  },
+  {
+   "params": {
+    "hidden_dim": 512,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "lr": 0.01,
+    "weight_decay": 0.0005,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 89.48375
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "dropout": 0.3,
+    "lr": 0.005,
+    "weight_decay": 5e-05,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.31625000000001
+  },
+  {
+   "params": {
+    "hidden_dim": 256,
+    "num_layers": 3,
+    "dropout": 0.7,
+    "lr": 0.01,
+    "weight_decay": 0.005,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.3125
+  },
+  {
+   "params": {
+    "hidden_dim": 256,
+    "num_layers": 3,
+    "dropout": 0.3,
+    "lr": 0.05,
+    "weight_decay": 5e-05,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 86.25375
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 3,
+    "dropout": 0.1,
+    "lr": 0.05,
+    "weight_decay": 0.05,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 84.7325
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.105
+  },
+  {
+   "params": {
+    "hidden_dim": 256,
+    "num_layers": 3,
+    "dropout": 0.7,
+    "lr": 0.001,
+    "weight_decay": 5e-05,
+    "batch_norm": 1,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.61249999999998
+  },
+  {
+   "params": {
+    "hidden_dim": 128,
+    "num_layers": 3,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "weight_decay": 5e-05,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 90.10624999999999
+  },
+  {
+   "params": {
+    "hidden_dim": 64,
+    "num_layers": 2,
+    "dropout": 0.1,
+    "lr": 0.02,
+    "weight_decay": 0.0005,
+    "batch_norm": 0,
+    "epochs": 200,
+    "early_stop": 30
+   },
+   "val": 88.37625
+  }
+ ],
+ "seeds": [
+  42,
+  43,
+  44,
+  45
+ ],
+ "tune_inits": [
+  "pissa",
+  "gaussian"
+ ]
+}

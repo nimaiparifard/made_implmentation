@@ -1,0 +1,86 @@
+{
+ "pubmed": {
+  "stage1": {
+   "gaussian": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 78.9
+   },
+   "gmm": {
+    "m_per_class": 60,
+    "lam": 0.5,
+    "val": 78.80000000000001
+   },
+   "kmeans_gauss": {
+    "m_per_class": 20,
+    "lam": 1.0,
+    "val": 72.0
+   },
+   "agglo_gauss": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 70.9
+   },
+   "smote": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 79.4
+   },
+   "kde": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 76.9
+   }
+  },
+  "stage2": {
+   "best_generator": "smote",
+   "edge_rule": "cos",
+   "cos_thr": 0.7,
+   "ep_thr": 0.7,
+   "top_k": 5.0,
+   "val": 79.4
+  }
+ },
+ "wikics": {
+  "stage1": {
+   "gaussian": {
+    "m_per_class": 20,
+    "lam": 1.0,
+    "val": 84.37
+   },
+   "gmm": {
+    "m_per_class": 20,
+    "lam": 1.0,
+    "val": 84.37
+   },
+   "kmeans_gauss": {
+    "m_per_class": 20,
+    "lam": 1.0,
+    "val": 84.14500000000001
+   },
+   "agglo_gauss": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 84.285
+   },
+   "smote": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 84.595
+   },
+   "kde": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 84.2
+   }
+  },
+  "stage2": {
+   "best_generator": "smote",
+   "edge_rule": "noedge",
+   "cos_thr": 0.9,
+   "ep_thr": 0.7,
+   "top_k": 5.0,
+   "val": 85.02
+  }
+ }
+}

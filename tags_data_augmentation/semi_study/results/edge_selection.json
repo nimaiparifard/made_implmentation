@@ -1,0 +1,20 @@
+{
+ "cora": {
+  "cfg": "hybrid cos>0.9 ep>0.5 k=5",
+  "edge_rule": "hybrid",
+  "cos_thr": 0.9,
+  "ep_thr": 0.5,
+  "top_k": 5,
+  "val": 79.86666666666666,
+  "test": 83.88
+ },
+ "citeseer": {
+  "cfg": "hybrid cos>0.9 ep>0.7 k=10",
+  "edge_rule": "hybrid",
+  "cos_thr": 0.9,
+  "ep_thr": 0.7,
+  "top_k": 10,
+  "val": 75.0,
+  "test": 73.21333333333332
+ }
+}

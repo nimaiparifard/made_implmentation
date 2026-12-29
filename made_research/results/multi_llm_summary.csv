@@ -1,0 +1,97 @@
+proto,method,scope,comparison,mean_diff,wins,n_units,p
+semi,uniform,all,LLMdiv - D1(llama),-0.38199999999999945,6,18,0.8668495661902129
+semi,uniform,citeseer,LLMdiv - D1(llama),-0.06133333333333408,4,9,0.8464257618244305
+semi,uniform,cora,LLMdiv - D1(llama),-0.7026666666666649,2,9,0.8827187155270042
+semi,uniform,all,LLMdiv - mean D1 of the other LLMs,0.7285555555555558,16,18,0.17869297967114908
+semi,uniform,citeseer,LLMdiv - mean D1 of the other LLMs,1.0153333333333323,9,9,9.782738050200916e-05
+semi,uniform,cora,LLMdiv - mean D1 of the other LLMs,0.44177777777777927,7,9,0.6854452541200976
+semi,uniform,all,mixed - D1(llama),-1.0983333333333332,9,18,0.6135420353918112
+semi,uniform,citeseer,mixed - D1(llama),0.2733333333333342,6,9,0.38786537125162257
+semi,uniform,cora,mixed - D1(llama),-2.4700000000000006,3,9,0.5846396561041884
+semi,uniform,all,mixed - LLMdiv,-0.7163333333333336,13,18,0.3955166675979037
+semi,uniform,citeseer,mixed - LLMdiv,0.3346666666666683,9,9,0.0001015046703547386
+semi,uniform,cora,mixed - LLMdiv,-1.7673333333333356,4,9,0.30422459988247275
+semi,screened,all,LLMdiv - D1(llama),0.1296666666666692,10,18,0.4712835049963551
+semi,screened,citeseer,LLMdiv - D1(llama),0.06977777777778095,4,9,0.7874262054258099
+semi,screened,cora,LLMdiv - D1(llama),0.18955555555555748,6,9,0.48835249856975804
+semi,screened,all,LLMdiv - mean D1 of the other LLMs,0.9055000000000027,18,18,4.3556738896654575e-11
+semi,screened,citeseer,LLMdiv - mean D1 of the other LLMs,0.9461666666666702,9,9,2.5018459739028436e-05
+semi,screened,cora,LLMdiv - mean D1 of the other LLMs,0.8648333333333353,9,9,6.206667854617254e-07
+semi,screened,all,mixed - D1(llama),0.5261111111111119,13,18,0.004970959617311425
+semi,screened,citeseer,mixed - D1(llama),0.41555555555555657,6,9,0.10503742897377501
+semi,screened,cora,mixed - D1(llama),0.6366666666666672,7,9,0.02989604666137475
+semi,screened,all,mixed - LLMdiv,0.3964444444444426,17,18,2.2455256626110793e-06
+semi,screened,citeseer,mixed - LLMdiv,0.34577777777777563,9,9,3.3934798788800964e-05
+semi,screened,cora,mixed - LLMdiv,0.4471111111111096,8,9,0.0030114600844054966
+semi,learnable,all,LLMdiv - D1(llama),-0.07333333333333217,9,18,0.7363792509200578
+semi,learnable,citeseer,LLMdiv - D1(llama),-0.4571111111111116,2,9,0.055532544617559534
+semi,learnable,cora,LLMdiv - D1(llama),0.31044444444444724,7,9,0.389924423206348
+semi,learnable,all,LLMdiv - mean D1 of the other LLMs,0.8816666666666654,18,18,7.607575461852268e-09
+semi,learnable,citeseer,LLMdiv - mean D1 of the other LLMs,0.8512222222222208,9,9,0.00028998888649797895
+semi,learnable,cora,LLMdiv - mean D1 of the other LLMs,0.9121111111111099,9,9,1.8643732106634885e-05
+semi,learnable,all,mixed - D1(llama),0.2266666666666658,10,18,0.30394718121645625
+semi,learnable,citeseer,mixed - D1(llama),-0.07333333333333611,3,9,0.7860593968765033
+semi,learnable,cora,mixed - D1(llama),0.5266666666666677,7,9,0.1403594586432802
+semi,learnable,all,mixed - LLMdiv,0.29999999999999793,14,18,0.017072374669061474
+semi,learnable,citeseer,mixed - LLMdiv,0.3837777777777755,7,9,0.0965306927432361
+semi,learnable,cora,mixed - LLMdiv,0.21622222222222043,7,9,0.07769943082412913
+semi,best_single_val,all,LLMdiv - D1(llama),-0.17644444444444535,7,18,0.36215161963258435
+semi,best_single_val,citeseer,LLMdiv - D1(llama),-0.3997777777777777,2,9,0.01886340823753643
+semi,best_single_val,cora,LLMdiv - D1(llama),0.04688888888888698,5,9,0.8956097679393357
+semi,best_single_val,all,LLMdiv - mean D1 of the other LLMs,0.7943888888888869,16,18,0.000165383172740621
+semi,best_single_val,citeseer,LLMdiv - mean D1 of the other LLMs,0.5824444444444433,9,9,0.0009195958987483822
+semi,best_single_val,cora,LLMdiv - mean D1 of the other LLMs,1.0063333333333304,7,9,0.01056766213024458
+semi,best_single_val,all,mixed - D1(llama),0.2744444444444443,5,18,0.03293135821281611
+semi,best_single_val,citeseer,mixed - D1(llama),0.11666666666666635,1,9,0.34659350708733416
+semi,best_single_val,cora,mixed - D1(llama),0.4322222222222223,4,9,0.0615076046418736
+semi,best_single_val,all,mixed - LLMdiv,0.45088888888888967,14,18,0.0052596564303384824
+semi,best_single_val,citeseer,mixed - LLMdiv,0.516444444444444,8,9,0.005927212203297938
+semi,best_single_val,cora,mixed - LLMdiv,0.3853333333333353,6,9,0.16627157631455047
+sup,uniform,all,LLMdiv - D1(llama),-1.0634999999999977,2,8,0.302434338134406
+sup,uniform,citeseer,LLMdiv - D1(llama),-0.18850000000000122,1,4,0.5494326118535406
+sup,uniform,cora,LLMdiv - D1(llama),-1.9384999999999941,1,4,0.38618680806499694
+sup,uniform,all,LLMdiv - mean D1 of the other LLMs,0.5102500000000028,7,8,0.04954162276209622
+sup,uniform,citeseer,LLMdiv - mean D1 of the other LLMs,0.34212499999999935,3,4,0.17865223740477731
+sup,uniform,cora,LLMdiv - mean D1 of the other LLMs,0.6783750000000062,4,4,0.18747944097967403
+sup,uniform,all,mixed - D1(llama),-3.1262500000000006,4,8,0.36870475316712503
+sup,uniform,citeseer,mixed - D1(llama),0.11499999999999844,2,4,0.8446338996361595
+sup,uniform,cora,mixed - D1(llama),-6.3675,2,4,0.3988969957654414
+sup,uniform,all,mixed - LLMdiv,-2.062750000000003,4,8,0.4009001813528086
+sup,uniform,citeseer,mixed - LLMdiv,0.30349999999999966,2,4,0.48615420854158464
+sup,uniform,cora,mixed - LLMdiv,-4.429000000000006,2,4,0.404621091123995
+sup,screened,all,LLMdiv - D1(llama),-0.04299999999999926,3,8,0.7993320393085019
+sup,screened,citeseer,LLMdiv - D1(llama),-0.1495000000000033,1,4,0.6557223396807641
+sup,screened,cora,LLMdiv - D1(llama),0.06350000000000477,2,4,0.7110224782931788
+sup,screened,all,LLMdiv - mean D1 of the other LLMs,0.285437500000004,7,8,0.011970644197787289
+sup,screened,citeseer,LLMdiv - mean D1 of the other LLMs,0.31174999999999997,3,4,0.17784409368353954
+sup,screened,cora,LLMdiv - mean D1 of the other LLMs,0.25912500000000804,4,4,0.0065579677591482526
+sup,screened,all,mixed - D1(llama),0.20874999999999844,6,8,0.28083623899107596
+sup,screened,citeseer,mixed - D1(llama),0.23499999999999588,3,4,0.5276724565061605
+sup,screened,cora,mixed - D1(llama),0.182500000000001,3,4,0.4268405821678957
+sup,screened,all,mixed - LLMdiv,0.2517499999999977,7,8,0.061707351443913594
+sup,screened,citeseer,mixed - LLMdiv,0.3844999999999992,4,4,0.12100446285634914
+sup,screened,cora,mixed - LLMdiv,0.11899999999999622,3,4,0.4175452914104049
+sup,learnable,all,LLMdiv - D1(llama),0.1269999999999989,5,8,0.5720064767473202
+sup,learnable,citeseer,LLMdiv - D1(llama),-0.032500000000002416,2,4,0.9390578373407399
+sup,learnable,cora,LLMdiv - D1(llama),0.2865000000000002,3,4,0.2656643317028969
+sup,learnable,all,LLMdiv - mean D1 of the other LLMs,0.3932500000000019,7,8,0.023723977742508316
+sup,learnable,citeseer,LLMdiv - mean D1 of the other LLMs,0.604375000000001,4,4,0.003700676483454198
+sup,learnable,cora,LLMdiv - mean D1 of the other LLMs,0.18212500000000276,3,4,0.48318186529968565
+sup,learnable,all,mixed - D1(llama),0.24624999999999808,5,8,0.1801667806303053
+sup,learnable,citeseer,mixed - D1(llama),0.35249999999999915,3,4,0.26546679349762264
+sup,learnable,cora,mixed - D1(llama),0.13999999999999702,2,4,0.5877721005014007
+sup,learnable,all,mixed - LLMdiv,0.11924999999999919,6,8,0.6118025035661241
+sup,learnable,citeseer,mixed - LLMdiv,0.38500000000000156,3,4,0.2892946467323158
+sup,learnable,cora,mixed - LLMdiv,-0.14650000000000318,3,4,0.6722034865263057
+sup,best_single_val,all,LLMdiv - D1(llama),0.18024999999999736,5,8,0.3822008651040035
+sup,best_single_val,citeseer,LLMdiv - D1(llama),0.09399999999999764,2,4,0.7245789205948937
+sup,best_single_val,cora,LLMdiv - D1(llama),0.2664999999999971,3,4,0.4812978730327119
+sup,best_single_val,all,LLMdiv - mean D1 of the other LLMs,0.0021249999999959357,4,8,0.992331290203253
+sup,best_single_val,citeseer,LLMdiv - mean D1 of the other LLMs,0.22025000000000006,2,4,0.6188301869944624
+sup,best_single_val,cora,LLMdiv - mean D1 of the other LLMs,-0.21600000000000819,2,4,0.24185051177206984
+sup,best_single_val,all,mixed - D1(llama),0.26624999999999766,4,8,0.2069051570119308
+sup,best_single_val,citeseer,mixed - D1(llama),0.39249999999999474,2,4,0.27020109365034384
+sup,best_single_val,cora,mixed - D1(llama),0.14000000000000057,2,4,0.6459617610063679
+sup,best_single_val,all,mixed - LLMdiv,0.0860000000000003,5,8,0.7744549997222597
+sup,best_single_val,citeseer,mixed - LLMdiv,0.2984999999999971,3,4,0.5878614198576365
+sup,best_single_val,cora,mixed - LLMdiv,-0.1264999999999965,2,4,0.7344749383498155

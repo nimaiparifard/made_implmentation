@@ -1,0 +1,20 @@
+{
+ "cora": {
+  "cfg": "weight conf>=0.0 gamma=1.0 lambda=0.5",
+  "mode": "weight",
+  "conf_min": 0.0,
+  "gamma": 1.0,
+  "aug_lambda": 0.5,
+  "val": 82.60000000000001,
+  "test": 84.56
+ },
+ "citeseer": {
+  "cfg": "filter+consist conf>=0.0 gamma=1.0 lambda=0.25",
+  "mode": "filter+consist",
+  "conf_min": 0.0,
+  "gamma": 1.0,
+  "aug_lambda": 0.25,
+  "val": 76.2,
+  "test": 73.84666666666666
+ }
+}

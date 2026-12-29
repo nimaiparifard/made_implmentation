@@ -1,0 +1,19 @@
+kind,a,b,mean,wins,n,p,p_holm
+library vs size-matched homogeneous,library (all axes),D1 + 63 homogeneous,0.6500000000000004,8,8,0.007092045036495678,0.12056476562042652
+library vs D1,library (all axes),D1,0.7912499999999998,8,8,0.0005306601112876631,0.009551882003177935
+size-matched homogeneous vs D1,D1 + 63 homogeneous,D1,0.14124999999999943,4,8,0.3489949790016636,1.0
+"D1+encoder vs D1+25 homogeneous (axis effect, size-controlled)",D1 + encoder,D1 + 25 homogeneous,-0.037499999999999645,4,8,0.921234399075654,1.0
+library minus encoder vs library (drop one axis),library minus encoder,library (all axes),0.03999999999999915,3,8,0.851927602511829,1.0
+encoder alone vs D1,encoder alone,D1,-0.40125000000000277,5,8,0.47189976540946565,1.0
+"D1+view vs D1+10 homogeneous (axis effect, size-controlled)",D1 + view,D1 + 10 homogeneous,0.6112499999999965,5,8,0.09695147513236772,1.0
+library minus view vs library (drop one axis),library minus view,library (all axes),-0.5987500000000026,0,8,0.03037346249511399,0.4859753999218238
+view alone vs D1,view alone,D1,0.40750000000000064,4,8,0.2263180781700907,1.0
+"D1+propagation vs D1+10 homogeneous (axis effect, size-controlled)",D1 + propagation,D1 + 10 homogeneous,0.1599999999999948,4,8,0.6187615768686364,1.0
+library minus propagation vs library (drop one axis),library minus propagation,library (all axes),-0.07500000000000107,3,8,0.5021571609029349,1.0
+propagation alone vs D1,propagation alone,D1,0.24499999999999922,4,8,0.4917458764316377,1.0
+"D1+input vs D1+8 homogeneous (axis effect, size-controlled)",D1 + input,D1 + 8 homogeneous,0.7624999999999993,6,8,0.06258027855732795,0.9387041783599193
+library minus input vs library (drop one axis),library minus input,library (all axes),-0.14250000000000007,1,8,0.09601133464606183,1.0
+input alone vs D1,input alone,D1,0.06875000000000142,5,8,0.791680463953447,1.0
+"D1+objective vs D1+10 homogeneous (axis effect, size-controlled)",D1 + objective,D1 + 10 homogeneous,0.3349999999999955,4,8,0.24271018222307028,1.0
+library minus objective vs library (drop one axis),library minus objective,library (all axes),-0.09999999999999964,1,8,0.17585824185365262,1.0
+objective alone vs D1,objective alone,D1,0.10374999999999979,4,8,0.6757773012515542,1.0

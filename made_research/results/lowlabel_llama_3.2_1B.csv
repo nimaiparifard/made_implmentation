@@ -1,0 +1,113 @@
+dataset,llm,seed,pct,n_train,method,val,test,f1,cfg
+cora,llama_3.2_1B,42,2,54,D1 uniform,87.04,85.06,81.15,
+cora,llama_3.2_1B,42,2,54,library uniform (MAD-E),83.33,86.16,83.59,
+cora,llama_3.2_1B,42,2,54,D1 + Correct&Smooth,87.04,84.69,80.35,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,42,2,54,library + Correct&Smooth,87.04,84.32,80.64,"a1=0.5,a2=0.9,s=0.0"
+cora,llama_3.2_1B,42,2,54,GLIDE (graph+feature),94.44,86.9,85.13,"a=0.1,lam=0.0,kappa=4.0,topk3"
+cora,llama_3.2_1B,42,2,54,GLIDE graph-only,94.44,87.64,85.82,"a=0.1,lam=1.0,kappa=1.0,topk3"
+cora,llama_3.2_1B,42,2,54,KNORA-like feature-only,94.44,86.9,85.13,"a=0.1,lam=0.0,kappa=4.0,topk3"
+cora,llama_3.2_1B,43,2,54,D1 uniform,83.33,81.73,78.98,
+cora,llama_3.2_1B,43,2,54,library uniform (MAD-E),81.48,85.79,83.24,
+cora,llama_3.2_1B,43,2,54,D1 + Correct&Smooth,87.04,82.84,80.51,"a1=0.5,a2=0.7,s=0.0"
+cora,llama_3.2_1B,43,2,54,library + Correct&Smooth,87.04,84.69,82.65,"a1=0.5,a2=0.9,s=0.0"
+cora,llama_3.2_1B,43,2,54,GLIDE (graph+feature),90.74,85.98,83.62,"a=0.3,lam=0.5,kappa=0.25,soft30"
+cora,llama_3.2_1B,43,2,54,GLIDE graph-only,88.89,85.61,83.01,"a=0.1,lam=1.0,kappa=0.25,topk20"
+cora,llama_3.2_1B,43,2,54,KNORA-like feature-only,88.89,85.61,82.69,"a=0.1,lam=0.0,kappa=0.25,soft10"
+cora,llama_3.2_1B,44,2,54,D1 uniform,90.74,86.72,86.02,
+cora,llama_3.2_1B,44,2,54,library uniform (MAD-E),92.59,86.72,85.92,
+cora,llama_3.2_1B,44,2,54,D1 + Correct&Smooth,90.74,86.53,85.98,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,44,2,54,library + Correct&Smooth,92.59,86.16,85.16,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,44,2,54,GLIDE (graph+feature),94.44,87.82,86.71,"a=0.1,lam=1.0,kappa=0.25,topk3"
+cora,llama_3.2_1B,44,2,54,GLIDE graph-only,94.44,87.82,86.71,"a=0.1,lam=1.0,kappa=0.25,topk3"
+cora,llama_3.2_1B,44,2,54,KNORA-like feature-only,92.59,87.45,86.21,"a=0.1,lam=0.0,kappa=0.25,topk3"
+cora,llama_3.2_1B,45,2,54,D1 uniform,70.37,85.24,82.55,
+cora,llama_3.2_1B,45,2,54,library uniform (MAD-E),70.37,87.27,84.66,
+cora,llama_3.2_1B,45,2,54,D1 + Correct&Smooth,77.78,84.13,79.91,"a1=0.5,a2=0.9,s=0.0"
+cora,llama_3.2_1B,45,2,54,library + Correct&Smooth,74.07,87.64,85.14,"a1=0.5,a2=0.9,s=0.0"
+cora,llama_3.2_1B,45,2,54,GLIDE (graph+feature),81.48,87.08,85.13,"a=0.3,lam=1.0,kappa=0.25,topk8"
+cora,llama_3.2_1B,45,2,54,GLIDE graph-only,81.48,87.08,85.13,"a=0.3,lam=1.0,kappa=0.25,topk8"
+cora,llama_3.2_1B,45,2,54,KNORA-like feature-only,77.78,87.82,85.08,"a=0.1,lam=0.0,kappa=4.0,topk3"
+citeseer,llama_3.2_1B,42,2,64,D1 uniform,70.31,69.75,60.15,
+citeseer,llama_3.2_1B,42,2,64,library uniform (MAD-E),79.69,73.98,64.6,
+citeseer,llama_3.2_1B,42,2,64,D1 + Correct&Smooth,75.0,69.44,59.97,"a1=0.5,a2=0.5,s=0.0"
+citeseer,llama_3.2_1B,42,2,64,library + Correct&Smooth,79.69,74.29,64.81,"a1=0.5,a2=0.3,s=0.0"
+citeseer,llama_3.2_1B,42,2,64,GLIDE (graph+feature),79.69,74.76,66.55,"a=0.1,lam=0.0,kappa=0.25,topk20"
+citeseer,llama_3.2_1B,42,2,64,GLIDE graph-only,79.69,74.29,66.13,"a=0.1,lam=1.0,kappa=0.25,topk20"
+citeseer,llama_3.2_1B,42,2,64,KNORA-like feature-only,79.69,74.76,66.55,"a=0.1,lam=0.0,kappa=0.25,topk20"
+citeseer,llama_3.2_1B,43,2,64,D1 uniform,75.0,70.22,61.34,
+citeseer,llama_3.2_1B,43,2,64,library uniform (MAD-E),79.69,73.98,65.09,
+citeseer,llama_3.2_1B,43,2,64,D1 + Correct&Smooth,78.12,68.65,60.44,"a1=0.5,a2=0.9,s=0.0"
+citeseer,llama_3.2_1B,43,2,64,library + Correct&Smooth,79.69,73.82,64.95,"a1=0.5,a2=0.3,s=0.0"
+citeseer,llama_3.2_1B,43,2,64,GLIDE (graph+feature),85.94,74.61,66.77,"a=0.1,lam=0.5,kappa=4.0,topk3"
+citeseer,llama_3.2_1B,43,2,64,GLIDE graph-only,84.38,74.61,67.07,"a=0.1,lam=1.0,kappa=0.25,topk8"
+citeseer,llama_3.2_1B,43,2,64,KNORA-like feature-only,84.38,74.29,67.28,"a=0.1,lam=0.0,kappa=4.0,topk3"
+citeseer,llama_3.2_1B,44,2,64,D1 uniform,82.81,73.98,68.61,
+citeseer,llama_3.2_1B,44,2,64,library uniform (MAD-E),85.94,76.02,69.66,
+citeseer,llama_3.2_1B,44,2,64,D1 + Correct&Smooth,84.38,74.92,68.98,"a1=0.5,a2=0.7,s=0.0"
+citeseer,llama_3.2_1B,44,2,64,library + Correct&Smooth,84.38,76.33,70.27,"a1=0.5,a2=0.3,s=0.0"
+citeseer,llama_3.2_1B,44,2,64,GLIDE (graph+feature),87.5,75.08,69.74,"a=0.1,lam=0.5,kappa=4.0,topk3"
+citeseer,llama_3.2_1B,44,2,64,GLIDE graph-only,87.5,75.24,68.66,"a=0.1,lam=1.0,kappa=0.25,topk3"
+citeseer,llama_3.2_1B,44,2,64,KNORA-like feature-only,85.94,74.61,69.37,"a=0.1,lam=0.0,kappa=4.0,topk3"
+citeseer,llama_3.2_1B,45,2,64,D1 uniform,82.81,73.35,66.1,
+citeseer,llama_3.2_1B,45,2,64,library uniform (MAD-E),81.25,76.33,69.37,
+citeseer,llama_3.2_1B,45,2,64,D1 + Correct&Smooth,82.81,73.35,65.61,"a1=0.5,a2=0.3,s=0.0"
+citeseer,llama_3.2_1B,45,2,64,library + Correct&Smooth,81.25,76.33,69.36,"a1=0.5,a2=0.3,s=0.0"
+citeseer,llama_3.2_1B,45,2,64,GLIDE (graph+feature),82.81,76.49,68.28,"a=0.1,lam=0.0,kappa=4.0,topk20"
+citeseer,llama_3.2_1B,45,2,64,GLIDE graph-only,82.81,75.39,68.64,"a=0.1,lam=1.0,kappa=1.0,topk8"
+citeseer,llama_3.2_1B,45,2,64,KNORA-like feature-only,82.81,76.49,68.28,"a=0.1,lam=0.0,kappa=4.0,topk20"
+cora,llama_3.2_1B,42,5,135,D1 uniform,85.19,87.08,85.15,
+cora,llama_3.2_1B,42,5,135,library uniform (MAD-E),88.15,86.9,85.11,
+cora,llama_3.2_1B,42,5,135,D1 + Correct&Smooth,85.19,86.16,84.57,"a1=0.5,a2=0.9,s=0.0"
+cora,llama_3.2_1B,42,5,135,library + Correct&Smooth,88.89,87.45,85.62,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,42,5,135,GLIDE (graph+feature),89.63,87.45,85.72,"a=0.1,lam=0.5,kappa=0.25,topk8"
+cora,llama_3.2_1B,42,5,135,GLIDE graph-only,88.89,87.64,85.75,"a=0.1,lam=1.0,kappa=0.25,soft10"
+cora,llama_3.2_1B,42,5,135,KNORA-like feature-only,88.15,87.45,85.32,"a=0.1,lam=0.0,kappa=0.25,topk20"
+cora,llama_3.2_1B,43,5,135,D1 uniform,89.63,84.5,81.8,
+cora,llama_3.2_1B,43,5,135,library uniform (MAD-E),91.85,85.42,83.35,
+cora,llama_3.2_1B,43,5,135,D1 + Correct&Smooth,89.63,84.69,82.07,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,43,5,135,library + Correct&Smooth,91.85,85.79,83.92,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,43,5,135,GLIDE (graph+feature),95.56,86.16,83.78,"a=0.1,lam=0.0,kappa=4.0,topk8"
+cora,llama_3.2_1B,43,5,135,GLIDE graph-only,94.81,85.61,82.84,"a=0.1,lam=1.0,kappa=1.0,topk3"
+cora,llama_3.2_1B,43,5,135,KNORA-like feature-only,95.56,86.16,83.78,"a=0.1,lam=0.0,kappa=4.0,topk8"
+cora,llama_3.2_1B,44,5,135,D1 uniform,88.15,87.64,86.32,
+cora,llama_3.2_1B,44,5,135,library uniform (MAD-E),86.67,88.38,86.52,
+cora,llama_3.2_1B,44,5,135,D1 + Correct&Smooth,88.89,87.82,86.54,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,44,5,135,library + Correct&Smooth,88.89,86.35,84.41,"a1=0.5,a2=0.9,s=0.0"
+cora,llama_3.2_1B,44,5,135,GLIDE (graph+feature),91.11,88.01,86.92,"a=0.5,lam=1.0,kappa=4.0,topk3"
+cora,llama_3.2_1B,44,5,135,GLIDE graph-only,91.11,88.01,86.92,"a=0.5,lam=1.0,kappa=4.0,topk3"
+cora,llama_3.2_1B,44,5,135,KNORA-like feature-only,88.89,86.9,85.3,"a=0.1,lam=0.0,kappa=4.0,topk3"
+cora,llama_3.2_1B,45,5,135,D1 uniform,85.93,87.82,85.78,
+cora,llama_3.2_1B,45,5,135,library uniform (MAD-E),88.89,88.38,86.42,
+cora,llama_3.2_1B,45,5,135,D1 + Correct&Smooth,86.67,87.82,85.71,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,45,5,135,library + Correct&Smooth,88.89,88.38,86.42,"a1=0.5,a2=0.3,s=0.0"
+cora,llama_3.2_1B,45,5,135,GLIDE (graph+feature),91.11,88.38,86.72,"a=0.1,lam=0.0,kappa=4.0,topk20"
+cora,llama_3.2_1B,45,5,135,GLIDE graph-only,89.63,88.93,87.2,"a=0.1,lam=1.0,kappa=4.0,topk20"
+cora,llama_3.2_1B,45,5,135,KNORA-like feature-only,91.11,88.38,86.72,"a=0.1,lam=0.0,kappa=4.0,topk20"
+citeseer,llama_3.2_1B,42,5,159,D1 uniform,74.21,76.96,70.27,
+citeseer,llama_3.2_1B,42,5,159,library uniform (MAD-E),79.25,79.62,73.33,
+citeseer,llama_3.2_1B,42,5,159,D1 + Correct&Smooth,74.21,76.49,69.82,"a1=0.5,a2=0.5,s=0.0"
+citeseer,llama_3.2_1B,42,5,159,library + Correct&Smooth,78.62,79.0,72.02,"a1=0.5,a2=0.3,s=0.0"
+citeseer,llama_3.2_1B,42,5,159,GLIDE (graph+feature),79.87,79.62,74.09,"a=0.1,lam=0.5,kappa=4.0,topk20"
+citeseer,llama_3.2_1B,42,5,159,GLIDE graph-only,79.87,77.9,69.11,"a=0.1,lam=1.0,kappa=0.25,topk8"
+citeseer,llama_3.2_1B,42,5,159,KNORA-like feature-only,79.25,79.31,73.47,"a=0.1,lam=0.0,kappa=1.0,soft10"
+citeseer,llama_3.2_1B,43,5,159,D1 uniform,79.87,74.14,66.95,
+citeseer,llama_3.2_1B,43,5,159,library uniform (MAD-E),80.5,76.02,69.72,
+citeseer,llama_3.2_1B,43,5,159,D1 + Correct&Smooth,80.5,73.98,66.34,"a1=0.5,a2=0.5,s=0.0"
+citeseer,llama_3.2_1B,43,5,159,library + Correct&Smooth,81.76,75.39,69.17,"a1=0.8,a2=0.5,s=1.0"
+citeseer,llama_3.2_1B,43,5,159,GLIDE (graph+feature),81.76,76.33,68.84,"a=0.1,lam=1.0,kappa=0.25,soft30"
+citeseer,llama_3.2_1B,43,5,159,GLIDE graph-only,81.76,76.33,68.84,"a=0.1,lam=1.0,kappa=0.25,soft30"
+citeseer,llama_3.2_1B,43,5,159,KNORA-like feature-only,81.13,76.02,69.31,"a=0.1,lam=0.0,kappa=1.0,soft10"
+citeseer,llama_3.2_1B,44,5,159,D1 uniform,75.47,75.08,66.07,
+citeseer,llama_3.2_1B,44,5,159,library uniform (MAD-E),78.62,77.43,66.89,
+citeseer,llama_3.2_1B,44,5,159,D1 + Correct&Smooth,74.84,75.71,66.62,"a1=0.5,a2=0.3,s=0.0"
+citeseer,llama_3.2_1B,44,5,159,library + Correct&Smooth,78.62,76.8,66.36,"a1=0.5,a2=0.5,s=0.0"
+citeseer,llama_3.2_1B,44,5,159,GLIDE (graph+feature),79.87,77.74,67.23,"a=0.1,lam=0.0,kappa=0.25,soft10"
+citeseer,llama_3.2_1B,44,5,159,GLIDE graph-only,79.87,77.74,68.53,"a=0.3,lam=1.0,kappa=4.0,soft30"
+citeseer,llama_3.2_1B,44,5,159,KNORA-like feature-only,79.87,77.74,67.23,"a=0.1,lam=0.0,kappa=0.25,soft10"
+citeseer,llama_3.2_1B,45,5,159,D1 uniform,74.21,75.86,69.68,
+citeseer,llama_3.2_1B,45,5,159,library uniform (MAD-E),74.21,77.43,71.06,
+citeseer,llama_3.2_1B,45,5,159,D1 + Correct&Smooth,76.1,74.14,67.06,"a1=0.5,a2=0.9,s=0.0"
+citeseer,llama_3.2_1B,45,5,159,library + Correct&Smooth,74.84,75.71,69.55,"a1=0.5,a2=0.9,s=0.0"
+citeseer,llama_3.2_1B,45,5,159,GLIDE (graph+feature),78.62,75.71,70.13,"a=0.1,lam=0.0,kappa=1.0,topk3"
+citeseer,llama_3.2_1B,45,5,159,GLIDE graph-only,78.62,78.53,74.14,"a=0.1,lam=1.0,kappa=0.25,topk8"
+citeseer,llama_3.2_1B,45,5,159,KNORA-like feature-only,78.62,75.71,70.13,"a=0.1,lam=0.0,kappa=1.0,topk3"

@@ -1,0 +1,253 @@
+dataset,arm,variant,repeat,n_nodes,n_train,method,val,test,f1,generator,m_per_class,lam,edge_rule,n_syn,n_kept,n_total
+pubmed,base,none,0,19717,60,D1 uniform,79.2,76.77,76.53,base,0,1.0,cos,0,,
+pubmed,base,none,0,19717,60,D1 uniform (screened),79.2,76.77,76.53,base,0,1.0,cos,0,5.0,5.0
+pubmed,base,none,0,19717,60,D1 learnable,79.8,76.84,76.61,base,0,1.0,cos,0,,
+pubmed,base,none,0,19717,60,D2 uniform (S2+S4),75.8,73.48,73.13,base,0,1.0,cos,0,,
+pubmed,base,none,0,19717,60,D2 uniform (screened),75.4,75.88,76.26,base,0,1.0,cos,0,7.0,10.0
+pubmed,base,none,0,19717,60,D2 learnable (S2+S4),78.6,76.0,76.18,base,0,1.0,cos,0,,
+pubmed,base,none,0,19717,60,MAD-E uniform (68-member library),72.8,70.01,66.01,base,0,1.0,cos,0,,
+pubmed,base,none,0,19717,60,MAD-E (screened),78.4,76.68,76.85,base,0,1.0,cos,0,35.0,68.0
+pubmed,base,none,0,19717,60,mean single SAGE member,,75.904,,base,0,1.0,cos,0,,
+pubmed,base,none,1,19717,60,D1 uniform,76.8,75.78,75.81,base,0,1.0,cos,0,,
+pubmed,base,none,1,19717,60,D1 uniform (screened),76.8,75.78,75.81,base,0,1.0,cos,0,5.0,5.0
+pubmed,base,none,1,19717,60,D1 learnable,78.4,76.11,76.11,base,0,1.0,cos,0,,
+pubmed,base,none,1,19717,60,D2 uniform (S2+S4),75.8,76.84,77.18,base,0,1.0,cos,0,,
+pubmed,base,none,1,19717,60,D2 uniform (screened),75.6,76.74,77.08,base,0,1.0,cos,0,7.0,10.0
+pubmed,base,none,1,19717,60,D2 learnable (S2+S4),77.2,75.19,75.4,base,0,1.0,cos,0,,
+pubmed,base,none,1,19717,60,MAD-E uniform (68-member library),76.4,77.55,77.91,base,0,1.0,cos,0,,
+pubmed,base,none,1,19717,60,MAD-E (screened),76.4,77.5,77.79,base,0,1.0,cos,0,33.0,68.0
+pubmed,base,none,1,19717,60,mean single SAGE member,,75.14200000000001,,base,0,1.0,cos,0,,
+pubmed,syn,gaussian,0,19777,120,D1 uniform,78.6,76.29,76.16,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,0,19777,120,D1 uniform (screened),78.2,76.38,76.22,gaussian,20,0.5,cos,60,4.0,5.0
+pubmed,syn,gaussian,0,19777,120,D1 learnable,79.8,76.33,76.12,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,0,19777,120,D2 uniform (S2+S4),75.4,74.74,74.62,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,0,19777,120,D2 uniform (screened),76.6,76.92,76.78,gaussian,20,0.5,cos,60,3.0,10.0
+pubmed,syn,gaussian,0,19777,120,D2 learnable (S2+S4),79.4,77.48,77.46,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,0,19777,120,MAD-E uniform (68-member library),72.6,70.84,68.53,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,0,19777,120,MAD-E (screened),76.8,77.68,77.6,gaussian,20,0.5,cos,60,32.0,68.0
+pubmed,syn,gaussian,0,19777,120,mean single SAGE member,,74.804,,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,1,19777,120,D1 uniform,77.8,76.33,76.13,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,1,19777,120,D1 uniform (screened),77.8,76.33,76.13,gaussian,20,0.5,cos,60,5.0,5.0
+pubmed,syn,gaussian,1,19777,120,D1 learnable,78.8,77.82,77.49,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,1,19777,120,D2 uniform (S2+S4),74.4,75.23,75.58,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,1,19777,120,D2 uniform (screened),75.0,76.58,77.04,gaussian,20,0.5,cos,60,4.0,10.0
+pubmed,syn,gaussian,1,19777,120,D2 learnable (S2+S4),78.8,77.98,78.01,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,1,19777,120,MAD-E uniform (68-member library),76.0,76.26,76.68,gaussian,20,0.5,cos,60,,
+pubmed,syn,gaussian,1,19777,120,MAD-E (screened),77.8,78.04,78.06,gaussian,20,0.5,cos,60,22.0,68.0
+pubmed,syn,gaussian,1,19777,120,mean single SAGE member,,75.114,,gaussian,20,0.5,cos,60,,
+pubmed,syn,gmm,0,19897,240,D1 uniform,78.0,76.68,76.56,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,0,19897,240,D1 uniform (screened),78.0,76.68,76.56,gmm,60,0.5,cos,180,5.0,5.0
+pubmed,syn,gmm,0,19897,240,D1 learnable,79.2,75.79,75.99,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,0,19897,240,D2 uniform (S2+S4),73.6,72.73,72.65,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,0,19897,240,D2 uniform (screened),75.8,75.48,75.63,gmm,60,0.5,cos,180,3.0,10.0
+pubmed,syn,gmm,0,19897,240,D2 learnable (S2+S4),81.2,77.56,77.38,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,0,19897,240,MAD-E uniform (68-member library),71.6,67.72,63.99,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,0,19897,240,MAD-E (screened),79.2,77.66,77.69,gmm,60,0.5,cos,180,29.0,68.0
+pubmed,syn,gmm,0,19897,240,mean single SAGE member,,75.80799999999999,,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,1,19897,240,D1 uniform,78.0,74.75,74.37,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,1,19897,240,D1 uniform (screened),78.0,74.75,74.37,gmm,60,0.5,cos,180,5.0,5.0
+pubmed,syn,gmm,1,19897,240,D1 learnable,78.8,74.86,74.45,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,1,19897,240,D2 uniform (S2+S4),73.0,73.64,74.1,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,1,19897,240,D2 uniform (screened),73.0,73.64,74.09,gmm,60,0.5,cos,180,7.0,10.0
+pubmed,syn,gmm,1,19897,240,D2 learnable (S2+S4),77.4,75.18,75.42,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,1,19897,240,MAD-E uniform (68-member library),74.4,74.37,74.97,gmm,60,0.5,cos,180,,
+pubmed,syn,gmm,1,19897,240,MAD-E (screened),77.4,76.33,76.39,gmm,60,0.5,cos,180,25.0,68.0
+pubmed,syn,gmm,1,19897,240,mean single SAGE member,,74.042,,gmm,60,0.5,cos,180,,
+pubmed,syn,kmeans_gauss,0,19777,120,D1 uniform,71.0,67.58,68.76,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,0,19777,120,D1 uniform (screened),71.0,67.58,68.76,kmeans_gauss,20,1.0,cos,60,5.0,5.0
+pubmed,syn,kmeans_gauss,0,19777,120,D1 learnable,72.2,67.57,68.75,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,0,19777,120,D2 uniform (S2+S4),71.2,68.44,69.44,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,0,19777,120,D2 uniform (screened),71.4,69.21,70.25,kmeans_gauss,20,1.0,cos,60,8.0,10.0
+pubmed,syn,kmeans_gauss,0,19777,120,D2 learnable (S2+S4),73.4,69.72,70.91,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,0,19777,120,MAD-E uniform (68-member library),68.0,64.64,63.7,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,0,19777,120,MAD-E (screened),71.4,69.35,70.44,kmeans_gauss,20,1.0,cos,60,44.0,68.0
+pubmed,syn,kmeans_gauss,0,19777,120,mean single SAGE member,,67.226,,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,1,19777,120,D1 uniform,72.0,69.57,70.76,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,1,19777,120,D1 uniform (screened),72.0,69.57,70.76,kmeans_gauss,20,1.0,cos,60,5.0,5.0
+pubmed,syn,kmeans_gauss,1,19777,120,D1 learnable,73.2,70.23,71.32,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,1,19777,120,D2 uniform (S2+S4),71.6,70.89,71.98,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,1,19777,120,D2 uniform (screened),72.0,70.96,72.05,kmeans_gauss,20,1.0,cos,60,7.0,10.0
+pubmed,syn,kmeans_gauss,1,19777,120,D2 learnable (S2+S4),73.6,71.86,72.99,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,1,19777,120,MAD-E uniform (68-member library),71.6,71.22,72.45,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,kmeans_gauss,1,19777,120,MAD-E (screened),71.8,70.8,71.96,kmeans_gauss,20,1.0,cos,60,37.0,68.0
+pubmed,syn,kmeans_gauss,1,19777,120,mean single SAGE member,,68.428,,kmeans_gauss,20,1.0,cos,60,,
+pubmed,syn,agglo_gauss,0,19777,120,D1 uniform,71.2,69.11,70.17,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,0,19777,120,D1 uniform (screened),71.2,69.11,70.17,agglo_gauss,20,0.5,cos,60,5.0,5.0
+pubmed,syn,agglo_gauss,0,19777,120,D1 learnable,73.0,69.74,70.71,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,0,19777,120,D2 uniform (S2+S4),69.8,68.11,69.17,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,0,19777,120,D2 uniform (screened),69.8,68.86,69.9,agglo_gauss,20,0.5,cos,60,7.0,10.0
+pubmed,syn,agglo_gauss,0,19777,120,D2 learnable (S2+S4),73.8,70.51,71.61,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,0,19777,120,MAD-E uniform (68-member library),66.4,63.64,62.02,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,0,19777,120,MAD-E (screened),70.0,68.89,69.96,agglo_gauss,20,0.5,cos,60,40.0,68.0
+pubmed,syn,agglo_gauss,0,19777,120,mean single SAGE member,,68.558,,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,1,19777,120,D1 uniform,71.8,70.09,71.16,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,1,19777,120,D1 uniform (screened),71.8,70.09,71.16,agglo_gauss,20,0.5,cos,60,5.0,5.0
+pubmed,syn,agglo_gauss,1,19777,120,D1 learnable,73.6,69.82,70.88,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,1,19777,120,D2 uniform (S2+S4),72.0,70.73,72.02,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,1,19777,120,D2 uniform (screened),71.8,70.71,71.95,agglo_gauss,20,0.5,cos,60,7.0,10.0
+pubmed,syn,agglo_gauss,1,19777,120,D2 learnable (S2+S4),74.4,72.84,73.78,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,1,19777,120,MAD-E uniform (68-member library),72.4,71.4,72.8,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,agglo_gauss,1,19777,120,MAD-E (screened),71.8,70.93,72.2,agglo_gauss,20,0.5,cos,60,33.0,68.0
+pubmed,syn,agglo_gauss,1,19777,120,mean single SAGE member,,68.894,,agglo_gauss,20,0.5,cos,60,,
+pubmed,syn,smote,0,19777,120,D1 uniform,79.8,77.95,77.63,smote,20,0.5,cos,60,,
+pubmed,syn,smote,0,19777,120,D1 uniform (screened),79.8,77.95,77.63,smote,20,0.5,cos,60,5.0,5.0
+pubmed,syn,smote,0,19777,120,D1 learnable,80.6,78.33,78.05,smote,20,0.5,cos,60,,
+pubmed,syn,smote,0,19777,120,D2 uniform (S2+S4),74.8,75.73,75.45,smote,20,0.5,cos,60,,
+pubmed,syn,smote,0,19777,120,D2 uniform (screened),77.0,76.46,76.25,smote,20,0.5,cos,60,3.0,10.0
+pubmed,syn,smote,0,19777,120,D2 learnable (S2+S4),80.6,77.4,77.33,smote,20,0.5,cos,60,,
+pubmed,syn,smote,0,19777,120,MAD-E uniform (68-member library),74.4,72.54,70.3,smote,20,0.5,cos,60,,
+pubmed,syn,smote,0,19777,120,MAD-E (screened),77.8,77.53,77.35,smote,20,0.5,cos,60,27.0,68.0
+pubmed,syn,smote,0,19777,120,mean single SAGE member,,77.39399999999999,,smote,20,0.5,cos,60,,
+pubmed,syn,smote,1,19777,120,D1 uniform,79.0,76.43,76.38,smote,20,0.5,cos,60,,
+pubmed,syn,smote,1,19777,120,D1 uniform (screened),79.0,76.42,76.27,smote,20,0.5,cos,60,4.0,5.0
+pubmed,syn,smote,1,19777,120,D1 learnable,79.2,76.6,76.48,smote,20,0.5,cos,60,,
+pubmed,syn,smote,1,19777,120,D2 uniform (S2+S4),73.6,75.0,75.16,smote,20,0.5,cos,60,,
+pubmed,syn,smote,1,19777,120,D2 uniform (screened),74.2,75.37,75.59,smote,20,0.5,cos,60,5.0,10.0
+pubmed,syn,smote,1,19777,120,D2 learnable (S2+S4),79.0,76.84,77.07,smote,20,0.5,cos,60,,
+pubmed,syn,smote,1,19777,120,MAD-E uniform (68-member library),77.0,76.92,77.02,smote,20,0.5,cos,60,,
+pubmed,syn,smote,1,19777,120,MAD-E (screened),78.6,78.14,78.18,smote,20,0.5,cos,60,30.0,68.0
+pubmed,syn,smote,1,19777,120,mean single SAGE member,,74.966,,smote,20,0.5,cos,60,,
+pubmed,syn,kde,0,19777,120,D1 uniform,77.4,74.94,75.02,kde,20,0.5,cos,60,,
+pubmed,syn,kde,0,19777,120,D1 uniform (screened),77.4,74.94,75.02,kde,20,0.5,cos,60,5.0,5.0
+pubmed,syn,kde,0,19777,120,D1 learnable,78.0,75.09,75.19,kde,20,0.5,cos,60,,
+pubmed,syn,kde,0,19777,120,D2 uniform (S2+S4),72.2,71.52,71.5,kde,20,0.5,cos,60,,
+pubmed,syn,kde,0,19777,120,D2 uniform (screened),73.8,73.52,74.03,kde,20,0.5,cos,60,7.0,10.0
+pubmed,syn,kde,0,19777,120,D2 learnable (S2+S4),76.4,74.67,75.32,kde,20,0.5,cos,60,,
+pubmed,syn,kde,0,19777,120,MAD-E uniform (68-member library),70.8,67.95,65.3,kde,20,0.5,cos,60,,
+pubmed,syn,kde,0,19777,120,MAD-E (screened),73.8,74.02,74.52,kde,20,0.5,cos,60,39.0,68.0
+pubmed,syn,kde,0,19777,120,mean single SAGE member,,73.846,,kde,20,0.5,cos,60,,
+pubmed,syn,kde,1,19777,120,D1 uniform,76.2,76.19,75.91,kde,20,0.5,cos,60,,
+pubmed,syn,kde,1,19777,120,D1 uniform (screened),76.4,76.19,75.91,kde,20,0.5,cos,60,4.0,5.0
+pubmed,syn,kde,1,19777,120,D1 learnable,76.8,76.24,75.99,kde,20,0.5,cos,60,,
+pubmed,syn,kde,1,19777,120,D2 uniform (S2+S4),74.2,75.87,76.27,kde,20,0.5,cos,60,,
+pubmed,syn,kde,1,19777,120,D2 uniform (screened),74.4,75.82,76.22,kde,20,0.5,cos,60,8.0,10.0
+pubmed,syn,kde,1,19777,120,D2 learnable (S2+S4),76.8,77.47,77.8,kde,20,0.5,cos,60,,
+pubmed,syn,kde,1,19777,120,MAD-E uniform (68-member library),75.2,76.18,76.42,kde,20,0.5,cos,60,,
+pubmed,syn,kde,1,19777,120,MAD-E (screened),75.4,76.77,77.0,kde,20,0.5,cos,60,33.0,68.0
+pubmed,syn,kde,1,19777,120,mean single SAGE member,,71.96799999999999,,kde,20,0.5,cos,60,,
+wikics,base,none,0,11701,580,D1 uniform,84.85,81.97,80.05,base,0,1.0,noedge,0,,
+wikics,base,none,0,11701,580,D1 uniform (screened),84.85,81.97,80.05,base,0,1.0,noedge,0,5.0,5.0
+wikics,base,none,0,11701,580,D1 learnable,85.08,81.85,79.94,base,0,1.0,noedge,0,,
+wikics,base,none,0,11701,580,D2 uniform (S2+S4),85.13,83.53,82.02,base,0,1.0,noedge,0,,
+wikics,base,none,0,11701,580,D2 uniform (screened),85.19,83.5,82.0,base,0,1.0,noedge,0,8.0,10.0
+wikics,base,none,0,11701,580,D2 learnable (S2+S4),84.34,81.8,79.88,base,0,1.0,noedge,0,,
+wikics,base,none,0,11701,580,MAD-E uniform (68-member library),85.3,83.44,81.85,base,0,1.0,noedge,0,,
+wikics,base,none,0,11701,580,MAD-E (screened),85.25,83.51,81.94,base,0,1.0,noedge,0,58.0,68.0
+wikics,base,none,0,11701,580,mean single SAGE member,,81.264,,base,0,1.0,noedge,0,,
+wikics,base,none,1,11701,580,D1 uniform,84.91,82.06,80.12,base,0,1.0,noedge,0,,
+wikics,base,none,1,11701,580,D1 uniform (screened),84.91,82.06,80.12,base,0,1.0,noedge,0,5.0,5.0
+wikics,base,none,1,11701,580,D1 learnable,84.91,82.16,80.26,base,0,1.0,noedge,0,,
+wikics,base,none,1,11701,580,D2 uniform (S2+S4),85.36,83.5,81.83,base,0,1.0,noedge,0,,
+wikics,base,none,1,11701,580,D2 uniform (screened),85.19,83.53,81.82,base,0,1.0,noedge,0,8.0,10.0
+wikics,base,none,1,11701,580,D2 learnable (S2+S4),84.74,81.92,80.46,base,0,1.0,noedge,0,,
+wikics,base,none,1,11701,580,MAD-E uniform (68-member library),85.59,83.44,81.88,base,0,1.0,noedge,0,,
+wikics,base,none,1,11701,580,MAD-E (screened),85.7,83.53,81.97,base,0,1.0,noedge,0,58.0,68.0
+wikics,base,none,1,11701,580,mean single SAGE member,,81.46000000000001,,base,0,1.0,noedge,0,,
+wikics,syn,gaussian,0,11901,780,D1 uniform,85.02,82.26,80.62,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,0,11901,780,D1 uniform (screened),85.02,82.26,80.62,gaussian,20,1.0,noedge,200,5.0,5.0
+wikics,syn,gaussian,0,11901,780,D1 learnable,85.36,82.5,80.87,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,0,11901,780,D2 uniform (S2+S4),85.3,83.74,82.31,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,0,11901,780,D2 uniform (screened),85.19,83.75,82.28,gaussian,20,1.0,noedge,200,8.0,10.0
+wikics,syn,gaussian,0,11901,780,D2 learnable (S2+S4),85.36,82.71,80.67,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,0,11901,780,MAD-E uniform (68-member library),85.7,83.77,82.44,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,0,11901,780,MAD-E (screened),85.53,83.79,82.43,gaussian,20,1.0,noedge,200,58.0,68.0
+wikics,syn,gaussian,0,11901,780,mean single SAGE member,,81.498,,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,1,11901,780,D1 uniform,85.08,82.28,80.58,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,1,11901,780,D1 uniform (screened),85.08,82.28,80.58,gaussian,20,1.0,noedge,200,5.0,5.0
+wikics,syn,gaussian,1,11901,780,D1 learnable,85.25,82.4,80.79,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,1,11901,780,D2 uniform (S2+S4),86.04,83.55,82.18,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,1,11901,780,D2 uniform (screened),86.09,83.5,82.12,gaussian,20,1.0,noedge,200,8.0,10.0
+wikics,syn,gaussian,1,11901,780,D2 learnable (S2+S4),84.96,81.38,79.5,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,1,11901,780,MAD-E uniform (68-member library),86.09,83.6,82.24,gaussian,20,1.0,noedge,200,,
+wikics,syn,gaussian,1,11901,780,MAD-E (screened),86.04,83.63,82.26,gaussian,20,1.0,noedge,200,58.0,68.0
+wikics,syn,gaussian,1,11901,780,mean single SAGE member,,81.446,,gaussian,20,1.0,noedge,200,,
+wikics,syn,gmm,0,11901,780,D1 uniform,84.96,82.21,80.46,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,0,11901,780,D1 uniform (screened),84.96,82.21,80.46,gmm,20,1.0,noedge,200,5.0,5.0
+wikics,syn,gmm,0,11901,780,D1 learnable,85.36,82.2,80.36,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,0,11901,780,D2 uniform (S2+S4),85.3,83.79,82.42,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,0,11901,780,D2 uniform (screened),85.3,83.79,82.41,gmm,20,1.0,noedge,200,8.0,10.0
+wikics,syn,gmm,0,11901,780,D2 learnable (S2+S4),85.25,81.97,80.23,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,0,11901,780,MAD-E uniform (68-member library),85.47,83.68,82.31,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,0,11901,780,MAD-E (screened),85.36,83.58,82.2,gmm,20,1.0,noedge,200,58.0,68.0
+wikics,syn,gmm,0,11901,780,mean single SAGE member,,81.554,,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,1,11901,780,D1 uniform,84.96,82.45,80.69,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,1,11901,780,D1 uniform (screened),84.96,82.45,80.69,gmm,20,1.0,noedge,200,5.0,5.0
+wikics,syn,gmm,1,11901,780,D1 learnable,85.13,82.13,80.27,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,1,11901,780,D2 uniform (S2+S4),85.47,83.67,82.34,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,1,11901,780,D2 uniform (screened),85.47,83.72,82.36,gmm,20,1.0,noedge,200,8.0,10.0
+wikics,syn,gmm,1,11901,780,D2 learnable (S2+S4),85.36,82.79,81.39,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,1,11901,780,MAD-E uniform (68-member library),85.25,83.6,82.34,gmm,20,1.0,noedge,200,,
+wikics,syn,gmm,1,11901,780,MAD-E (screened),85.25,83.62,82.28,gmm,20,1.0,noedge,200,58.0,68.0
+wikics,syn,gmm,1,11901,780,mean single SAGE member,,81.52000000000001,,gmm,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,0,11901,780,D1 uniform,84.74,82.01,80.19,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,0,11901,780,D1 uniform (screened),84.74,82.01,80.19,kmeans_gauss,20,1.0,noedge,200,5.0,5.0
+wikics,syn,kmeans_gauss,0,11901,780,D1 learnable,85.25,81.82,79.78,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,0,11901,780,D2 uniform (S2+S4),84.96,83.74,82.26,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,0,11901,780,D2 uniform (screened),84.91,83.79,82.32,kmeans_gauss,20,1.0,noedge,200,8.0,10.0
+wikics,syn,kmeans_gauss,0,11901,780,D2 learnable (S2+S4),84.91,81.27,79.3,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,0,11901,780,MAD-E uniform (68-member library),85.47,83.65,82.2,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,0,11901,780,MAD-E (screened),85.42,83.68,82.25,kmeans_gauss,20,1.0,noedge,200,58.0,68.0
+wikics,syn,kmeans_gauss,0,11901,780,mean single SAGE member,,81.104,,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,1,11901,780,D1 uniform,84.45,82.62,80.9,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,1,11901,780,D1 uniform (screened),84.45,82.62,80.9,kmeans_gauss,20,1.0,noedge,200,5.0,5.0
+wikics,syn,kmeans_gauss,1,11901,780,D1 learnable,84.74,82.42,80.56,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,1,11901,780,D2 uniform (S2+S4),85.08,83.6,82.19,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,1,11901,780,D2 uniform (screened),85.19,83.55,82.13,kmeans_gauss,20,1.0,noedge,200,8.0,10.0
+wikics,syn,kmeans_gauss,1,11901,780,D2 learnable (S2+S4),83.83,82.23,80.95,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,1,11901,780,MAD-E uniform (68-member library),84.91,83.5,82.09,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,kmeans_gauss,1,11901,780,MAD-E (screened),85.02,83.55,82.1,kmeans_gauss,20,1.0,noedge,200,58.0,68.0
+wikics,syn,kmeans_gauss,1,11901,780,mean single SAGE member,,81.282,,kmeans_gauss,20,1.0,noedge,200,,
+wikics,syn,agglo_gauss,0,11901,780,D1 uniform,84.74,82.59,80.8,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,0,11901,780,D1 uniform (screened),84.74,82.59,80.8,agglo_gauss,20,0.5,noedge,200,5.0,5.0
+wikics,syn,agglo_gauss,0,11901,780,D1 learnable,85.13,82.64,80.87,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,0,11901,780,D2 uniform (S2+S4),85.08,83.58,82.27,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,0,11901,780,D2 uniform (screened),85.13,83.62,82.29,agglo_gauss,20,0.5,noedge,200,8.0,10.0
+wikics,syn,agglo_gauss,0,11901,780,D2 learnable (S2+S4),85.19,82.28,80.65,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,0,11901,780,MAD-E uniform (68-member library),84.96,83.74,82.43,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,0,11901,780,MAD-E (screened),84.96,83.7,82.39,agglo_gauss,20,0.5,noedge,200,58.0,68.0
+wikics,syn,agglo_gauss,0,11901,780,mean single SAGE member,,81.482,,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,1,11901,780,D1 uniform,84.91,82.76,81.07,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,1,11901,780,D1 uniform (screened),84.91,82.76,81.07,agglo_gauss,20,0.5,noedge,200,5.0,5.0
+wikics,syn,agglo_gauss,1,11901,780,D1 learnable,85.08,82.78,81.01,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,1,11901,780,D2 uniform (S2+S4),85.08,83.67,82.19,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,1,11901,780,D2 uniform (screened),84.96,83.65,82.21,agglo_gauss,20,0.5,noedge,200,8.0,10.0
+wikics,syn,agglo_gauss,1,11901,780,D2 learnable (S2+S4),84.85,81.92,80.09,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,1,11901,780,MAD-E uniform (68-member library),85.64,83.77,82.47,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,agglo_gauss,1,11901,780,MAD-E (screened),85.53,83.77,82.38,agglo_gauss,20,0.5,noedge,200,58.0,68.0
+wikics,syn,agglo_gauss,1,11901,780,mean single SAGE member,,81.474,,agglo_gauss,20,0.5,noedge,200,,
+wikics,syn,smote,0,11901,780,D1 uniform,84.96,82.25,80.57,smote,20,0.5,noedge,200,,
+wikics,syn,smote,0,11901,780,D1 uniform (screened),84.96,82.25,80.57,smote,20,0.5,noedge,200,5.0,5.0
+wikics,syn,smote,0,11901,780,D1 learnable,85.25,82.37,80.64,smote,20,0.5,noedge,200,,
+wikics,syn,smote,0,11901,780,D2 uniform (S2+S4),85.13,83.68,82.11,smote,20,0.5,noedge,200,,
+wikics,syn,smote,0,11901,780,D2 uniform (screened),85.19,83.7,82.11,smote,20,0.5,noedge,200,8.0,10.0
+wikics,syn,smote,0,11901,780,D2 learnable (S2+S4),84.91,81.82,79.86,smote,20,0.5,noedge,200,,
+wikics,syn,smote,0,11901,780,MAD-E uniform (68-member library),85.47,83.74,82.35,smote,20,0.5,noedge,200,,
+wikics,syn,smote,0,11901,780,MAD-E (screened),85.42,83.6,82.14,smote,20,0.5,noedge,200,58.0,68.0
+wikics,syn,smote,0,11901,780,mean single SAGE member,,81.54400000000001,,smote,20,0.5,noedge,200,,
+wikics,syn,smote,1,11901,780,D1 uniform,85.08,82.54,80.85,smote,20,0.5,noedge,200,,
+wikics,syn,smote,1,11901,780,D1 uniform (screened),85.08,82.54,80.85,smote,20,0.5,noedge,200,5.0,5.0
+wikics,syn,smote,1,11901,780,D1 learnable,85.25,82.42,80.84,smote,20,0.5,noedge,200,,
+wikics,syn,smote,1,11901,780,D2 uniform (S2+S4),85.7,83.53,82.03,smote,20,0.5,noedge,200,,
+wikics,syn,smote,1,11901,780,D2 uniform (screened),85.81,83.58,82.07,smote,20,0.5,noedge,200,8.0,10.0
+wikics,syn,smote,1,11901,780,D2 learnable (S2+S4),85.25,82.86,81.17,smote,20,0.5,noedge,200,,
+wikics,syn,smote,1,11901,780,MAD-E uniform (68-member library),85.92,83.68,82.34,smote,20,0.5,noedge,200,,
+wikics,syn,smote,1,11901,780,MAD-E (screened),86.04,83.65,82.3,smote,20,0.5,noedge,200,58.0,68.0
+wikics,syn,smote,1,11901,780,mean single SAGE member,,81.63,,smote,20,0.5,noedge,200,,
+wikics,syn,kde,0,11901,780,D1 uniform,84.68,81.87,80.37,kde,20,0.5,noedge,200,,
+wikics,syn,kde,0,11901,780,D1 uniform (screened),84.68,81.87,80.37,kde,20,0.5,noedge,200,5.0,5.0
+wikics,syn,kde,0,11901,780,D1 learnable,84.85,82.08,80.58,kde,20,0.5,noedge,200,,
+wikics,syn,kde,0,11901,780,D2 uniform (S2+S4),84.96,83.53,82.22,kde,20,0.5,noedge,200,,
+wikics,syn,kde,0,11901,780,D2 uniform (screened),84.91,83.56,82.21,kde,20,0.5,noedge,200,8.0,10.0
+wikics,syn,kde,0,11901,780,D2 learnable (S2+S4),84.85,82.14,80.32,kde,20,0.5,noedge,200,,
+wikics,syn,kde,0,11901,780,MAD-E uniform (68-member library),84.96,83.5,82.18,kde,20,0.5,noedge,200,,
+wikics,syn,kde,0,11901,780,MAD-E (screened),85.08,83.55,82.23,kde,20,0.5,noedge,200,58.0,68.0
+wikics,syn,kde,0,11901,780,mean single SAGE member,,81.41799999999999,,kde,20,0.5,noedge,200,,
+wikics,syn,kde,1,11901,780,D1 uniform,84.79,82.37,80.8,kde,20,0.5,noedge,200,,
+wikics,syn,kde,1,11901,780,D1 uniform (screened),84.79,82.37,80.8,kde,20,0.5,noedge,200,5.0,5.0
+wikics,syn,kde,1,11901,780,D1 learnable,85.42,82.4,80.92,kde,20,0.5,noedge,200,,
+wikics,syn,kde,1,11901,780,D2 uniform (S2+S4),85.64,83.65,82.44,kde,20,0.5,noedge,200,,
+wikics,syn,kde,1,11901,780,D2 uniform (screened),85.64,83.72,82.55,kde,20,0.5,noedge,200,8.0,10.0
+wikics,syn,kde,1,11901,780,D2 learnable (S2+S4),84.96,81.8,80.55,kde,20,0.5,noedge,200,,
+wikics,syn,kde,1,11901,780,MAD-E uniform (68-member library),85.75,83.63,82.42,kde,20,0.5,noedge,200,,
+wikics,syn,kde,1,11901,780,MAD-E (screened),85.7,83.65,82.4,kde,20,0.5,noedge,200,58.0,68.0
+wikics,syn,kde,1,11901,780,mean single SAGE member,,81.73599999999999,,kde,20,0.5,noedge,200,,

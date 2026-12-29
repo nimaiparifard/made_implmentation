@@ -1,0 +1,849 @@
+dataset,seed,pool,kind,axis,n,test,test_std,val,draws
+cora,42,D1,base,,5,89.2988920211792,0.0,88.56088519096375,1
+cora,42,encoder alone,alone,encoder,25,88.19188475608826,0.0,91.14391207695007,1
+cora,42,D1 + encoder,plus,encoder,30,88.376384973526,0.0,90.95941185951233,1
+cora,42,library minus encoder,minus,encoder,43,89.48339223861694,0.0,91.14391207695007,1
+cora,42,D1 + encoder (screened),plus_screened,encoder,23,89.11439180374146,0.0,88.376384973526,1
+cora,42,library minus encoder (screened),minus_screened,encoder,40,89.48339223861694,0.0,91.14391207695007,1
+cora,42,D1 + 25 homogeneous,plus_ctrl,encoder,30,89.4557186961174,0.14615382157294945,89.2988920211792,20
+cora,42,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,89.4557186961174,0.14615382157294945,89.2988920211792,20
+cora,42,view alone,alone,view,10,88.74538540840149,0.0,90.59040546417236,1
+cora,42,D1 + view,plus,view,15,89.11439180374146,0.0,90.95941185951233,1
+cora,42,library minus view,minus,view,58,88.92989158630371,0.0,90.77490568161011,1
+cora,42,D1 + view (screened),plus_screened,view,12,89.11439180374146,0.0,90.59040546417236,1
+cora,42,library minus view (screened),minus_screened,view,51,89.11439180374146,0.0,90.22140502929688,1
+cora,42,D1 + 10 homogeneous,plus_ctrl,view,15,89.43726867437363,0.23967470566535581,89.2988920211792,20
+cora,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,89.43726867437363,0.23967470566535581,89.2988920211792,20
+cora,42,propagation alone,alone,propagation,10,87.45387196540833,0.0,90.22140502929688,1
+cora,42,D1 + propagation,plus,propagation,15,88.56088519096375,0.0,90.40590524673462,1
+cora,42,library minus propagation,minus,propagation,58,89.48339223861694,0.0,91.32841229438782,1
+cora,42,D1 + propagation (screened),plus_screened,propagation,15,88.56088519096375,0.0,90.40590524673462,1
+cora,42,library minus propagation (screened),minus_screened,propagation,45,89.2988920211792,0.0,90.77490568161011,1
+cora,42,D1 + 10 homogeneous,plus_ctrl,propagation,15,89.2988920211792,0.2858288162842852,89.2988920211792,20
+cora,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,89.2988920211792,0.2858288162842852,89.2988920211792,20
+cora,42,input alone,alone,input,8,90.22140502929688,0.0,89.11439180374146,1
+cora,42,D1 + input,plus,input,13,89.66789841651917,0.0,89.2988920211792,1
+cora,42,library minus input,minus,input,60,88.92989158630371,0.0,91.51291251182556,1
+cora,42,D1 + input (screened),plus_screened,input,13,89.66789841651917,0.0,89.2988920211792,1
+cora,42,library minus input (screened),minus_screened,input,47,89.48339223861694,0.0,91.14391207695007,1
+cora,42,D1 + 8 homogeneous,plus_ctrl,input,13,89.31734263896942,0.23264705658040832,89.48339223861694,20
+cora,42,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,89.31734263896942,0.23264705658040832,89.48339223861694,20
+cora,42,objective alone,alone,objective,10,89.2988920211792,0.0,89.48339223861694,1
+cora,42,D1 + objective,plus,objective,15,89.2988920211792,0.0,89.48339223861694,1
+cora,42,library minus objective,minus,objective,58,89.11439180374146,0.0,91.51291251182556,1
+cora,42,D1 + objective (screened),plus_screened,objective,15,89.2988920211792,0.0,89.48339223861694,1
+cora,42,library minus objective (screened),minus_screened,objective,45,89.66789841651917,0.0,91.14391207695007,1
+cora,42,D1 + 10 homogeneous,plus_ctrl,objective,15,89.3634682893753,0.20441436147012715,89.2988920211792,20
+cora,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,89.3634682893753,0.20441436147012715,89.2988920211792,20
+cora,42,D1 + encoder:GAT,plus_sub,encoder:GAT,10,89.11439180374146,0.0,88.00737857818604,1
+cora,42,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,9,89.48339223861694,0.0,88.376384973526,1
+cora,42,D1 + encoder:GCN,plus_sub,encoder:GCN,10,89.85239863395691,0.0,89.11439180374146,1
+cora,42,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,89.85239863395691,0.0,89.11439180374146,1
+cora,42,D1 + encoder:GIN,plus_sub,encoder:GIN,10,88.92989158630371,0.0,88.92989158630371,1
+cora,42,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,9,88.74538540840149,0.0,89.66789841651917,1
+cora,42,D1 + encoder:MLP,plus_sub,encoder:MLP,10,87.82287836074829,0.0,88.19188475608826,1
+cora,42,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,5,89.2988920211792,0.0,88.56088519096375,1
+cora,42,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,90.22140502929688,0.0,88.92989158630371,1
+cora,42,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,90.22140502929688,0.0,88.92989158630371,1
+cora,42,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,88.74538540840149,0.0,88.00737857818604,1
+cora,42,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",23,89.11439180374146,0.0,88.376384973526,1
+cora,42,library (all axes),lib,,68,89.2988920211792,0.0,91.51291251182556,1
+cora,42,D1 + 63 homogeneous,lib_ctrl,,68,89.66789841651917,0.0,89.48339223861694,1
+cora,42,D1 (screened),base_screened,,5,89.2988920211792,0.0,88.56088519096375,1
+cora,42,library (screened),lib_screened,,55,89.66789841651917,0.0,90.95941185951233,1
+cora,42,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,89.66789841651917,0.0,89.48339223861694,1
+cora,43,D1,base,,5,86.53136491775513,0.0,92.98893213272095,1
+cora,43,encoder alone,alone,encoder,25,86.90037131309509,0.0,92.2509253025055,1
+cora,43,D1 + encoder,plus,encoder,30,86.71586513519287,0.0,92.80442595481873,1
+cora,43,library minus encoder,minus,encoder,43,88.19188475608826,0.0,92.80442595481873,1
+cora,43,D1 + encoder (screened),plus_screened,encoder,23,87.26937174797058,0.0,92.43542551994324,1
+cora,43,library minus encoder (screened),minus_screened,encoder,43,88.19188475608826,0.0,92.80442595481873,1
+cora,43,D1 + 25 homogeneous,plus_ctrl,encoder,30,86.83579474687576,0.14615400968063502,92.80442595481873,20
+cora,43,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,86.83579474687576,0.14615400968063502,92.80442595481873,20
+cora,43,view alone,alone,view,10,88.56088519096375,0.0,92.06641912460327,1
+cora,43,D1 + view,plus,view,15,88.376384973526,0.0,92.06641912460327,1
+cora,43,library minus view,minus,view,58,86.90037131309509,0.0,92.80442595481873,1
+cora,43,D1 + view (screened),plus_screened,view,15,88.376384973526,0.0,92.06641912460327,1
+cora,43,library minus view (screened),minus_screened,view,51,87.08487153053284,0.0,92.98893213272095,1
+cora,43,D1 + 10 homogeneous,plus_ctrl,view,15,86.73431813716888,0.23985280440929738,93.17343235015869,20
+cora,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,86.73431813716888,0.23985280440929738,93.17343235015869,20
+cora,43,propagation alone,alone,propagation,10,88.00737857818604,0.0,92.06641912460327,1
+cora,43,D1 + propagation,plus,propagation,15,87.82287836074829,0.0,92.61992573738098,1
+cora,43,library minus propagation,minus,propagation,58,87.63837814331055,0.0,92.80442595481873,1
+cora,43,D1 + propagation (screened),plus_screened,propagation,15,87.82287836074829,0.0,92.61992573738098,1
+cora,43,library minus propagation (screened),minus_screened,propagation,51,88.00737857818604,0.0,92.61992573738098,1
+cora,43,D1 + 10 homogeneous,plus_ctrl,propagation,15,86.8450191617012,0.18542276643801545,93.17343235015869,20
+cora,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,86.8450191617012,0.18542276643801545,93.17343235015869,20
+cora,43,input alone,alone,input,8,86.90037131309509,0.0,92.2509253025055,1
+cora,43,D1 + input,plus,input,13,86.71586513519287,0.0,92.61992573738098,1
+cora,43,library minus input,minus,input,60,87.82287836074829,0.0,92.80442595481873,1
+cora,43,D1 + input (screened),plus_screened,input,13,86.71586513519287,0.0,92.61992573738098,1
+cora,43,library minus input (screened),minus_screened,input,53,88.00737857818604,0.0,92.61992573738098,1
+cora,43,D1 + 8 homogeneous,plus_ctrl,input,13,86.71586751937866,0.2917229082777927,93.17343235015869,20
+cora,43,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,86.71586751937866,0.2917229082777927,93.17343235015869,20
+cora,43,objective alone,alone,objective,10,86.90037131309509,0.0,92.80442595481873,1
+cora,43,D1 + objective,plus,objective,15,86.53136491775513,0.0,92.80442595481873,1
+cora,43,library minus objective,minus,objective,58,87.82287836074829,0.0,92.80442595481873,1
+cora,43,D1 + objective (screened),plus_screened,objective,15,86.53136491775513,0.0,92.80442595481873,1
+cora,43,library minus objective (screened),minus_screened,objective,51,87.82287836074829,0.0,92.61992573738098,1
+cora,43,D1 + 10 homogeneous,plus_ctrl,objective,15,86.71586722135544,0.19350773377751207,93.17343235015869,20
+cora,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,86.71586722135544,0.19350773377751207,93.17343235015869,20
+cora,43,D1 + encoder:GAT,plus_sub,encoder:GAT,10,87.63837814331055,0.0,91.69741868972778,1
+cora,43,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,10,87.63837814331055,0.0,91.69741868972778,1
+cora,43,D1 + encoder:GCN,plus_sub,encoder:GCN,10,87.26937174797058,0.0,92.98893213272095,1
+cora,43,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,87.26937174797058,0.0,92.98893213272095,1
+cora,43,D1 + encoder:GIN,plus_sub,encoder:GIN,10,86.34686470031738,0.0,92.2509253025055,1
+cora,43,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,8,87.08487153053284,0.0,92.61992573738098,1
+cora,43,D1 + encoder:MLP,plus_sub,encoder:MLP,10,87.08487153053284,0.0,90.77490568161011,1
+cora,43,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,5,86.53136491775513,0.0,92.98893213272095,1
+cora,43,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,86.71586513519287,0.0,92.61992573738098,1
+cora,43,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,86.71586513519287,0.0,92.61992573738098,1
+cora,43,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,86.90037131309509,0.0,92.43542551994324,1
+cora,43,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",23,87.26937174797058,0.0,92.43542551994324,1
+cora,43,library (all axes),lib,,68,87.82287836074829,0.0,92.61992573738098,1
+cora,43,D1 + 63 homogeneous,lib_ctrl,,68,86.90037131309509,0.0,92.61992573738098,1
+cora,43,D1 (screened),base_screened,,5,86.53136491775513,0.0,92.98893213272095,1
+cora,43,library (screened),lib_screened,,61,87.82287836074829,0.0,92.61992573738098,1
+cora,43,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,86.90037131309509,0.0,92.61992573738098,1
+cora,44,D1,base,,5,89.48339223861694,0.0,91.51291251182556,1
+cora,44,encoder alone,alone,encoder,25,90.03689885139465,0.0,90.77490568161011,1
+cora,44,D1 + encoder,plus,encoder,30,90.22140502929688,0.0,90.95941185951233,1
+cora,44,library minus encoder,minus,encoder,43,89.85239863395691,0.0,92.2509253025055,1
+cora,44,D1 + encoder (screened),plus_screened,encoder,25,89.66789841651917,0.0,91.32841229438782,1
+cora,44,library minus encoder (screened),minus_screened,encoder,43,89.85239863395691,0.0,92.2509253025055,1
+cora,44,D1 + 25 homogeneous,plus_ctrl,encoder,30,89.38191801309586,0.20607264084931898,91.51291251182556,20
+cora,44,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,89.38191801309586,0.20607264084931898,91.51291251182556,20
+cora,44,view alone,alone,view,10,89.11439180374146,0.0,92.61992573738098,1
+cora,44,D1 + view,plus,view,15,89.2988920211792,0.0,92.43542551994324,1
+cora,44,library minus view,minus,view,58,90.03689885139465,0.0,91.51291251182556,1
+cora,44,D1 + view (screened),plus_screened,view,15,89.2988920211792,0.0,92.43542551994324,1
+cora,44,library minus view (screened),minus_screened,view,53,90.03689885139465,0.0,91.51291251182556,1
+cora,44,D1 + 10 homogeneous,plus_ctrl,view,15,89.37269330024719,0.24337507736694888,91.88191890716553,20
+cora,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,89.37269330024719,0.24337507736694888,91.88191890716553,20
+cora,44,propagation alone,alone,propagation,10,89.66789841651917,0.0,92.06641912460327,1
+cora,44,D1 + propagation,plus,propagation,15,89.85239863395691,0.0,91.51291251182556,1
+cora,44,library minus propagation,minus,propagation,58,89.85239863395691,0.0,92.43542551994324,1
+cora,44,D1 + propagation (screened),plus_screened,propagation,15,89.85239863395691,0.0,91.51291251182556,1
+cora,44,library minus propagation (screened),minus_screened,propagation,53,89.48339223861694,0.0,92.43542551994324,1
+cora,44,D1 + 10 homogeneous,plus_ctrl,propagation,15,89.48339492082596,0.24753523817432513,91.88191890716553,20
+cora,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,89.48339492082596,0.24753523817432513,91.88191890716553,20
+cora,44,input alone,alone,input,8,89.11439180374146,0.0,91.32841229438782,1
+cora,44,D1 + input,plus,input,13,89.85239863395691,0.0,91.69741868972778,1
+cora,44,library minus input,minus,input,60,90.03689885139465,0.0,92.2509253025055,1
+cora,44,D1 + input (screened),plus_screened,input,13,89.85239863395691,0.0,91.69741868972778,1
+cora,44,library minus input (screened),minus_screened,input,55,89.85239863395691,0.0,92.2509253025055,1
+cora,44,D1 + 8 homogeneous,plus_ctrl,input,13,89.41881865262985,0.3047079793974565,91.69741868972778,20
+cora,44,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,89.41881865262985,0.3047079793974565,91.69741868972778,20
+cora,44,objective alone,alone,objective,10,89.11439180374146,0.0,90.95941185951233,1
+cora,44,D1 + objective,plus,objective,15,89.48339223861694,0.0,91.32841229438782,1
+cora,44,library minus objective,minus,objective,58,90.22140502929688,0.0,92.2509253025055,1
+cora,44,D1 + objective (screened),plus_screened,objective,15,89.48339223861694,0.0,91.32841229438782,1
+cora,44,library minus objective (screened),minus_screened,objective,53,90.03689885139465,0.0,92.61992573738098,1
+cora,44,D1 + 10 homogeneous,plus_ctrl,objective,15,89.44649457931519,0.3065172214696304,91.88191890716553,20
+cora,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,89.44649457931519,0.3065172214696304,91.88191890716553,20
+cora,44,D1 + encoder:GAT,plus_sub,encoder:GAT,10,89.2988920211792,0.0,90.40590524673462,1
+cora,44,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,10,89.2988920211792,0.0,90.40590524673462,1
+cora,44,D1 + encoder:GCN,plus_sub,encoder:GCN,10,89.66789841651917,0.0,91.51291251182556,1
+cora,44,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,89.66789841651917,0.0,91.51291251182556,1
+cora,44,D1 + encoder:GIN,plus_sub,encoder:GIN,10,90.03689885139465,0.0,90.03689885139465,1
+cora,44,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,10,90.03689885139465,0.0,90.03689885139465,1
+cora,44,D1 + encoder:MLP,plus_sub,encoder:MLP,10,88.19188475608826,0.0,90.03689885139465,1
+cora,44,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,5,89.48339223861694,0.0,91.51291251182556,1
+cora,44,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,89.48339223861694,0.0,91.88191890716553,1
+cora,44,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,89.48339223861694,0.0,91.88191890716553,1
+cora,44,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,89.66789841651917,0.0,91.32841229438782,1
+cora,44,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",25,89.66789841651917,0.0,91.32841229438782,1
+cora,44,library (all axes),lib,,68,90.03689885139465,0.0,92.43542551994324,1
+cora,44,D1 + 63 homogeneous,lib_ctrl,,68,89.2988920211792,0.0,92.06641912460327,1
+cora,44,D1 (screened),base_screened,,5,89.48339223861694,0.0,91.51291251182556,1
+cora,44,library (screened),lib_screened,,63,89.66789841651917,0.0,92.06641912460327,1
+cora,44,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,89.2988920211792,0.0,92.06641912460327,1
+cora,45,D1,base,,5,90.40590524673462,0.0,90.95941185951233,1
+cora,45,encoder alone,alone,encoder,25,90.59040546417236,0.0,90.40590524673462,1
+cora,45,D1 + encoder,plus,encoder,30,90.77490568161011,0.0,90.40590524673462,1
+cora,45,library minus encoder,minus,encoder,43,90.95941185951233,0.0,90.59040546417236,1
+cora,45,D1 + encoder (screened),plus_screened,encoder,24,89.66789841651917,0.0,90.22140502929688,1
+cora,45,library minus encoder (screened),minus_screened,encoder,39,90.77490568161011,0.0,90.95941185951233,1
+cora,45,D1 + 25 homogeneous,plus_ctrl,encoder,30,90.830257833004,0.13176197196020165,90.95941185951233,20
+cora,45,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,90.830257833004,0.13176197196020165,90.95941185951233,20
+cora,45,view alone,alone,view,10,90.40590524673462,0.0,90.03689885139465,1
+cora,45,D1 + view,plus,view,15,90.59040546417236,0.0,90.03689885139465,1
+cora,45,library minus view,minus,view,58,90.95941185951233,0.0,91.14391207695007,1
+cora,45,D1 + view (screened),plus_screened,view,15,90.59040546417236,0.0,90.03689885139465,1
+cora,45,library minus view (screened),minus_screened,view,49,90.59040546417236,0.0,91.32841229438782,1
+cora,45,D1 + 10 homogeneous,plus_ctrl,view,15,90.65498143434525,0.20441391763388192,90.40590524673462,20
+cora,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,90.65498143434525,0.20441391763388192,90.40590524673462,20
+cora,45,propagation alone,alone,propagation,10,90.59040546417236,0.0,89.85239863395691,1
+cora,45,D1 + propagation,plus,propagation,15,90.40590524673462,0.0,89.48339223861694,1
+cora,45,library minus propagation,minus,propagation,58,90.95941185951233,0.0,90.59040546417236,1
+cora,45,D1 + propagation (screened),plus_screened,propagation,15,90.40590524673462,0.0,89.48339223861694,1
+cora,45,library minus propagation (screened),minus_screened,propagation,49,90.95941185951233,0.0,90.95941185951233,1
+cora,45,D1 + 10 homogeneous,plus_ctrl,propagation,15,90.86715906858444,0.1890589365939624,90.40590524673462,20
+cora,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,90.86715906858444,0.1890589365939624,90.40590524673462,20
+cora,45,input alone,alone,input,8,90.03689885139465,0.0,90.03689885139465,1
+cora,45,D1 + input,plus,input,13,90.40590524673462,0.0,90.40590524673462,1
+cora,45,library minus input,minus,input,60,91.32841229438782,0.0,90.59040546417236,1
+cora,45,D1 + input (screened),plus_screened,input,13,90.40590524673462,0.0,90.40590524673462,1
+cora,45,library minus input (screened),minus_screened,input,50,91.14391207695007,0.0,90.95941185951233,1
+cora,45,D1 + 8 homogeneous,plus_ctrl,input,13,90.64575612545013,0.2190829740190336,90.22140502929688,20
+cora,45,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,90.64575612545013,0.2190829740190336,90.22140502929688,20
+cora,45,objective alone,alone,objective,10,90.40590524673462,0.0,90.40590524673462,1
+cora,45,D1 + objective,plus,objective,15,90.95941185951233,0.0,90.22140502929688,1
+cora,45,library minus objective,minus,objective,58,91.14391207695007,0.0,90.59040546417236,1
+cora,45,D1 + objective (screened),plus_screened,objective,12,90.59040546417236,0.0,91.14391207695007,1
+cora,45,library minus objective (screened),minus_screened,objective,51,90.40590524673462,0.0,90.95941185951233,1
+cora,45,D1 + 10 homogeneous,plus_ctrl,objective,15,90.76568335294724,0.22197866387819093,90.40590524673462,20
+cora,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,90.76568335294724,0.22197866387819093,90.40590524673462,20
+cora,45,D1 + encoder:GAT,plus_sub,encoder:GAT,10,90.22140502929688,0.0,90.40590524673462,1
+cora,45,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,10,90.22140502929688,0.0,90.40590524673462,1
+cora,45,D1 + encoder:GCN,plus_sub,encoder:GCN,10,89.85239863395691,0.0,90.40590524673462,1
+cora,45,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,89.85239863395691,0.0,90.40590524673462,1
+cora,45,D1 + encoder:GIN,plus_sub,encoder:GIN,10,89.66789841651917,0.0,90.22140502929688,1
+cora,45,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,9,89.85239863395691,0.0,89.66789841651917,1
+cora,45,D1 + encoder:MLP,plus_sub,encoder:MLP,10,89.48339223861694,0.0,86.71586513519287,1
+cora,45,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,5,90.40590524673462,0.0,90.95941185951233,1
+cora,45,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,90.40590524673462,0.0,90.95941185951233,1
+cora,45,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,90.40590524673462,0.0,90.95941185951233,1
+cora,45,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,89.66789841651917,0.0,90.22140502929688,1
+cora,45,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",24,89.66789841651917,0.0,90.22140502929688,1
+cora,45,library (all axes),lib,,68,90.95941185951233,0.0,90.59040546417236,1
+cora,45,D1 + 63 homogeneous,lib_ctrl,,68,90.95941185951233,0.0,90.59040546417236,1
+cora,45,D1 (screened),base_screened,,5,90.40590524673462,0.0,90.95941185951233,1
+cora,45,library (screened),lib_screened,,58,90.95941185951233,0.0,90.95941185951233,1
+cora,45,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,90.95941185951233,0.0,90.59040546417236,1
+citeseer,42,D1,base,,5,80.72100281715393,0.0,77.2370457649231,1
+citeseer,42,encoder alone,alone,encoder,25,80.72100281715393,0.0,77.86499261856079,1
+citeseer,42,D1 + encoder,plus,encoder,30,81.03448152542114,0.0,77.55101919174194,1
+citeseer,42,library minus encoder,minus,encoder,43,81.97492361068726,0.0,77.55101919174194,1
+citeseer,42,D1 + encoder (screened),plus_screened,encoder,29,81.19122385978699,0.0,77.86499261856079,1
+citeseer,42,library minus encoder (screened),minus_screened,encoder,39,81.66144490242004,0.0,77.86499261856079,1
+citeseer,42,D1 + 25 homogeneous,plus_ctrl,encoder,30,80.61128497123718,0.40902805806300563,76.7660915851593,20
+citeseer,42,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,80.61128497123718,0.40902805806300563,76.7660915851593,20
+citeseer,42,view alone,alone,view,10,81.19122385978699,0.0,77.70800590515137,1
+citeseer,42,D1 + view,plus,view,15,81.5047025680542,0.0,77.86499261856079,1
+citeseer,42,library minus view,minus,view,58,81.19122385978699,0.0,77.55101919174194,1
+citeseer,42,D1 + view (screened),plus_screened,view,15,81.5047025680542,0.0,77.86499261856079,1
+citeseer,42,library minus view (screened),minus_screened,view,53,81.03448152542114,0.0,77.70800590515137,1
+citeseer,42,D1 + 10 homogeneous,plus_ctrl,view,15,80.66614359617233,0.2859162347084583,77.39403247833252,20
+citeseer,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,80.66614359617233,0.2859162347084583,77.39403247833252,20
+citeseer,42,propagation alone,alone,propagation,10,79.93730306625366,0.0,78.64992022514343,1
+citeseer,42,D1 + propagation,plus,propagation,15,81.03448152542114,0.0,77.70800590515137,1
+citeseer,42,library minus propagation,minus,propagation,58,81.5047025680542,0.0,77.55101919174194,1
+citeseer,42,D1 + propagation (screened),plus_screened,propagation,15,81.03448152542114,0.0,77.70800590515137,1
+citeseer,42,library minus propagation (screened),minus_screened,propagation,53,81.34796023368835,0.0,77.39403247833252,1
+citeseer,42,D1 + 10 homogeneous,plus_ctrl,propagation,15,80.37617594003677,0.3594783812870879,77.39403247833252,20
+citeseer,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,80.37617594003677,0.3594783812870879,77.39403247833252,20
+citeseer,42,input alone,alone,input,8,80.40752410888672,0.0,76.7660915851593,1
+citeseer,42,D1 + input,plus,input,13,80.25078177452087,0.0,77.2370457649231,1
+citeseer,42,library minus input,minus,input,60,81.34796023368835,0.0,77.39403247833252,1
+citeseer,42,D1 + input (screened),plus_screened,input,9,80.25078177452087,0.0,76.92307829856873,1
+citeseer,42,library minus input (screened),minus_screened,input,59,81.5047025680542,0.0,77.39403247833252,1
+citeseer,42,D1 + 8 homogeneous,plus_ctrl,input,13,80.47805607318878,0.41313675230062197,77.39403247833252,20
+citeseer,42,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,80.47805607318878,0.41313675230062197,77.39403247833252,20
+citeseer,42,objective alone,alone,objective,10,80.25078177452087,0.0,77.39403247833252,1
+citeseer,42,D1 + objective,plus,objective,15,80.40752410888672,0.0,77.2370457649231,1
+citeseer,42,library minus objective,minus,objective,58,81.34796023368835,0.0,77.2370457649231,1
+citeseer,42,D1 + objective (screened),plus_screened,objective,15,80.40752410888672,0.0,77.2370457649231,1
+citeseer,42,library minus objective (screened),minus_screened,objective,53,81.5047025680542,0.0,77.39403247833252,1
+citeseer,42,D1 + 10 homogeneous,plus_ctrl,objective,15,80.76802492141724,0.23822431147962816,77.39403247833252,20
+citeseer,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,80.76802492141724,0.23822431147962816,77.39403247833252,20
+citeseer,42,D1 + encoder:GAT,plus_sub,encoder:GAT,10,79.93730306625366,0.0,77.08006501197815,1
+citeseer,42,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,10,79.93730306625366,0.0,77.08006501197815,1
+citeseer,42,D1 + encoder:GCN,plus_sub,encoder:GCN,10,80.0940454006195,0.0,77.86499261856079,1
+citeseer,42,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,80.0940454006195,0.0,77.86499261856079,1
+citeseer,42,D1 + encoder:GIN,plus_sub,encoder:GIN,10,78.84012460708618,0.0,76.92307829856873,1
+citeseer,42,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,10,78.84012460708618,0.0,76.92307829856873,1
+citeseer,42,D1 + encoder:MLP,plus_sub,encoder:MLP,10,80.0940454006195,0.0,76.7660915851593,1
+citeseer,42,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,10,80.0940454006195,0.0,76.7660915851593,1
+citeseer,42,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,81.19122385978699,0.0,76.60910487174988,1
+citeseer,42,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,81.19122385978699,0.0,76.60910487174988,1
+citeseer,42,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,79.1536033153534,0.0,77.55101919174194,1
+citeseer,42,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",24,79.31034564971924,0.0,77.55101919174194,1
+citeseer,42,library (all axes),lib,,68,81.19122385978699,0.0,77.39403247833252,1
+citeseer,42,D1 + 63 homogeneous,lib_ctrl,,68,80.40752410888672,0.0,77.2370457649231,1
+citeseer,42,D1 (screened),base_screened,,5,80.72100281715393,0.0,77.2370457649231,1
+citeseer,42,library (screened),lib_screened,,63,81.19122385978699,0.0,77.39403247833252,1
+citeseer,42,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,80.40752410888672,0.0,77.2370457649231,1
+citeseer,43,D1,base,,5,77.58620977401733,0.0,79.1208803653717,1
+citeseer,43,encoder alone,alone,encoder,25,78.36990356445312,0.0,80.2197813987732,1
+citeseer,43,D1 + encoder,plus,encoder,30,78.21316719055176,0.0,80.37676811218262,1
+citeseer,43,library minus encoder,minus,encoder,43,78.52664589881897,0.0,80.84772229194641,1
+citeseer,43,D1 + encoder (screened),plus_screened,encoder,23,78.36990356445312,0.0,80.84772229194641,1
+citeseer,43,library minus encoder (screened),minus_screened,encoder,38,78.36990356445312,0.0,80.69073557853699,1
+citeseer,43,D1 + 25 homogeneous,plus_ctrl,encoder,30,77.46865183115005,0.2798373682735385,78.96389365196228,20
+citeseer,43,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,77.46865183115005,0.2798373682735385,78.96389365196228,20
+citeseer,43,view alone,alone,view,10,78.21316719055176,0.0,81.00470900535583,1
+citeseer,43,D1 + view,plus,view,15,78.36990356445312,0.0,80.69073557853699,1
+citeseer,43,library minus view,minus,view,58,78.05642485618591,0.0,79.74882125854492,1
+citeseer,43,D1 + view (screened),plus_screened,view,15,78.36990356445312,0.0,80.69073557853699,1
+citeseer,43,library minus view (screened),minus_screened,view,46,78.52664589881897,0.0,80.53375482559204,1
+citeseer,43,D1 + 10 homogeneous,plus_ctrl,view,15,77.50000089406967,0.3822493175447554,79.1208803653717,20
+citeseer,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,77.50000089406967,0.3822493175447554,79.1208803653717,20
+citeseer,43,propagation alone,alone,propagation,10,78.99686694145203,0.0,80.2197813987732,1
+citeseer,43,D1 + propagation,plus,propagation,15,78.68338823318481,0.0,79.74882125854492,1
+citeseer,43,library minus propagation,minus,propagation,58,78.52664589881897,0.0,80.53375482559204,1
+citeseer,43,D1 + propagation (screened),plus_screened,propagation,15,78.68338823318481,0.0,79.74882125854492,1
+citeseer,43,library minus propagation (screened),minus_screened,propagation,46,78.21316719055176,0.0,81.00470900535583,1
+citeseer,43,D1 + 10 homogeneous,plus_ctrl,propagation,15,77.39028245210648,0.3129897644526644,79.1208803653717,20
+citeseer,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,77.39028245210648,0.3129897644526644,79.1208803653717,20
+citeseer,43,input alone,alone,input,8,77.89968848228455,0.0,78.96389365196228,1
+citeseer,43,D1 + input,plus,input,13,78.21316719055176,0.0,78.80690693855286,1
+citeseer,43,library minus input,minus,input,60,78.52664589881897,0.0,80.53375482559204,1
+citeseer,43,D1 + input (screened),plus_screened,input,8,78.21316719055176,0.0,78.64992022514343,1
+citeseer,43,library minus input (screened),minus_screened,input,53,78.36990356445312,0.0,81.00470900535583,1
+citeseer,43,D1 + 8 homogeneous,plus_ctrl,input,13,77.31191277503967,0.4288916461205726,78.96389365196228,20
+citeseer,43,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,77.31191277503967,0.4288916461205726,78.96389365196228,20
+citeseer,43,objective alone,alone,objective,10,77.58620977401733,0.0,79.43485379219055,1
+citeseer,43,D1 + objective,plus,objective,15,76.95924639701843,0.0,79.1208803653717,1
+citeseer,43,library minus objective,minus,objective,58,78.36990356445312,0.0,80.53375482559204,1
+citeseer,43,D1 + objective (screened),plus_screened,objective,15,76.95924639701843,0.0,79.1208803653717,1
+citeseer,43,library minus objective (screened),minus_screened,objective,46,78.99686694145203,0.0,81.16169571876526,1
+citeseer,43,D1 + 10 homogeneous,plus_ctrl,objective,15,77.50783711671829,0.33064301870637824,79.1208803653717,20
+citeseer,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,77.50783711671829,0.33064301870637824,79.1208803653717,20
+citeseer,43,D1 + encoder:GAT,plus_sub,encoder:GAT,10,77.11598873138428,0.0,80.2197813987732,1
+citeseer,43,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,9,77.42946743965149,0.0,79.5918345451355,1
+citeseer,43,D1 + encoder:GCN,plus_sub,encoder:GCN,10,77.58620977401733,0.0,79.27786707878113,1
+citeseer,43,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,77.58620977401733,0.0,79.27786707878113,1
+citeseer,43,D1 + encoder:GIN,plus_sub,encoder:GIN,10,76.48902535438538,0.0,78.96389365196228,1
+citeseer,43,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,9,76.80251002311707,0.0,79.1208803653717,1
+citeseer,43,D1 + encoder:MLP,plus_sub,encoder:MLP,10,78.52664589881897,0.0,79.5918345451355,1
+citeseer,43,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,10,78.52664589881897,0.0,79.5918345451355,1
+citeseer,43,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,78.05642485618591,0.0,78.96389365196228,1
+citeseer,43,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,78.05642485618591,0.0,78.96389365196228,1
+citeseer,43,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,77.27272510528564,0.0,79.27786707878113,1
+citeseer,43,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",19,78.05642485618591,0.0,80.06279468536377,1
+citeseer,43,library (all axes),lib,,68,78.36990356445312,0.0,80.53375482559204,1
+citeseer,43,D1 + 63 homogeneous,lib_ctrl,,68,77.58620977401733,0.0,78.96389365196228,1
+citeseer,43,D1 (screened),base_screened,,5,77.58620977401733,0.0,79.1208803653717,1
+citeseer,43,library (screened),lib_screened,,56,78.36990356445312,0.0,81.00470900535583,1
+citeseer,43,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,77.58620977401733,0.0,78.96389365196228,1
+citeseer,44,D1,base,,5,77.58620977401733,0.0,80.37676811218262,1
+citeseer,44,encoder alone,alone,encoder,25,77.58620977401733,0.0,79.5918345451355,1
+citeseer,44,D1 + encoder,plus,encoder,30,78.05642485618591,0.0,80.06279468536377,1
+citeseer,44,library minus encoder,minus,encoder,43,78.99686694145203,0.0,80.37676811218262,1
+citeseer,44,D1 + encoder (screened),plus_screened,encoder,29,78.21316719055176,0.0,80.06279468536377,1
+citeseer,44,library minus encoder (screened),minus_screened,encoder,38,78.84012460708618,0.0,80.06279468536377,1
+citeseer,44,D1 + 25 homogeneous,plus_ctrl,encoder,30,78.10344845056534,0.16513521304041368,79.90580797195435,20
+citeseer,44,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,78.10344845056534,0.16513521304041368,79.90580797195435,20
+citeseer,44,view alone,alone,view,10,78.52664589881897,0.0,79.27786707878113,1
+citeseer,44,D1 + view,plus,view,15,78.52664589881897,0.0,79.43485379219055,1
+citeseer,44,library minus view,minus,view,58,78.05642485618591,0.0,80.2197813987732,1
+citeseer,44,D1 + view (screened),plus_screened,view,15,78.52664589881897,0.0,79.43485379219055,1
+citeseer,44,library minus view (screened),minus_screened,view,50,78.21316719055176,0.0,80.2197813987732,1
+citeseer,44,D1 + 10 homogeneous,plus_ctrl,view,15,78.12695950269699,0.2550325379549836,79.43485379219055,20
+citeseer,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,78.12695950269699,0.2550325379549836,79.43485379219055,20
+citeseer,44,propagation alone,alone,propagation,10,78.52664589881897,0.0,80.2197813987732,1
+citeseer,44,D1 + propagation,plus,propagation,15,78.21316719055176,0.0,79.90580797195435,1
+citeseer,44,library minus propagation,minus,propagation,58,78.84012460708618,0.0,80.37676811218262,1
+citeseer,44,D1 + propagation (screened),plus_screened,propagation,15,78.21316719055176,0.0,79.90580797195435,1
+citeseer,44,library minus propagation (screened),minus_screened,propagation,52,78.84012460708618,0.0,80.37676811218262,1
+citeseer,44,D1 + 10 homogeneous,plus_ctrl,propagation,15,78.05642634630203,0.25273516894940884,79.43485379219055,20
+citeseer,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,78.05642634630203,0.25273516894940884,79.43485379219055,20
+citeseer,44,input alone,alone,input,8,78.52664589881897,0.0,78.64992022514343,1
+citeseer,44,D1 + input,plus,input,13,78.36990356445312,0.0,79.43485379219055,1
+citeseer,44,library minus input,minus,input,60,78.84012460708618,0.0,80.06279468536377,1
+citeseer,44,D1 + input (screened),plus_screened,input,8,78.05642485618591,0.0,79.74882125854492,1
+citeseer,44,library minus input (screened),minus_screened,input,57,78.84012460708618,0.0,80.2197813987732,1
+citeseer,44,D1 + 8 homogeneous,plus_ctrl,input,13,78.0721002817154,0.32464341840865396,79.74882125854492,20
+citeseer,44,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,78.0721002817154,0.32464341840865396,79.74882125854492,20
+citeseer,44,objective alone,alone,objective,10,77.7429461479187,0.0,80.53375482559204,1
+citeseer,44,D1 + objective,plus,objective,15,77.89968848228455,0.0,80.2197813987732,1
+citeseer,44,library minus objective,minus,objective,58,78.99686694145203,0.0,80.37676811218262,1
+citeseer,44,D1 + objective (screened),plus_screened,objective,15,77.89968848228455,0.0,80.2197813987732,1
+citeseer,44,library minus objective (screened),minus_screened,objective,50,78.84012460708618,0.0,80.2197813987732,1
+citeseer,44,D1 + 10 homogeneous,plus_ctrl,objective,15,78.08777421712875,0.20194383737371085,79.43485379219055,20
+citeseer,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,78.08777421712875,0.20194383737371085,79.43485379219055,20
+citeseer,44,D1 + encoder:GAT,plus_sub,encoder:GAT,10,78.05642485618591,0.0,80.06279468536377,1
+citeseer,44,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,10,78.05642485618591,0.0,80.06279468536377,1
+citeseer,44,D1 + encoder:GCN,plus_sub,encoder:GCN,10,77.42946743965149,0.0,79.90580797195435,1
+citeseer,44,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,77.42946743965149,0.0,79.90580797195435,1
+citeseer,44,D1 + encoder:GIN,plus_sub,encoder:GIN,10,77.7429461479187,0.0,78.02197933197021,1
+citeseer,44,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,9,77.89968848228455,0.0,78.64992022514343,1
+citeseer,44,D1 + encoder:MLP,plus_sub,encoder:MLP,10,77.7429461479187,0.0,80.06279468536377,1
+citeseer,44,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,10,77.7429461479187,0.0,80.06279468536377,1
+citeseer,44,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,78.21316719055176,0.0,80.06279468536377,1
+citeseer,44,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,78.21316719055176,0.0,80.06279468536377,1
+citeseer,44,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,76.80251002311707,0.0,78.80690693855286,1
+citeseer,44,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",24,76.95924639701843,0.0,78.64992022514343,1
+citeseer,44,library (all axes),lib,,68,78.99686694145203,0.0,80.2197813987732,1
+citeseer,44,D1 + 63 homogeneous,lib_ctrl,,68,77.89968848228455,0.0,79.27786707878113,1
+citeseer,44,D1 (screened),base_screened,,5,77.58620977401733,0.0,80.37676811218262,1
+citeseer,44,library (screened),lib_screened,,60,78.84012460708618,0.0,80.2197813987732,1
+citeseer,44,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,77.89968848228455,0.0,79.27786707878113,1
+citeseer,45,D1,base,,5,78.36990356445312,0.0,77.2370457649231,1
+citeseer,45,encoder alone,alone,encoder,25,78.52664589881897,0.0,79.1208803653717,1
+citeseer,45,D1 + encoder,plus,encoder,30,78.84012460708618,0.0,78.80690693855286,1
+citeseer,45,library minus encoder,minus,encoder,43,78.05642485618591,0.0,78.96389365196228,1
+citeseer,45,D1 + encoder (screened),plus_screened,encoder,28,78.84012460708618,0.0,78.64992022514343,1
+citeseer,45,library minus encoder (screened),minus_screened,encoder,39,78.21316719055176,0.0,78.64992022514343,1
+citeseer,45,D1 + 25 homogeneous,plus_ctrl,encoder,30,78.62068980932236,0.4553557058681262,77.86499261856079,20
+citeseer,45,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,78.62068980932236,0.4553557058681262,77.86499261856079,20
+citeseer,45,view alone,alone,view,10,78.21316719055176,0.0,78.49293351173401,1
+citeseer,45,D1 + view,plus,view,15,78.21316719055176,0.0,78.49293351173401,1
+citeseer,45,library minus view,minus,view,58,78.68338823318481,0.0,79.27786707878113,1
+citeseer,45,D1 + view (screened),plus_screened,view,15,78.21316719055176,0.0,78.49293351173401,1
+citeseer,45,library minus view (screened),minus_screened,view,50,78.99686694145203,0.0,79.27786707878113,1
+citeseer,45,D1 + 10 homogeneous,plus_ctrl,view,15,78.51097255945206,0.45400499154616153,78.17896604537964,20
+citeseer,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,78.51097255945206,0.45400499154616153,78.17896604537964,20
+citeseer,45,propagation alone,alone,propagation,10,78.21316719055176,0.0,78.17896604537964,1
+citeseer,45,D1 + propagation,plus,propagation,15,78.21316719055176,0.0,78.17896604537964,1
+citeseer,45,library minus propagation,minus,propagation,58,78.68338823318481,0.0,79.27786707878113,1
+citeseer,45,D1 + propagation (screened),plus_screened,propagation,15,78.21316719055176,0.0,78.17896604537964,1
+citeseer,45,library minus propagation (screened),minus_screened,propagation,50,78.52664589881897,0.0,79.1208803653717,1
+citeseer,45,D1 + 10 homogeneous,plus_ctrl,propagation,15,78.40909123420715,0.39302325698206675,78.17896604537964,20
+citeseer,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,78.40909123420715,0.39302325698206675,78.17896604537964,20
+citeseer,45,input alone,alone,input,8,78.21316719055176,0.0,78.02197933197021,1
+citeseer,45,D1 + input,plus,input,13,78.84012460708618,0.0,78.80690693855286,1
+citeseer,45,library minus input,minus,input,60,78.68338823318481,0.0,79.27786707878113,1
+citeseer,45,D1 + input (screened),plus_screened,input,9,78.52664589881897,0.0,78.80690693855286,1
+citeseer,45,library minus input (screened),minus_screened,input,56,78.68338823318481,0.0,79.27786707878113,1
+citeseer,45,D1 + 8 homogeneous,plus_ctrl,input,13,78.49529772996902,0.43943076648980955,77.55101919174194,20
+citeseer,45,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,78.49529772996902,0.43943076648980955,77.55101919174194,20
+citeseer,45,objective alone,alone,objective,10,78.99686694145203,0.0,77.70800590515137,1
+citeseer,45,D1 + objective,plus,objective,15,78.99686694145203,0.0,77.86499261856079,1
+citeseer,45,library minus objective,minus,objective,58,78.84012460708618,0.0,79.1208803653717,1
+citeseer,45,D1 + objective (screened),plus_screened,objective,15,78.99686694145203,0.0,77.86499261856079,1
+citeseer,45,library minus objective (screened),minus_screened,objective,50,78.52664589881897,0.0,78.80690693855286,1
+citeseer,45,D1 + 10 homogeneous,plus_ctrl,objective,15,78.4404394030571,0.44187002820402427,78.17896604537964,20
+citeseer,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,78.4404394030571,0.44187002820402427,78.17896604537964,20
+citeseer,45,D1 + encoder:GAT,plus_sub,encoder:GAT,10,78.21316719055176,0.0,78.33594679832458,1
+citeseer,45,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,10,78.21316719055176,0.0,78.33594679832458,1
+citeseer,45,D1 + encoder:GCN,plus_sub,encoder:GCN,10,78.84012460708618,0.0,78.17896604537964,1
+citeseer,45,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,78.84012460708618,0.0,78.17896604537964,1
+citeseer,45,D1 + encoder:GIN,plus_sub,encoder:GIN,10,77.89968848228455,0.0,77.39403247833252,1
+citeseer,45,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,9,78.21316719055176,0.0,77.08006501197815,1
+citeseer,45,D1 + encoder:MLP,plus_sub,encoder:MLP,10,78.52664589881897,0.0,75.35321712493896,1
+citeseer,45,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,9,78.84012460708618,0.0,75.19623041152954,1
+citeseer,45,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,78.52664589881897,0.0,78.80690693855286,1
+citeseer,45,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,78.52664589881897,0.0,78.80690693855286,1
+citeseer,45,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,78.21316719055176,0.0,78.49293351173401,1
+citeseer,45,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",24,78.36990356445312,0.0,78.49293351173401,1
+citeseer,45,library (all axes),lib,,68,78.68338823318481,0.0,79.27786707878113,1
+citeseer,45,D1 + 63 homogeneous,lib_ctrl,,68,78.52664589881897,0.0,77.86499261856079,1
+citeseer,45,D1 (screened),base_screened,,5,78.36990356445312,0.0,77.2370457649231,1
+citeseer,45,library (screened),lib_screened,,60,78.68338823318481,0.0,79.27786707878113,1
+citeseer,45,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,78.52664589881897,0.0,77.86499261856079,1
+pubmed,42,D1,base,,5,95.2839732170105,0.0,94.92772221565247,1
+pubmed,42,encoder alone,alone,encoder,25,94.87829804420471,0.0,94.67410445213318,1
+pubmed,42,D1 + encoder,plus,encoder,30,95.05578279495239,0.0,94.72482800483704,1
+pubmed,42,library minus encoder,minus,encoder,43,95.58823704719543,0.0,95.10524868965149,1
+pubmed,42,D1 + encoder (screened),plus_screened,encoder,16,95.30932903289795,0.0,95.05452513694763,1
+pubmed,42,library minus encoder (screened),minus_screened,encoder,38,95.61359286308289,0.0,95.18133401870728,1
+pubmed,42,D1 + 25 homogeneous,plus_ctrl,encoder,30,95.33595353364944,0.06965647042206373,94.85163688659668,20
+pubmed,42,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,95.33595353364944,0.06965647042206373,94.85163688659668,20
+pubmed,42,view alone,alone,view,10,95.48681378364563,0.0,95.13061046600342,1
+pubmed,42,D1 + view,plus,view,15,95.53752541542053,0.0,95.13061046600342,1
+pubmed,42,library minus view,minus,view,58,95.3853964805603,0.0,94.72482800483704,1
+pubmed,42,D1 + view (screened),plus_screened,view,15,95.53752541542053,0.0,95.13061046600342,1
+pubmed,42,library minus view (screened),minus_screened,view,39,95.46145796775818,0.0,94.97844576835632,1
+pubmed,42,D1 + 10 homogeneous,plus_ctrl,view,15,95.35750538110733,0.11449135855665232,94.90236043930054,20
+pubmed,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,95.35750538110733,0.11449135855665232,94.90236043930054,20
+pubmed,42,propagation alone,alone,propagation,10,94.447261095047,0.0,93.55820417404175,1
+pubmed,42,D1 + propagation,plus,propagation,15,94.92900371551514,0.0,94.47121620178223,1
+pubmed,42,library minus propagation,minus,propagation,58,95.56288123130798,0.0,95.13061046600342,1
+pubmed,42,D1 + propagation (screened),plus_screened,propagation,10,95.2839732170105,0.0,94.9530839920044,1
+pubmed,42,library minus propagation (screened),minus_screened,propagation,44,95.66429853439331,0.0,95.15597224235535,1
+pubmed,42,D1 + 10 homogeneous,plus_ctrl,propagation,15,95.335952937603,0.09228482168875511,94.90236043930054,20
+pubmed,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,95.335952937603,0.09228482168875511,94.90236043930054,20
+pubmed,42,input alone,alone,input,8,95.53752541542053,0.0,95.18133401870728,1
+pubmed,42,D1 + input,plus,input,13,95.3346848487854,0.0,95.18133401870728,1
+pubmed,42,library minus input,minus,input,60,95.4361081123352,0.0,94.9530839920044,1
+pubmed,42,D1 + input (screened),plus_screened,input,13,95.3346848487854,0.0,95.18133401870728,1
+pubmed,42,library minus input (screened),minus_screened,input,41,95.61359286308289,0.0,95.13061046600342,1
+pubmed,42,D1 + 8 homogeneous,plus_ctrl,input,13,95.33088237047195,0.09045614870219959,94.90236043930054,20
+pubmed,42,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,95.33088237047195,0.09045614870219959,94.90236043930054,20
+pubmed,42,objective alone,alone,objective,10,95.4361081123352,0.0,94.9530839920044,1
+pubmed,42,D1 + objective,plus,objective,15,95.51216959953308,0.0,94.97844576835632,1
+pubmed,42,library minus objective,minus,objective,58,95.51216959953308,0.0,95.00380158424377,1
+pubmed,42,D1 + objective (screened),plus_screened,objective,15,95.51216959953308,0.0,94.97844576835632,1
+pubmed,42,library minus objective (screened),minus_screened,objective,39,95.61359286308289,0.0,95.2066957950592,1
+pubmed,42,D1 + 10 homogeneous,plus_ctrl,objective,15,95.29665350914001,0.09264109773587104,94.90236043930054,20
+pubmed,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,95.29665350914001,0.09264109773587104,94.90236043930054,20
+pubmed,42,D1 + encoder:GAT,plus_sub,encoder:GAT,10,94.447261095047,0.0,94.2683219909668,1
+pubmed,42,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,6,95.2839732170105,0.0,94.97844576835632,1
+pubmed,42,D1 + encoder:GCN,plus_sub,encoder:GCN,10,94.80223059654236,0.0,94.16688084602356,1
+pubmed,42,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,5,95.2839732170105,0.0,94.92772221565247,1
+pubmed,42,D1 + encoder:GIN,plus_sub,encoder:GIN,10,95.03042697906494,0.0,94.59801912307739,1
+pubmed,42,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,5,95.2839732170105,0.0,94.92772221565247,1
+pubmed,42,D1 + encoder:MLP,plus_sub,encoder:MLP,10,95.23326754570007,0.0,94.9530839920044,1
+pubmed,42,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,10,95.23326754570007,0.0,94.9530839920044,1
+pubmed,42,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,95.2839732170105,0.0,94.9530839920044,1
+pubmed,42,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,95.2839732170105,0.0,94.9530839920044,1
+pubmed,42,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,94.80223059654236,0.0,94.52193975448608,1
+pubmed,42,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",11,95.30932903289795,0.0,94.97844576835632,1
+pubmed,42,library (all axes),lib,,68,95.51216959953308,0.0,95.00380158424377,1
+pubmed,42,D1 + 63 homogeneous,lib_ctrl,,68,95.3346848487854,0.0,94.9530839920044,1
+pubmed,42,D1 (screened),base_screened,,5,95.2839732170105,0.0,94.92772221565247,1
+pubmed,42,library (screened),lib_screened,,49,95.63894271850586,0.0,95.15597224235535,1
+pubmed,42,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,95.3346848487854,0.0,94.9530839920044,1
+pubmed,43,D1,base,,5,94.59939002990723,0.0,95.23205757141113,1
+pubmed,43,encoder alone,alone,encoder,25,93.96551847457886,0.0,94.57266330718994,1
+pubmed,43,D1 + encoder,plus,encoder,30,94.16835904121399,0.0,94.85163688659668,1
+pubmed,43,library minus encoder,minus,encoder,43,94.80223059654236,0.0,95.07988691329956,1
+pubmed,43,D1 + encoder (screened),plus_screened,encoder,19,94.72616910934448,0.0,95.07988691329956,1
+pubmed,43,library minus encoder (screened),minus_screened,encoder,35,94.90365386009216,0.0,95.15597224235535,1
+pubmed,43,D1 + 25 homogeneous,plus_ctrl,encoder,30,94.61333721876144,0.15904555442686272,95.33350467681885,20
+pubmed,43,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,24,94.97084230184555,0.07447377339500236,95.28278112411499,20
+pubmed,43,view alone,alone,view,10,94.65010166168213,0.0,94.97844576835632,1
+pubmed,43,D1 + view,plus,view,15,94.67545747756958,0.0,95.0291633605957,1
+pubmed,43,library minus view,minus,view,58,94.32048797607422,0.0,95.0291633605957,1
+pubmed,43,D1 + view (screened),plus_screened,view,12,94.85294222831726,0.0,95.0291633605957,1
+pubmed,43,library minus view (screened),minus_screened,view,42,94.90365386009216,0.0,95.2066957950592,1
+pubmed,43,D1 + 10 homogeneous,plus_ctrl,view,15,94.65897560119629,0.1544939147228695,95.28278112411499,20
+pubmed,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,12,94.95182543992996,0.08706026564686906,95.18133401870728,20
+pubmed,43,propagation alone,alone,propagation,10,93.02738308906555,0.0,93.83717775344849,1
+pubmed,43,D1 + propagation,plus,propagation,15,93.78803372383118,0.0,94.62338089942932,1
+pubmed,43,library minus propagation,minus,propagation,58,94.80223059654236,0.0,95.10524868965149,1
+pubmed,43,D1 + propagation (screened),plus_screened,propagation,12,94.24442052841187,0.0,94.90236043930054,1
+pubmed,43,library minus propagation (screened),minus_screened,propagation,42,94.90365386009216,0.0,95.10524868965149,1
+pubmed,43,D1 + 10 homogeneous,plus_ctrl,propagation,15,94.60573077201843,0.1539938694390198,95.28278112411499,20
+pubmed,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,12,94.92773860692978,0.08981343825522156,95.18133401870728,20
+pubmed,43,input alone,alone,input,8,94.75151896476746,0.0,95.35886645317078,1
+pubmed,43,D1 + input,plus,input,13,94.70081329345703,0.0,95.40958404541016,1
+pubmed,43,library minus input,minus,input,60,94.77687478065491,0.0,95.05452513694763,1
+pubmed,43,D1 + input (screened),plus_screened,input,11,94.92900371551514,0.0,95.25741934776306,1
+pubmed,43,library minus input (screened),minus_screened,input,43,94.82758641242981,0.0,95.13061046600342,1
+pubmed,43,D1 + 8 homogeneous,plus_ctrl,input,13,94.58544671535492,0.13641746218116702,95.25741934776306,20
+pubmed,43,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,11,94.93534505367279,0.08250093547078291,95.18133401870728,20
+pubmed,43,objective alone,alone,objective,10,94.70081329345703,0.0,95.38422226905823,1
+pubmed,43,D1 + objective,plus,objective,15,94.70081329345703,0.0,95.35886645317078,1
+pubmed,43,library minus objective,minus,objective,58,94.77687478065491,0.0,95.07988691329956,1
+pubmed,43,D1 + objective (screened),plus_screened,objective,12,95.03042697906494,0.0,95.28278112411499,1
+pubmed,43,library minus objective (screened),minus_screened,objective,42,94.82758641242981,0.0,95.18133401870728,1
+pubmed,43,D1 + 10 homogeneous,plus_ctrl,objective,15,94.64883357286453,0.13523336135189123,95.28278112411499,20
+pubmed,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,12,94.93407756090164,0.09574678041190797,95.18133401870728,20
+pubmed,43,D1 + encoder:GAT,plus_sub,encoder:GAT,10,94.29513216018677,0.0,94.69946622848511,1
+pubmed,43,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,7,94.85294222831726,0.0,94.9530839920044,1
+pubmed,43,D1 + encoder:GCN,plus_sub,encoder:GCN,10,94.01623010635376,0.0,94.64874267578125,1
+pubmed,43,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,8,94.24442052841187,0.0,94.82627511024475,1
+pubmed,43,D1 + encoder:GIN,plus_sub,encoder:GIN,10,93.9401626586914,0.0,94.47121620178223,1
+pubmed,43,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,4,94.85294222831726,0.0,95.30814290046692,1
+pubmed,43,D1 + encoder:MLP,plus_sub,encoder:MLP,10,94.72616910934448,0.0,95.18133401870728,1
+pubmed,43,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,8,94.85294222831726,0.0,95.15597224235535,1
+pubmed,43,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,94.59939002990723,0.0,95.18133401870728,1
+pubmed,43,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,8,94.92900371551514,0.0,95.13061046600342,1
+pubmed,43,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,93.99087429046631,0.0,94.57266330718994,1
+pubmed,43,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",15,94.67545747756958,0.0,94.80091333389282,1
+pubmed,43,library (all axes),lib,,68,94.77687478065491,0.0,95.15597224235535,1
+pubmed,43,D1 + 63 homogeneous,lib_ctrl,,68,94.62474584579468,0.0,95.25741934776306,1
+pubmed,43,D1 (screened),base_screened,,4,94.85294222831726,0.0,95.30814290046692,1
+pubmed,43,library (screened),lib_screened,,50,94.85294222831726,0.0,95.2066957950592,1
+pubmed,43,D1 + 63 homogeneous (screened),lib_ctrl_screened,,55,95.00507116317749,0.0,95.07988691329956,1
+pubmed,44,D1,base,,5,95.13184428215027,0.0,94.75018978118896,1
+pubmed,44,encoder alone,alone,encoder,25,94.65010166168213,0.0,94.47121620178223,1
+pubmed,44,D1 + encoder,plus,encoder,30,94.77687478065491,0.0,94.75018978118896,1
+pubmed,44,library minus encoder,minus,encoder,43,95.46145796775818,0.0,95.00380158424377,1
+pubmed,44,D1 + encoder (screened),plus_screened,encoder,13,95.53752541542053,0.0,94.7755515575409,1
+pubmed,44,library minus encoder (screened),minus_screened,encoder,31,95.46145796775818,0.0,95.13061046600342,1
+pubmed,44,D1 + 25 homogeneous,plus_ctrl,encoder,30,95.15846848487854,0.06683109372738098,94.75018978118896,20
+pubmed,44,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,24,95.37778943777084,0.046821664143533705,94.75018978118896,20
+pubmed,44,view alone,alone,view,10,95.46145796775818,0.0,95.13061046600342,1
+pubmed,44,D1 + view,plus,view,15,95.48681378364563,0.0,95.0291633605957,1
+pubmed,44,library minus view,minus,view,58,94.97971534729004,0.0,94.69946622848511,1
+pubmed,44,D1 + view (screened),plus_screened,view,12,95.4361081123352,0.0,95.10524868965149,1
+pubmed,44,library minus view (screened),minus_screened,view,32,95.58823704719543,0.0,94.82627511024475,1
+pubmed,44,D1 + 10 homogeneous,plus_ctrl,view,15,95.11536508798599,0.10307863987339623,94.69946622848511,20
+pubmed,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,12,95.36004036664963,0.053186239815502974,94.7755515575409,20
+pubmed,44,propagation alone,alone,propagation,10,93.96551847457886,0.0,94.1161572933197,1
+pubmed,44,D1 + propagation,plus,propagation,15,94.80223059654236,0.0,94.47121620178223,1
+pubmed,44,library minus propagation,minus,propagation,58,95.4361081123352,0.0,94.92772221565247,1
+pubmed,44,D1 + propagation (screened),plus_screened,propagation,8,95.18255591392517,0.0,94.7755515575409,1
+pubmed,44,library minus propagation (screened),minus_screened,propagation,36,95.51216959953308,0.0,95.13061046600342,1
+pubmed,44,D1 + 10 homogeneous,plus_ctrl,propagation,15,95.15973597764969,0.10011216709344746,94.69946622848511,20
+pubmed,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,12,95.35116642713547,0.056851217529026186,94.7755515575409,20
+pubmed,44,input alone,alone,input,8,95.18255591392517,0.0,94.9530839920044,1
+pubmed,44,D1 + input,plus,input,13,95.30932903289795,0.0,94.97844576835632,1
+pubmed,44,library minus input,minus,input,60,95.4361081123352,0.0,94.7755515575409,1
+pubmed,44,D1 + input (screened),plus_screened,input,11,95.41075229644775,0.0,94.87699866294861,1
+pubmed,44,library minus input (screened),minus_screened,input,33,95.51216959953308,0.0,95.05452513694763,1
+pubmed,44,D1 + 8 homogeneous,plus_ctrl,input,13,95.13057827949524,0.13782411990792795,94.72482800483704,20
+pubmed,44,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,11,95.3460955619812,0.06235200439488926,94.72482800483704,20
+pubmed,44,objective alone,alone,objective,10,95.13184428215027,0.0,94.67410445213318,1
+pubmed,44,D1 + objective,plus,objective,15,95.15720009803772,0.0,94.69946622848511,1
+pubmed,44,library minus objective,minus,objective,58,95.48681378364563,0.0,94.82627511024475,1
+pubmed,44,D1 + objective (screened),plus_screened,objective,12,95.3346848487854,0.0,94.80091333389282,1
+pubmed,44,library minus objective (screened),minus_screened,objective,32,95.46145796775818,0.0,95.10524868965149,1
+pubmed,44,D1 + 10 homogeneous,plus_ctrl,objective,15,95.1369172334671,0.12122799711876273,94.69946622848511,20
+pubmed,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,12,95.37271857261658,0.052271197085045434,94.7755515575409,20
+pubmed,44,D1 + encoder:GAT,plus_sub,encoder:GAT,10,94.57403421401978,0.0,93.96398663520813,1
+pubmed,44,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,5,95.2839732170105,0.0,94.75018978118896,1
+pubmed,44,D1 + encoder:GCN,plus_sub,encoder:GCN,10,94.47261691093445,0.0,94.4458544254303,1
+pubmed,44,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,4,95.25862336158752,0.0,94.90236043930054,1
+pubmed,44,D1 + encoder:GIN,plus_sub,encoder:GIN,10,95.05578279495239,0.0,94.57266330718994,1
+pubmed,44,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,4,95.25862336158752,0.0,94.90236043930054,1
+pubmed,44,D1 + encoder:MLP,plus_sub,encoder:MLP,10,95.20791172981262,0.0,94.85163688659668,1
+pubmed,44,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,8,95.51216959953308,0.0,94.85163688659668,1
+pubmed,44,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,95.20791172981262,0.0,94.72482800483704,1
+pubmed,44,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,8,95.30932903289795,0.0,94.72482800483704,1
+pubmed,44,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,94.65010166168213,0.0,94.24296021461487,1
+pubmed,44,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",9,95.4361081123352,0.0,94.67410445213318,1
+pubmed,44,library (all axes),lib,,68,95.46145796775818,0.0,94.82627511024475,1
+pubmed,44,D1 + 63 homogeneous,lib_ctrl,,68,95.13184428215027,0.0,94.69946622848511,1
+pubmed,44,D1 (screened),base_screened,,4,95.25862336158752,0.0,94.90236043930054,1
+pubmed,44,library (screened),lib_screened,,40,95.53752541542053,0.0,95.10524868965149,1
+pubmed,44,D1 + 63 homogeneous (screened),lib_ctrl_screened,,55,95.41075229644775,0.0,94.7755515575409,1
+pubmed,45,D1,base,,5,94.19371485710144,0.0,95.40958404541016,1
+pubmed,45,encoder alone,alone,encoder,25,58.51926803588867,0.0,59.32031273841858,1
+pubmed,45,D1 + encoder,plus,encoder,30,61.46044731140137,0.0,62.79482841491699,1
+pubmed,45,library minus encoder,minus,encoder,43,94.59939002990723,0.0,95.63784003257751,1
+pubmed,45,D1 + encoder (screened),plus_screened,encoder,13,94.5486843585968,0.0,95.7139253616333,1
+pubmed,45,library minus encoder (screened),minus_screened,encoder,31,94.62474584579468,0.0,95.7139253616333,1
+pubmed,45,D1 + 25 homogeneous,plus_ctrl,encoder,30,94.22160238027573,0.1324534659728958,95.33350467681885,20
+pubmed,45,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,24,94.45360064506531,0.0493452268920678,95.5363929271698,20
+pubmed,45,view alone,alone,view,10,94.67545747756958,0.0,95.76464891433716,1
+pubmed,45,D1 + view,plus,view,15,94.70081329345703,0.0,95.76464891433716,1
+pubmed,45,library minus view,minus,view,58,70.86713910102844,0.0,71.92493081092834,1
+pubmed,45,D1 + view (screened),plus_screened,view,12,94.72616910934448,0.0,95.73928713798523,1
+pubmed,45,library minus view (screened),minus_screened,view,32,94.59939002990723,0.0,95.91681361198425,1
+pubmed,45,D1 + 10 homogeneous,plus_ctrl,view,15,94.24061924219131,0.12531561789254736,95.40958404541016,20
+pubmed,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,12,94.48022335767746,0.07610714398977607,95.58711647987366,20
+pubmed,45,propagation alone,alone,propagation,10,93.6105489730835,0.0,94.85163688659668,1
+pubmed,45,D1 + propagation,plus,propagation,15,93.99087429046631,0.0,95.13061046600342,1
+pubmed,45,library minus propagation,minus,propagation,58,88.97058963775635,0.0,89.57646489143372,1
+pubmed,45,D1 + propagation (screened),plus_screened,propagation,9,94.34584379196167,0.0,95.51103115081787,1
+pubmed,45,library minus propagation (screened),minus_screened,propagation,35,94.75151896476746,0.0,95.7139253616333,1
+pubmed,45,D1 + 10 homogeneous,plus_ctrl,propagation,15,94.21653121709824,0.18229137117124666,95.40958404541016,20
+pubmed,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,12,94.47008192539215,0.0707675237552712,95.58711647987366,20
+pubmed,45,input alone,alone,input,8,94.5486843585968,0.0,95.8660900592804,1
+pubmed,45,D1 + input,plus,input,13,94.62474584579468,0.0,95.84072828292847,1
+pubmed,45,library minus input,minus,input,60,89.02129530906677,0.0,89.62718844413757,1
+pubmed,45,D1 + input (screened),plus_screened,input,11,94.57403421401978,0.0,95.79000473022461,1
+pubmed,45,library minus input (screened),minus_screened,input,33,94.65010166168213,0.0,95.73928713798523,1
+pubmed,45,D1 + 8 homogeneous,plus_ctrl,input,13,94.26217079162598,0.17513226455752712,95.51103115081787,20
+pubmed,45,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,11,94.49797183275223,0.07081333928401323,95.58711647987366,20
+pubmed,45,objective alone,alone,objective,10,94.21906471252441,0.0,95.56175470352173,1
+pubmed,45,D1 + objective,plus,objective,15,94.16835904121399,0.0,95.46030759811401,1
+pubmed,45,library minus objective,minus,objective,58,89.04665112495422,0.0,89.6525502204895,1
+pubmed,45,D1 + objective (screened),plus_screened,objective,11,94.34584379196167,0.0,95.66320180892944,1
+pubmed,45,library minus objective (screened),minus_screened,objective,33,94.62474584579468,0.0,95.7139253616333,1
+pubmed,45,D1 + 10 homogeneous,plus_ctrl,objective,15,94.28372204303741,0.17738959517066058,95.40958404541016,20
+pubmed,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,12,94.47008162736893,0.07769713482600937,95.58711647987366,20
+pubmed,45,D1 + encoder:GAT,plus_sub,encoder:GAT,10,93.91480684280396,0.0,95.18133401870728,1
+pubmed,45,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,6,94.32048797607422,0.0,95.58711647987366,1
+pubmed,45,D1 + encoder:GCN,plus_sub,encoder:GCN,10,93.83874535560608,0.0,94.92772221565247,1
+pubmed,45,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,4,94.47261691093445,0.0,95.63784003257751,1
+pubmed,45,D1 + encoder:GIN,plus_sub,encoder:GIN,10,48.250508308410645,0.0,48.896777629852295,1
+pubmed,45,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,4,94.47261691093445,0.0,95.63784003257751,1
+pubmed,45,D1 + encoder:MLP,plus_sub,encoder:MLP,10,94.32048797607422,0.0,95.51103115081787,1
+pubmed,45,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,8,94.3965494632721,0.0,95.68856358528137,1
+pubmed,45,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,94.26977634429932,0.0,95.38422226905823,1
+pubmed,45,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,8,94.52332854270935,0.0,95.73928713798523,1
+pubmed,45,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,58.13894271850586,0.0,59.168148040771484,1
+pubmed,45,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",10,94.447261095047,0.0,95.48566937446594,1
+pubmed,45,library (all axes),lib,,68,89.17343020439148,0.0,89.8047149181366,1
+pubmed,45,D1 + 63 homogeneous,lib_ctrl,,68,94.26977634429932,0.0,95.43494582176208,1
+pubmed,45,D1 (screened),base_screened,,4,94.47261691093445,0.0,95.63784003257751,1
+pubmed,45,library (screened),lib_screened,,40,94.62474584579468,0.0,95.73928713798523,1
+pubmed,45,D1 + 63 homogeneous (screened),lib_ctrl_screened,,55,94.42190527915955,0.0,95.58711647987366,1
+wikics,42,D1,base,,5,88.29560279846191,0.0,88.37606906890869,1
+wikics,42,encoder alone,alone,encoder,25,69.62836384773254,0.0,69.48717832565308,1
+wikics,42,D1 + encoder,plus,encoder,30,73.00298810005188,0.0,72.1794843673706,1
+wikics,42,library minus encoder,minus,encoder,43,88.93635272979736,0.0,88.50427269935608,1
+wikics,42,D1 + encoder (screened),plus_screened,encoder,22,88.76548409461975,0.0,88.67521286010742,1
+wikics,42,library minus encoder (screened),minus_screened,encoder,43,88.93635272979736,0.0,88.50427269935608,1
+wikics,42,D1 + 25 homogeneous,plus_ctrl,encoder,30,88.50064069032669,0.111881658606935,88.46153616905212,20
+wikics,42,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,88.50064069032669,0.111881658606935,88.46153616905212,20
+wikics,42,view alone,alone,view,10,88.63733410835266,0.0,88.33333253860474,1
+wikics,42,D1 + view,plus,view,15,88.72276544570923,0.0,88.37606906890869,1
+wikics,42,library minus view,minus,view,58,79.75224256515503,0.0,78.67521643638611,1
+wikics,42,D1 + view (screened),plus_screened,view,15,88.72276544570923,0.0,88.37606906890869,1
+wikics,42,library minus view (screened),minus_screened,view,50,88.63733410835266,0.0,88.71794939041138,1
+wikics,42,D1 + 10 homogeneous,plus_ctrl,view,15,88.41307163238525,0.14094901416576214,88.63247632980347,20
+wikics,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,88.41307163238525,0.14094901416576214,88.63247632980347,20
+wikics,42,propagation alone,alone,propagation,10,88.1247341632843,0.0,87.30769157409668,1
+wikics,42,D1 + propagation,plus,propagation,15,88.50918412208557,0.0,88.2478654384613,1
+wikics,42,library minus propagation,minus,propagation,58,83.81033539772034,0.0,82.64957070350647,1
+wikics,42,D1 + propagation (screened),plus_screened,propagation,15,88.50918412208557,0.0,88.2478654384613,1
+wikics,42,library minus propagation (screened),minus_screened,propagation,50,88.89363408088684,0.0,88.58974575996399,1
+wikics,42,D1 + 10 homogeneous,plus_ctrl,propagation,15,88.42588633298874,0.14949357579813635,88.63247632980347,20
+wikics,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,88.42588633298874,0.14949357579813635,88.63247632980347,20
+wikics,42,input alone,alone,input,8,88.80820274353027,0.0,89.05982971191406,1
+wikics,42,D1 + input,plus,input,13,88.46646547317505,0.0,89.10256624221802,1
+wikics,42,library minus input,minus,input,60,83.72490406036377,0.0,82.3931634426117,1
+wikics,42,D1 + input (screened),plus_screened,input,13,88.46646547317505,0.0,89.10256624221802,1
+wikics,42,library minus input (screened),minus_screened,input,52,89.06450271606445,0.0,88.46153616905212,1
+wikics,42,D1 + 8 homogeneous,plus_ctrl,input,13,88.35967540740967,0.14391147286861558,88.50427269935608,20
+wikics,42,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,88.35967540740967,0.14391147286861558,88.50427269935608,20
+wikics,42,objective alone,alone,objective,10,88.59461545944214,0.0,88.58974575996399,1
+wikics,42,D1 + objective,plus,objective,15,88.59461545944214,0.0,88.54700922966003,1
+wikics,42,library minus objective,minus,objective,58,83.6394727230072,0.0,82.3931634426117,1
+wikics,42,D1 + objective (screened),plus_screened,objective,15,88.59461545944214,0.0,88.54700922966003,1
+wikics,42,library minus objective (screened),minus_screened,objective,50,88.97907137870789,0.0,88.50427269935608,1
+wikics,42,D1 + 10 homogeneous,plus_ctrl,objective,15,88.42375129461288,0.15810939125852316,88.63247632980347,20
+wikics,42,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,88.42375129461288,0.15810939125852316,88.63247632980347,20
+wikics,42,D1 + encoder:GAT,plus_sub,encoder:GAT,10,88.59461545944214,0.0,87.35042810440063,1
+wikics,42,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,7,88.29560279846191,0.0,88.41880559921265,1
+wikics,42,D1 + encoder:GCN,plus_sub,encoder:GCN,10,88.63733410835266,0.0,87.9487156867981,1
+wikics,42,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,10,88.63733410835266,0.0,87.9487156867981,1
+wikics,42,D1 + encoder:GIN,plus_sub,encoder:GIN,10,54.97650504112244,0.0,54.40170764923096,1
+wikics,42,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,5,88.29560279846191,0.0,88.37606906890869,1
+wikics,42,D1 + encoder:MLP,plus_sub,encoder:MLP,10,88.25288414955139,0.0,88.034188747406,1
+wikics,42,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,10,88.25288414955139,0.0,88.034188747406,1
+wikics,42,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,88.80820274353027,0.0,88.33333253860474,1
+wikics,42,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,88.80820274353027,0.0,88.33333253860474,1
+wikics,42,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,69.92738246917725,0.0,69.40171122550964,1
+wikics,42,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",17,89.14993405342102,0.0,88.41880559921265,1
+wikics,42,library (all axes),lib,,68,84.19479131698608,0.0,83.29060077667236,1
+wikics,42,D1 + 63 homogeneous,lib_ctrl,,68,88.50918412208557,0.0,88.54700922966003,1
+wikics,42,D1 (screened),base_screened,,5,88.29560279846191,0.0,88.37606906890869,1
+wikics,42,library (screened),lib_screened,,60,89.02178406715393,0.0,88.54700922966003,1
+wikics,42,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,88.50918412208557,0.0,88.54700922966003,1
+wikics,43,D1,base,,5,88.08201551437378,0.0,89.27350640296936,1
+wikics,43,encoder alone,alone,encoder,25,87.74028420448303,0.0,87.82051205635071,1
+wikics,43,D1 + encoder,plus,encoder,30,88.1247341632843,0.0,87.90598511695862,1
+wikics,43,library minus encoder,minus,encoder,43,88.68005275726318,0.0,89.4444465637207,1
+wikics,43,D1 + encoder (screened),plus_screened,encoder,12,88.63733410835266,0.0,89.18803334236145,1
+wikics,43,library minus encoder (screened),minus_screened,encoder,35,88.50918412208557,0.0,89.1452968120575,1
+wikics,43,D1 + 25 homogeneous,plus_ctrl,encoder,30,88.43015819787979,0.19447841750600886,89.18803334236145,20
+wikics,43,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,24,88.66509974002838,0.09766687366813276,89.4444465637207,20
+wikics,43,view alone,alone,view,10,88.63733410835266,0.0,89.2307698726654,1
+wikics,43,D1 + view,plus,view,15,88.59461545944214,0.0,89.27350640296936,1
+wikics,43,library minus view,minus,view,58,88.5519027709961,0.0,88.76068592071533,1
+wikics,43,D1 + view (screened),plus_screened,view,12,88.29560279846191,0.0,89.05982971191406,1
+wikics,43,library minus view (screened),minus_screened,view,35,88.85091543197632,0.0,89.48717713356018,1
+wikics,43,D1 + 10 homogeneous,plus_ctrl,view,15,88.29132854938507,0.23818143676024134,89.3589735031128,20
+wikics,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,12,88.53908598423004,0.14173936194730674,89.3589735031128,20
+wikics,43,propagation alone,alone,propagation,10,88.25288414955139,0.0,88.29059600830078,1
+wikics,43,D1 + propagation,plus,propagation,15,88.38103413581848,0.0,88.50427269935608,1
+wikics,43,library minus propagation,minus,propagation,58,88.423752784729,0.0,89.52991366386414,1
+wikics,43,D1 + propagation (screened),plus_screened,propagation,12,88.33831548690796,0.0,89.05982971191406,1
+wikics,43,library minus propagation (screened),minus_screened,propagation,35,88.5519027709961,0.0,89.18803334236145,1
+wikics,43,D1 + 10 homogeneous,plus_ctrl,propagation,15,88.27210515737534,0.19457323720536787,89.3589735031128,20
+wikics,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,12,88.54335695505142,0.11430181198443808,89.3589735031128,20
+wikics,43,input alone,alone,input,8,88.68005275726318,0.0,89.4444465637207,1
+wikics,43,D1 + input,plus,input,13,88.5519027709961,0.0,89.40171003341675,1
+wikics,43,library minus input,minus,input,60,88.423752784729,0.0,89.70085382461548,1
+wikics,43,D1 + input (screened),plus_screened,input,11,88.59461545944214,0.0,89.3589735031128,1
+wikics,43,library minus input (screened),minus_screened,input,36,88.46646547317505,0.0,89.18803334236145,1
+wikics,43,D1 + 8 homogeneous,plus_ctrl,input,13,88.31695944070816,0.19829958876382203,89.3589735031128,20
+wikics,43,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,11,88.53054225444794,0.10848698416409878,89.31623697280884,20
+wikics,43,objective alone,alone,objective,10,88.63733410835266,0.0,89.4444465637207,1
+wikics,43,D1 + objective,plus,objective,15,88.59461545944214,0.0,89.52991366386414,1
+wikics,43,library minus objective,minus,objective,58,88.5519027709961,0.0,89.70085382461548,1
+wikics,43,D1 + objective (screened),plus_screened,objective,12,88.68005275726318,0.0,89.1452968120575,1
+wikics,43,library minus objective (screened),minus_screened,objective,35,88.5519027709961,0.0,89.18803334236145,1
+wikics,43,D1 + 10 homogeneous,plus_ctrl,objective,15,88.2635623216629,0.22232313666803954,89.3589735031128,20
+wikics,43,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,12,88.5839381814003,0.13899340298128535,89.3589735031128,20
+wikics,43,D1 + encoder:GAT,plus_sub,encoder:GAT,10,87.35582828521729,0.0,87.77777552604675,1
+wikics,43,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,4,88.33831548690796,0.0,89.40171003341675,1
+wikics,43,D1 + encoder:GCN,plus_sub,encoder:GCN,10,87.31311559677124,0.0,87.77777552604675,1
+wikics,43,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,4,88.33831548690796,0.0,89.40171003341675,1
+wikics,43,D1 + encoder:GIN,plus_sub,encoder:GIN,10,83.85305404663086,0.0,84.74358916282654,1
+wikics,43,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,4,88.33831548690796,0.0,89.40171003341675,1
+wikics,43,D1 + encoder:MLP,plus_sub,encoder:MLP,10,88.29560279846191,0.0,88.41880559921265,1
+wikics,43,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,8,88.1247341632843,0.0,88.84615302085876,1
+wikics,43,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,88.50918412208557,0.0,88.97435665130615,1
+wikics,43,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,8,88.63733410835266,0.0,89.27350640296936,1
+wikics,43,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,86.97137832641602,0.0,87.17948794364929,1
+wikics,43,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",8,88.63733410835266,0.0,89.27350640296936,1
+wikics,43,library (all axes),lib,,68,88.423752784729,0.0,89.61538672447205,1
+wikics,43,D1 + 63 homogeneous,lib_ctrl,,68,88.38103413581848,0.0,89.18803334236145,1
+wikics,43,D1 (screened),base_screened,,4,88.33831548690796,0.0,89.40171003341675,1
+wikics,43,library (screened),lib_screened,,43,88.63733410835266,0.0,89.31623697280884,1
+wikics,43,D1 + 63 homogeneous (screened),lib_ctrl_screened,,55,88.72276544570923,0.0,89.2307698726654,1
+wikics,44,D1,base,,5,88.85091543197632,0.0,88.93162608146667,1
+wikics,44,encoder alone,alone,encoder,25,88.50918412208557,0.0,88.71794939041138,1
+wikics,44,D1 + encoder,plus,encoder,30,88.72276544570923,0.0,89.01709318161011,1
+wikics,44,library minus encoder,minus,encoder,43,89.02178406715393,0.0,89.4444465637207,1
+wikics,44,D1 + encoder (screened),plus_screened,encoder,22,89.02178406715393,0.0,89.40171003341675,1
+wikics,44,library minus encoder (screened),minus_screened,encoder,43,89.02178406715393,0.0,89.4444465637207,1
+wikics,44,D1 + 25 homogeneous,plus_ctrl,encoder,30,88.96838873624802,0.1890552916938704,89.01709318161011,20
+wikics,44,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,88.96838873624802,0.1890552916938704,89.01709318161011,20
+wikics,44,view alone,alone,view,10,89.14993405342102,0.0,89.57265019416809,1
+wikics,44,D1 + view,plus,view,15,89.14993405342102,0.0,89.74359035491943,1
+wikics,44,library minus view,minus,view,58,88.68005275726318,0.0,89.10256624221802,1
+wikics,44,D1 + view (screened),plus_screened,view,15,89.14993405342102,0.0,89.74359035491943,1
+wikics,44,library minus view (screened),minus_screened,view,49,88.72276544570923,0.0,89.3589735031128,1
+wikics,44,D1 + 10 homogeneous,plus_ctrl,view,15,88.86586904525757,0.2443735826321191,89.01709318161011,20
+wikics,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,88.86586904525757,0.2443735826321191,89.01709318161011,20
+wikics,44,propagation alone,alone,propagation,10,88.46646547317505,0.0,88.11965584754944,1
+wikics,44,D1 + propagation,plus,propagation,15,88.5519027709961,0.0,88.76068592071533,1
+wikics,44,library minus propagation,minus,propagation,58,89.02178406715393,0.0,89.61538672447205,1
+wikics,44,D1 + propagation (screened),plus_screened,propagation,15,88.5519027709961,0.0,88.76068592071533,1
+wikics,44,library minus propagation (screened),minus_screened,propagation,49,89.19265270233154,0.0,89.57265019416809,1
+wikics,44,D1 + 10 homogeneous,plus_ctrl,propagation,15,88.85519027709961,0.2113943944560539,89.01709318161011,20
+wikics,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,88.85519027709961,0.2113943944560539,89.01709318161011,20
+wikics,44,input alone,alone,input,8,89.14993405342102,0.0,89.74359035491943,1
+wikics,44,D1 + input,plus,input,13,89.02178406715393,0.0,89.31623697280884,1
+wikics,44,library minus input,minus,input,60,88.97907137870789,0.0,89.65811729431152,1
+wikics,44,D1 + input (screened),plus_screened,input,13,89.02178406715393,0.0,89.31623697280884,1
+wikics,44,library minus input (screened),minus_screened,input,51,89.14993405342102,0.0,89.52991366386414,1
+wikics,44,D1 + 8 homogeneous,plus_ctrl,input,13,88.97906810045242,0.22964078693979695,89.05982971191406,20
+wikics,44,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,88.97906810045242,0.22964078693979695,89.05982971191406,20
+wikics,44,objective alone,alone,objective,10,88.72276544570923,0.0,89.10256624221802,1
+wikics,44,D1 + objective,plus,objective,15,88.72276544570923,0.0,89.05982971191406,1
+wikics,44,library minus objective,minus,objective,58,88.97907137870789,0.0,89.70085382461548,1
+wikics,44,D1 + objective (screened),plus_screened,objective,15,88.72276544570923,0.0,89.05982971191406,1
+wikics,44,library minus objective (screened),minus_screened,objective,50,89.02178406715393,0.0,89.57265019416809,1
+wikics,44,D1 + 10 homogeneous,plus_ctrl,objective,15,88.92140179872513,0.2158252579856315,89.01709318161011,20
+wikics,44,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,88.92140179872513,0.2158252579856315,89.01709318161011,20
+wikics,44,D1 + encoder:GAT,plus_sub,encoder:GAT,10,88.423752784729,0.0,89.05982971191406,1
+wikics,44,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,10,88.423752784729,0.0,89.05982971191406,1
+wikics,44,D1 + encoder:GCN,plus_sub,encoder:GCN,10,88.59461545944214,0.0,88.37606906890869,1
+wikics,44,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,7,88.72276544570923,0.0,89.10256624221802,1
+wikics,44,D1 + encoder:GIN,plus_sub,encoder:GIN,10,87.01409697532654,0.0,87.69230842590332,1
+wikics,44,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,5,88.85091543197632,0.0,88.93162608146667,1
+wikics,44,D1 + encoder:MLP,plus_sub,encoder:MLP,10,88.03929686546326,0.0,88.88888955116272,1
+wikics,44,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,10,88.03929686546326,0.0,88.88888955116272,1
+wikics,44,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,88.97907137870789,0.0,89.1452968120575,1
+wikics,44,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,88.97907137870789,0.0,89.1452968120575,1
+wikics,44,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,88.29560279846191,0.0,88.63247632980347,1
+wikics,44,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",17,88.80820274353027,0.0,89.10256624221802,1
+wikics,44,library (all axes),lib,,68,88.93635272979736,0.0,89.65811729431152,1
+wikics,44,D1 + 63 homogeneous,lib_ctrl,,68,88.93635272979736,0.0,89.2307698726654,1
+wikics,44,D1 (screened),base_screened,,5,88.85091543197632,0.0,88.93162608146667,1
+wikics,44,library (screened),lib_screened,,59,89.06450271606445,0.0,89.57265019416809,1
+wikics,44,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,88.93635272979736,0.0,89.2307698726654,1
+wikics,45,D1,base,,5,87.2276782989502,0.0,89.31623697280884,1
+wikics,45,encoder alone,alone,encoder,25,86.75779700279236,0.0,88.63247632980347,1
+wikics,45,D1 + encoder,plus,encoder,30,86.97137832641602,0.0,89.05982971191406,1
+wikics,45,library minus encoder,minus,encoder,43,88.08201551437378,0.0,90.12820720672607,1
+wikics,45,D1 + encoder (screened),plus_screened,encoder,18,87.61213421821594,0.0,89.57265019416809,1
+wikics,45,library minus encoder (screened),minus_screened,encoder,43,88.08201551437378,0.0,90.12820720672607,1
+wikics,45,D1 + 25 homogeneous,plus_ctrl,encoder,30,87.17855632305145,0.1644874343121952,89.2307698726654,20
+wikics,45,D1 + 25 homogeneous (screened),plus_ctrl_screened,encoder,30,87.17855632305145,0.1644874343121952,89.2307698726654,20
+wikics,45,view alone,alone,view,10,87.86843419075012,0.0,89.78632688522339,1
+wikics,45,D1 + view,plus,view,15,87.91114687919617,0.0,89.74359035491943,1
+wikics,45,library minus view,minus,view,58,87.86843419075012,0.0,89.31623697280884,1
+wikics,45,D1 + view (screened),plus_screened,view,15,87.91114687919617,0.0,89.74359035491943,1
+wikics,45,library minus view (screened),minus_screened,view,46,87.61213421821594,0.0,89.52991366386414,1
+wikics,45,D1 + 10 homogeneous,plus_ctrl,view,15,87.13583946228027,0.18730919051269496,89.01709318161011,20
+wikics,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,view,15,87.13583946228027,0.18730919051269496,89.01709318161011,20
+wikics,45,propagation alone,alone,propagation,10,87.05681562423706,0.0,88.33333253860474,1
+wikics,45,D1 + propagation,plus,propagation,15,87.61213421821594,0.0,88.63247632980347,1
+wikics,45,library minus propagation,minus,propagation,58,88.08201551437378,0.0,89.87179398536682,1
+wikics,45,D1 + propagation (screened),plus_screened,propagation,15,87.61213421821594,0.0,88.63247632980347,1
+wikics,45,library minus propagation (screened),minus_screened,propagation,46,88.1247341632843,0.0,90.29914736747742,1
+wikics,45,D1 + 10 homogeneous,plus_ctrl,propagation,15,87.11661696434021,0.1968684557465535,89.01709318161011,20
+wikics,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,propagation,15,87.11661696434021,0.1968684557465535,89.01709318161011,20
+wikics,45,input alone,alone,input,8,87.86843419075012,0.0,89.40171003341675,1
+wikics,45,D1 + input,plus,input,13,87.91114687919617,0.0,89.61538672447205,1
+wikics,45,library minus input,minus,input,60,88.03929686546326,0.0,89.65811729431152,1
+wikics,45,D1 + input (screened),plus_screened,input,13,87.91114687919617,0.0,89.61538672447205,1
+wikics,45,library minus input (screened),minus_screened,input,48,88.21016550064087,0.0,90.04273414611816,1
+wikics,45,D1 + 8 homogeneous,plus_ctrl,input,13,87.14651793241501,0.16648500075259035,89.18803334236145,20
+wikics,45,D1 + 8 homogeneous (screened),plus_ctrl_screened,input,13,87.14651793241501,0.16648500075259035,89.18803334236145,20
+wikics,45,objective alone,alone,objective,10,87.05681562423706,0.0,89.1452968120575,1
+wikics,45,D1 + objective,plus,objective,15,87.14224696159363,0.0,89.31623697280884,1
+wikics,45,library minus objective,minus,objective,58,88.1247341632843,0.0,89.78632688522339,1
+wikics,45,D1 + objective (screened),plus_screened,objective,15,87.14224696159363,0.0,89.31623697280884,1
+wikics,45,library minus objective (screened),minus_screened,objective,46,88.21016550064087,0.0,90.2136743068695,1
+wikics,45,D1 + 10 homogeneous,plus_ctrl,objective,15,87.17855542898178,0.17832643249317529,89.01709318161011,20
+wikics,45,D1 + 10 homogeneous (screened),plus_ctrl_screened,objective,15,87.17855542898178,0.17832643249317529,89.01709318161011,20
+wikics,45,D1 + encoder:GAT,plus_sub,encoder:GAT,10,87.18496561050415,0.0,88.71794939041138,1
+wikics,45,D1 + encoder:GAT (screened),plus_sub_screened,encoder:GAT,8,87.65484690666199,0.0,89.40171003341675,1
+wikics,45,D1 + encoder:GCN,plus_sub,encoder:GCN,10,87.01409697532654,0.0,88.46153616905212,1
+wikics,45,D1 + encoder:GCN (screened),plus_sub_screened,encoder:GCN,5,87.2276782989502,0.0,89.31623697280884,1
+wikics,45,D1 + encoder:GIN,plus_sub,encoder:GIN,10,83.3404541015625,0.0,85.42734980583191,1
+wikics,45,D1 + encoder:GIN (screened),plus_sub_screened,encoder:GIN,5,87.2276782989502,0.0,89.31623697280884,1
+wikics,45,D1 + encoder:MLP,plus_sub,encoder:MLP,10,87.0995283126831,0.0,88.76068592071533,1
+wikics,45,D1 + encoder:MLP (screened),plus_sub_screened,encoder:MLP,10,87.0995283126831,0.0,88.76068592071533,1
+wikics,45,D1 + encoder:TransformerConv,plus_sub,encoder:TransformerConv,10,87.27039694786072,0.0,89.61538672447205,1
+wikics,45,D1 + encoder:TransformerConv (screened),plus_sub_screened,encoder:TransformerConv,10,87.27039694786072,0.0,89.61538672447205,1
+wikics,45,"D1 + encoder (GNNs, no MLP)",plus_sub,"encoder (GNNs, no MLP)",25,86.45877838134766,0.0,88.29059600830078,1
+wikics,45,"D1 + encoder (GNNs, no MLP) (screened)",plus_sub_screened,"encoder (GNNs, no MLP)",13,87.5266969203949,0.0,89.74359035491943,1
+wikics,45,library (all axes),lib,,68,87.91114687919617,0.0,89.87179398536682,1
+wikics,45,D1 + 63 homogeneous,lib_ctrl,,68,87.31311559677124,0.0,89.40171003341675,1
+wikics,45,D1 (screened),base_screened,,5,87.2276782989502,0.0,89.31623697280884,1
+wikics,45,library (screened),lib_screened,,56,88.1247341632843,0.0,90.08547067642212,1
+wikics,45,D1 + 63 homogeneous (screened),lib_ctrl_screened,,68,87.31311559677124,0.0,89.40171003341675,1

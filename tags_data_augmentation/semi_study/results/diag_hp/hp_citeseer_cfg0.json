@@ -1,0 +1,1 @@
+{"best": {"hidden_dim": 64, "num_layers": 3, "dropout": 0.7, "lr": 0.01, "weight_decay": 0.005, "early_stop": 50}}

@@ -1,0 +1,801 @@
+dataset,llm,protocol,seed,rep,subset,head,n_members,val,test,f1,head_params,created
+cora,llama_3.2_1B,supervised,42,0,all,uniform,68,91.51,89.3,88.17,,2026-10-26 01:36
+cora,llama_3.2_1B,supervised,42,0,all,uniform_screened,55,90.96,89.67,88.31,,2026-10-26 01:36
+cora,llama_3.2_1B,supervised,42,0,all,learnable,68,92.07,88.56,86.8,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-26 01:37
+cora,llama_3.2_1B,supervised,42,0,all,learnable_screened,55,92.25,88.19,86.34,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.5, 'learning_rate': 0.01}",2026-10-26 01:38
+cora,llama_3.2_1B,supervised,42,0,init,uniform,5,88.56,89.3,88.29,,2026-10-26 01:38
+cora,llama_3.2_1B,supervised,42,0,init,uniform_screened,5,88.56,89.3,88.29,,2026-10-26 01:38
+cora,llama_3.2_1B,supervised,42,0,init,learnable,5,90.04,88.93,87.75,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,init,learnable_screened,5,90.04,88.93,87.75,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:init,uniform,5,88.56,89.3,88.29,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:init,uniform_screened,5,88.56,89.3,88.29,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:init,uniform,63,91.51,89.11,87.8,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:init,uniform_screened,50,90.77,89.48,88.18,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:encoder,uniform,25,91.14,88.19,87.06,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:encoder,uniform_screened,19,88.38,88.56,87.24,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:encoder,uniform,43,91.14,89.48,88.21,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:encoder,uniform_screened,40,91.14,89.48,88.21,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:view,uniform,10,90.59,88.75,87.37,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:view,uniform_screened,7,90.77,88.75,87.37,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:view,uniform,58,90.77,88.93,87.84,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:view,uniform_screened,51,90.22,89.11,87.64,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:propagation,uniform,10,90.22,87.45,85.43,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:propagation,uniform_screened,10,90.22,87.45,85.43,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:propagation,uniform,58,91.33,89.48,88.3,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:propagation,uniform_screened,45,90.77,89.3,88.07,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:input,uniform,8,89.11,90.22,89.58,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:input,uniform_screened,8,89.11,90.22,89.58,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:input,uniform,60,91.51,88.93,87.64,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:input,uniform_screened,47,91.14,89.48,88.15,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:objective,uniform,10,89.48,89.3,88.78,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,axis:objective,uniform_screened,10,89.48,89.3,88.78,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:objective,uniform,58,91.51,89.11,87.8,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,42,0,minus:objective,uniform_screened,45,91.14,89.67,88.31,,2026-10-26 01:39
+cora,llama_3.2_1B,supervised,43,0,all,uniform,68,92.62,87.82,86.32,,2026-10-26 01:43
+cora,llama_3.2_1B,supervised,43,0,all,uniform_screened,61,92.62,87.82,86.32,,2026-10-26 01:43
+cora,llama_3.2_1B,supervised,43,0,all,learnable,68,93.36,87.64,86.13,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 01:45
+cora,llama_3.2_1B,supervised,43,0,all,learnable_screened,61,93.54,88.56,86.97,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 01:46
+cora,llama_3.2_1B,supervised,43,0,init,uniform,5,92.99,86.53,84.57,,2026-10-26 01:46
+cora,llama_3.2_1B,supervised,43,0,init,uniform_screened,5,92.99,86.53,84.57,,2026-10-26 01:46
+cora,llama_3.2_1B,supervised,43,0,init,learnable,5,93.54,85.98,84.2,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 01:46
+cora,llama_3.2_1B,supervised,43,0,init,learnable_screened,5,93.54,85.98,84.2,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:init,uniform,5,92.99,86.53,84.57,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:init,uniform_screened,5,92.99,86.53,84.57,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:init,uniform,63,92.62,88.19,86.89,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:init,uniform_screened,56,92.62,88.01,86.61,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:encoder,uniform,25,92.25,86.9,85.11,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:encoder,uniform_screened,20,92.44,87.08,85.36,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:encoder,uniform,43,92.8,88.19,86.86,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:encoder,uniform_screened,43,92.8,88.19,86.86,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:view,uniform,10,92.07,88.56,87.28,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:view,uniform_screened,10,92.07,88.56,87.28,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:view,uniform,58,92.8,86.9,85.04,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:view,uniform_screened,51,92.99,87.08,85.45,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:propagation,uniform,10,92.07,88.01,86.26,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:propagation,uniform_screened,10,92.07,88.01,86.26,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:propagation,uniform,58,92.8,87.64,86.04,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:propagation,uniform_screened,51,92.62,88.01,86.61,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:input,uniform,8,92.25,86.9,85.08,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:input,uniform_screened,8,92.25,86.9,85.08,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:input,uniform,60,92.8,87.82,86.32,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:input,uniform_screened,53,92.62,88.01,86.66,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:objective,uniform,10,92.8,86.9,85.14,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,axis:objective,uniform_screened,10,92.8,86.9,85.14,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:objective,uniform,58,92.8,87.82,86.32,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,43,0,minus:objective,uniform_screened,51,92.62,87.82,86.37,,2026-10-26 01:47
+cora,llama_3.2_1B,supervised,44,0,all,uniform,68,92.44,90.04,88.82,,2026-10-26 01:51
+cora,llama_3.2_1B,supervised,44,0,all,uniform_screened,63,92.07,89.67,88.32,,2026-10-26 01:51
+cora,llama_3.2_1B,supervised,44,0,all,learnable,68,93.17,88.93,87.76,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 01:53
+cora,llama_3.2_1B,supervised,44,0,all,learnable_screened,63,93.54,89.3,87.94,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,init,uniform,5,91.51,89.48,88.3,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,init,uniform_screened,5,91.51,89.48,88.3,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,init,learnable,5,91.88,89.11,88.21,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.5, 'learning_rate': 0.001}",2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,init,learnable_screened,5,91.88,89.11,88.21,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.5, 'learning_rate': 0.001}",2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:init,uniform,5,91.51,89.48,88.3,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:init,uniform_screened,5,91.51,89.48,88.3,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:init,uniform,63,92.25,90.22,89.02,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:init,uniform_screened,58,92.44,89.85,88.52,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:encoder,uniform,25,90.77,90.04,88.94,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:encoder,uniform_screened,21,90.96,90.04,89.18,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:encoder,uniform,43,92.25,89.85,88.59,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:encoder,uniform_screened,43,92.25,89.85,88.59,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:view,uniform,10,92.62,89.11,87.9,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:view,uniform_screened,10,92.62,89.11,87.9,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:view,uniform,58,91.51,90.04,88.98,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:view,uniform_screened,53,91.51,90.04,88.84,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:propagation,uniform,10,92.07,89.67,88.47,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:propagation,uniform_screened,10,92.07,89.67,88.47,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:propagation,uniform,58,92.44,89.85,88.69,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:propagation,uniform_screened,53,92.44,89.48,87.98,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:input,uniform,8,91.33,89.11,88.2,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:input,uniform_screened,8,91.33,89.11,88.2,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:input,uniform,60,92.25,90.04,88.82,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:input,uniform_screened,55,92.25,89.85,88.52,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:objective,uniform,10,90.96,89.11,87.79,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,axis:objective,uniform_screened,10,90.96,89.11,87.79,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:objective,uniform,58,92.25,90.22,89.02,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,44,0,minus:objective,uniform_screened,53,92.62,90.04,88.72,,2026-10-26 01:54
+cora,llama_3.2_1B,supervised,45,0,all,uniform,68,90.59,90.96,89.55,,2026-10-26 01:59
+cora,llama_3.2_1B,supervised,45,0,all,uniform_screened,58,90.96,90.96,89.55,,2026-10-26 01:59
+cora,llama_3.2_1B,supervised,45,0,all,learnable,68,91.7,89.85,88.36,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 02:01
+cora,llama_3.2_1B,supervised,45,0,all,learnable_screened,58,91.88,89.85,87.95,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,init,uniform,5,90.96,90.41,88.9,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,init,uniform_screened,5,90.96,90.41,88.9,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,init,learnable,5,91.33,88.93,87.1,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,init,learnable_screened,5,91.33,88.93,87.1,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:init,uniform,5,90.96,90.41,88.9,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:init,uniform_screened,5,90.96,90.41,88.9,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:init,uniform,63,90.59,91.14,89.7,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:init,uniform_screened,53,91.14,90.77,89.27,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:encoder,uniform,25,90.41,90.59,89.34,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:encoder,uniform_screened,19,90.96,89.3,87.68,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:encoder,uniform,43,90.59,90.96,89.36,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:encoder,uniform_screened,39,90.96,90.77,89.01,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:view,uniform,10,90.04,90.41,88.73,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:view,uniform_screened,10,90.04,90.41,88.73,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:view,uniform,58,91.14,90.96,89.62,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:view,uniform_screened,49,91.33,90.59,89.26,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:propagation,uniform,10,89.85,90.59,89.09,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:propagation,uniform_screened,10,89.85,90.59,89.09,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:propagation,uniform,58,90.59,90.96,89.36,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:propagation,uniform_screened,49,90.96,90.96,89.69,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:input,uniform,8,90.04,90.04,88.38,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:input,uniform_screened,8,90.04,90.04,88.38,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:input,uniform,60,90.59,91.33,89.97,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:input,uniform_screened,50,90.96,91.14,89.85,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:objective,uniform,10,90.41,90.41,88.94,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,axis:objective,uniform_screened,7,91.33,90.59,88.91,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:objective,uniform,58,90.59,91.14,89.7,,2026-10-26 02:02
+cora,llama_3.2_1B,supervised,45,0,minus:objective,uniform_screened,51,90.96,90.41,88.84,,2026-10-26 02:02
+citeseer,llama_3.2_1B,supervised,43,0,all,uniform,68,80.53,78.37,74.56,,2026-10-26 02:14
+citeseer,llama_3.2_1B,supervised,43,0,all,uniform_screened,56,81.0,78.37,74.35,,2026-10-26 02:14
+citeseer,llama_3.2_1B,supervised,43,0,all,learnable,68,82.1,77.74,73.74,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 02:16
+citeseer,llama_3.2_1B,supervised,43,0,all,learnable_screened,56,82.1,77.74,73.81,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,init,uniform,5,79.12,77.59,72.75,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,init,uniform_screened,5,79.12,77.59,72.75,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,init,learnable,5,80.38,78.53,75.39,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,init,learnable_screened,5,80.38,78.53,75.39,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:init,uniform,5,79.12,77.59,72.75,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:init,uniform_screened,5,79.12,77.59,72.75,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:init,uniform,63,80.53,78.37,74.56,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:init,uniform_screened,51,81.16,78.53,74.72,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:encoder,uniform,25,80.22,78.37,73.9,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:encoder,uniform_screened,18,81.48,78.68,74.53,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:encoder,uniform,43,80.85,78.53,74.91,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:encoder,uniform_screened,38,80.69,78.37,74.77,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:view,uniform,10,81.0,78.21,75.15,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:view,uniform_screened,10,81.0,78.21,75.15,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:view,uniform,58,79.75,78.06,73.75,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:view,uniform_screened,46,80.53,78.53,74.22,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:propagation,uniform,10,80.22,79.0,75.26,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:propagation,uniform_screened,10,80.22,79.0,75.26,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:propagation,uniform,58,80.53,78.53,74.75,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:propagation,uniform_screened,46,81.0,78.21,74.61,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:input,uniform,8,78.96,77.9,75.09,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:input,uniform_screened,3,80.22,78.84,75.06,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:input,uniform,60,80.53,78.53,74.5,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:input,uniform_screened,53,81.0,78.37,74.56,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:objective,uniform,10,79.43,77.59,72.46,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,axis:objective,uniform_screened,10,79.43,77.59,72.46,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:objective,uniform,58,80.53,78.37,74.57,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,43,0,minus:objective,uniform_screened,46,81.16,79.0,75.38,,2026-10-26 02:17
+citeseer,llama_3.2_1B,supervised,45,0,all,uniform,68,79.28,78.68,74.21,,2026-10-26 02:29
+citeseer,llama_3.2_1B,supervised,45,0,all,uniform_screened,60,79.28,78.68,74.21,,2026-10-26 02:29
+citeseer,llama_3.2_1B,supervised,45,0,all,learnable,68,79.91,79.47,74.66,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 02:30
+citeseer,llama_3.2_1B,supervised,45,0,all,learnable_screened,60,80.06,77.59,72.93,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,init,uniform,5,77.24,78.37,72.52,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,init,uniform_screened,5,77.24,78.37,72.52,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,init,learnable,5,79.12,78.37,73.7,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,init,learnable_screened,5,79.12,78.37,73.7,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:init,uniform,5,77.24,78.37,72.52,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:init,uniform_screened,5,77.24,78.37,72.52,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:init,uniform,63,79.12,78.84,74.34,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:init,uniform_screened,55,79.12,78.68,74.21,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:encoder,uniform,25,79.12,78.53,73.53,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:encoder,uniform_screened,23,78.96,78.68,73.7,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:encoder,uniform,43,78.96,78.06,73.66,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:encoder,uniform_screened,39,78.65,78.21,73.8,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:view,uniform,10,78.49,78.21,73.8,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:view,uniform_screened,10,78.49,78.21,73.8,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:view,uniform,58,79.28,78.68,73.66,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:view,uniform_screened,50,79.28,79.0,73.97,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:propagation,uniform,10,78.18,78.21,73.18,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:propagation,uniform_screened,10,78.18,78.21,73.18,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:propagation,uniform,58,79.28,78.68,74.22,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:propagation,uniform_screened,50,79.12,78.53,74.08,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:input,uniform,8,78.02,78.21,73.42,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:input,uniform_screened,4,77.71,77.27,71.44,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:input,uniform,60,79.28,78.68,74.22,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:input,uniform_screened,56,79.28,78.68,74.22,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:objective,uniform,10,77.71,79.0,73.4,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,axis:objective,uniform_screened,10,77.71,79.0,73.4,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:objective,uniform,58,79.12,78.84,74.36,,2026-10-26 02:32
+citeseer,llama_3.2_1B,supervised,45,0,minus:objective,uniform_screened,50,78.81,78.53,74.08,,2026-10-26 02:32
+pubmed,llama_3.2_1B,supervised,43,0,all,uniform,68,95.16,94.78,94.16,,2026-10-26 03:00
+pubmed,llama_3.2_1B,supervised,43,0,all,uniform_screened,50,95.21,94.85,94.24,,2026-10-26 03:00
+pubmed,llama_3.2_1B,supervised,43,0,all,learnable,68,95.43,95.23,94.68,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-26 03:01
+pubmed,llama_3.2_1B,supervised,43,0,all,learnable_screened,50,95.59,94.78,94.18,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 03:02
+pubmed,llama_3.2_1B,supervised,43,0,init,uniform,5,95.23,94.6,93.98,,2026-10-26 03:02
+pubmed,llama_3.2_1B,supervised,43,0,init,uniform_screened,4,95.31,94.85,94.26,,2026-10-26 03:02
+pubmed,llama_3.2_1B,supervised,43,0,init,learnable,5,95.64,95.18,94.66,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.5, 'learning_rate': 0.001}",2026-10-26 03:02
+pubmed,llama_3.2_1B,supervised,43,0,init,learnable_screened,4,95.64,95.21,94.68,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:init,uniform,5,95.23,94.6,93.98,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:init,uniform_screened,4,95.31,94.85,94.26,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:init,uniform,63,95.11,94.78,94.16,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:init,uniform_screened,46,95.21,94.83,94.22,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:encoder,uniform,25,94.57,93.97,93.27,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:encoder,uniform_screened,15,94.88,94.75,94.13,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:encoder,uniform,43,95.08,94.8,94.19,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:encoder,uniform_screened,35,95.16,94.9,94.3,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:view,uniform,10,94.98,94.65,94.03,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:view,uniform_screened,8,95.0,94.88,94.3,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:view,uniform,58,95.03,94.32,93.67,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:view,uniform_screened,42,95.21,94.9,94.26,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:propagation,uniform,10,93.84,93.03,92.33,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:propagation,uniform_screened,8,94.04,93.2,92.47,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:propagation,uniform,58,95.11,94.8,94.19,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:propagation,uniform_screened,42,95.11,94.9,94.29,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:input,uniform,8,95.36,94.75,94.15,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:input,uniform_screened,7,95.28,95.01,94.45,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:input,uniform,60,95.05,94.78,94.16,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:input,uniform_screened,43,95.13,94.83,94.22,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:objective,uniform,10,95.38,94.7,94.09,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,axis:objective,uniform_screened,8,95.23,95.11,94.54,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:objective,uniform,58,95.08,94.78,94.16,,2026-10-26 03:03
+pubmed,llama_3.2_1B,supervised,43,0,minus:objective,uniform_screened,42,95.18,94.83,94.22,,2026-10-26 03:03
+wikics,llama_3.2_1B,supervised,42,0,all,uniform,68,83.29,84.19,84.6,,2026-10-26 05:54
+wikics,llama_3.2_1B,supervised,42,0,all,uniform_screened,60,88.55,89.02,88.24,,2026-10-26 05:54
+wikics,llama_3.2_1B,supervised,42,0,all,learnable,68,89.36,89.15,88.34,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.0001}",2026-10-26 05:55
+wikics,llama_3.2_1B,supervised,42,0,all,learnable_screened,60,89.36,88.68,87.83,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-26 05:56
+wikics,llama_3.2_1B,supervised,42,0,init,uniform,5,88.38,88.3,87.23,,2026-10-26 05:56
+wikics,llama_3.2_1B,supervised,42,0,init,uniform_screened,5,88.38,88.3,87.23,,2026-10-26 05:56
+wikics,llama_3.2_1B,supervised,42,0,init,learnable,5,89.15,88.21,86.94,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,init,learnable_screened,5,89.15,88.21,86.94,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:init,uniform,5,88.38,88.3,87.23,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:init,uniform_screened,5,88.38,88.3,87.23,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:init,uniform,63,82.95,83.81,84.21,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:init,uniform_screened,55,88.5,88.89,88.15,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:encoder,uniform,25,69.49,69.63,70.17,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:encoder,uniform_screened,17,88.5,88.98,88.27,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:encoder,uniform,43,88.5,88.94,88.11,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:encoder,uniform_screened,43,88.5,88.94,88.11,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:view,uniform,10,88.33,88.64,87.86,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:view,uniform_screened,10,88.33,88.64,87.86,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:view,uniform,58,78.68,79.75,80.18,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:view,uniform_screened,50,88.72,88.64,87.9,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:propagation,uniform,10,87.31,88.12,87.16,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:propagation,uniform_screened,10,87.31,88.12,87.16,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:propagation,uniform,58,82.65,83.81,84.09,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:propagation,uniform_screened,50,88.59,88.89,88.09,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:input,uniform,8,89.06,88.81,88.06,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:input,uniform_screened,8,89.06,88.81,88.06,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:input,uniform,60,82.39,83.72,84.02,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:input,uniform_screened,52,88.46,89.06,88.37,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:objective,uniform,10,88.59,88.59,87.76,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,axis:objective,uniform_screened,10,88.59,88.59,87.76,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:objective,uniform,58,82.39,83.64,83.93,,2026-10-26 05:57
+wikics,llama_3.2_1B,supervised,42,0,minus:objective,uniform_screened,50,88.5,88.98,88.24,,2026-10-26 05:57
+pubmed,llama_3.2_1B,supervised,43,1,all,uniform,68,95.08,94.55,93.91,,2026-10-27 21:05
+pubmed,llama_3.2_1B,supervised,43,1,all,uniform_screened,47,95.11,94.62,93.98,,2026-10-27 21:05
+pubmed,llama_3.2_1B,supervised,43,1,all,learnable,68,95.61,95.08,94.53,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.01}",2026-10-27 21:07
+pubmed,llama_3.2_1B,supervised,43,1,all,learnable_screened,47,95.59,94.85,94.3,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.001}",2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,init,uniform,5,95.21,94.75,94.15,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,init,uniform_screened,4,95.16,95.01,94.38,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,init,learnable,5,95.49,94.75,94.12,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.01}",2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,init,learnable_screened,4,95.41,94.85,94.21,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:init,uniform,5,95.21,94.75,94.15,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:init,uniform_screened,4,95.16,95.01,94.38,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:init,uniform,63,95.08,94.57,93.93,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:init,uniform_screened,43,95.11,94.62,93.98,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:encoder,uniform,25,94.14,93.53,92.94,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:encoder,uniform_screened,14,95.0,94.62,93.97,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:encoder,uniform,43,95.16,94.55,93.9,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:encoder,uniform_screened,34,95.11,94.68,94.05,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:view,uniform,10,95.18,94.6,93.98,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:view,uniform_screened,8,95.11,94.65,94.03,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:view,uniform,58,94.93,94.37,93.78,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:view,uniform_screened,39,95.28,94.98,94.35,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:propagation,uniform,10,94.01,93.2,92.55,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:propagation,uniform_screened,7,94.45,93.84,93.19,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:propagation,uniform,58,95.08,94.52,93.87,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:propagation,uniform_screened,40,95.13,94.6,93.96,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:input,uniform,8,95.36,94.73,94.11,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:input,uniform_screened,7,95.46,94.88,94.27,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:input,uniform,60,95.11,94.55,93.9,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:input,uniform_screened,40,95.11,94.6,93.96,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:objective,uniform,10,95.38,94.78,94.17,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,axis:objective,uniform_screened,8,95.33,95.16,94.6,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:objective,uniform,58,95.08,94.57,93.93,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,minus:objective,uniform_screened,39,95.08,94.62,93.98,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,d2,uniform,10,95.21,94.6,93.98,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,1,d2,uniform_screened,7,95.16,94.62,94.0,,2026-10-27 21:08
+pubmed,llama_3.2_1B,supervised,43,2,all,uniform,68,95.38,94.9,94.31,,2026-10-27 21:09
+pubmed,llama_3.2_1B,supervised,43,2,all,uniform_screened,48,95.41,95.06,94.48,,2026-10-27 21:09
+pubmed,llama_3.2_1B,supervised,43,2,all,learnable,68,95.46,95.01,94.43,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-27 21:11
+pubmed,llama_3.2_1B,supervised,43,2,all,learnable_screened,48,95.41,94.78,94.15,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,init,uniform,5,95.28,94.6,93.99,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,init,uniform_screened,4,95.11,94.7,94.06,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,init,learnable,5,95.43,94.93,94.32,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.01}",2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,init,learnable_screened,4,95.43,94.88,94.23,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.001}",2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:init,uniform,5,95.28,94.6,93.99,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:init,uniform_screened,4,95.11,94.7,94.06,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:init,uniform,63,95.41,94.88,94.29,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:init,uniform_screened,44,95.41,95.06,94.48,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:encoder,uniform,25,94.42,93.76,93.07,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:encoder,uniform_screened,14,94.88,94.45,93.79,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:encoder,uniform,43,95.43,94.93,94.34,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:encoder,uniform_screened,34,95.41,95.06,94.48,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:view,uniform,10,95.26,94.83,94.2,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:view,uniform_screened,8,95.28,94.93,94.31,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:view,uniform,58,94.95,94.3,93.64,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:view,uniform_screened,40,95.23,94.98,94.34,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:propagation,uniform,10,93.91,93.0,92.31,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:propagation,uniform_screened,8,94.04,93.46,92.77,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:propagation,uniform,58,95.41,94.9,94.31,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:propagation,uniform_screened,41,95.43,95.06,94.48,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:input,uniform,8,95.0,94.52,93.9,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:input,uniform_screened,7,95.08,94.8,94.17,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:input,uniform,60,95.36,94.9,94.3,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:input,uniform_screened,41,95.36,95.03,94.45,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:objective,uniform,10,95.43,94.8,94.19,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,axis:objective,uniform_screened,8,95.31,95.11,94.5,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:objective,uniform,58,95.33,94.9,94.31,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,minus:objective,uniform_screened,40,95.46,95.03,94.45,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,d2,uniform,10,95.23,94.9,94.29,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,2,d2,uniform_screened,7,95.28,94.98,94.37,,2026-10-27 21:12
+pubmed,llama_3.2_1B,supervised,43,3,all,uniform,68,95.08,94.88,94.27,,2026-10-27 21:13
+pubmed,llama_3.2_1B,supervised,43,3,all,uniform_screened,46,95.11,95.11,94.53,,2026-10-27 21:13
+pubmed,llama_3.2_1B,supervised,43,3,all,learnable,68,95.54,95.13,94.61,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-27 21:14
+pubmed,llama_3.2_1B,supervised,43,3,all,learnable_screened,46,95.49,94.73,94.11,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-27 21:15
+pubmed,llama_3.2_1B,supervised,43,3,init,uniform,5,95.21,94.6,93.95,,2026-10-27 21:15
+pubmed,llama_3.2_1B,supervised,43,3,init,uniform_screened,4,95.08,94.83,94.18,,2026-10-27 21:15
+pubmed,llama_3.2_1B,supervised,43,3,init,learnable,5,95.38,94.75,94.17,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,init,learnable_screened,4,95.28,94.93,94.31,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:init,uniform,5,95.21,94.6,93.95,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:init,uniform_screened,4,95.08,94.83,94.18,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:init,uniform,63,95.03,94.88,94.28,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:init,uniform_screened,42,95.08,95.11,94.53,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:encoder,uniform,25,93.53,92.7,91.94,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:encoder,uniform_screened,12,94.95,94.65,94.03,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:encoder,uniform,43,95.16,95.01,94.42,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:encoder,uniform_screened,34,95.13,95.16,94.6,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:view,uniform,10,95.11,95.03,94.49,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:view,uniform_screened,8,95.11,95.06,94.51,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:view,uniform,58,94.4,93.61,92.91,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:view,uniform_screened,38,95.21,95.01,94.37,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:propagation,uniform,10,94.04,93.26,92.54,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:propagation,uniform_screened,7,94.32,93.97,93.32,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:propagation,uniform,58,95.03,94.95,94.37,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:propagation,uniform_screened,39,95.11,95.11,94.55,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:input,uniform,8,95.23,94.88,94.28,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:input,uniform_screened,7,95.21,95.06,94.42,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:input,uniform,60,95.05,94.8,94.2,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:input,uniform_screened,39,95.08,95.08,94.5,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:objective,uniform,10,95.26,94.73,94.1,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,axis:objective,uniform_screened,8,95.21,95.01,94.4,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:objective,uniform,58,95.05,94.88,94.28,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,minus:objective,uniform_screened,38,95.11,95.11,94.53,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,d2,uniform,10,95.08,95.01,94.46,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,3,d2,uniform_screened,6,95.05,95.08,94.54,,2026-10-27 21:16
+pubmed,llama_3.2_1B,supervised,43,4,all,uniform,68,94.9,94.68,94.0,,2026-10-27 21:17
+pubmed,llama_3.2_1B,supervised,43,4,all,uniform_screened,48,94.95,94.93,94.33,,2026-10-27 21:17
+pubmed,llama_3.2_1B,supervised,43,4,all,learnable,68,95.33,94.83,94.25,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-27 21:18
+pubmed,llama_3.2_1B,supervised,43,4,all,learnable_screened,48,95.56,94.73,94.15,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-27 21:19
+pubmed,llama_3.2_1B,supervised,43,4,init,uniform,5,95.23,94.7,94.09,,2026-10-27 21:19
+pubmed,llama_3.2_1B,supervised,43,4,init,uniform_screened,4,95.31,95.06,94.46,,2026-10-27 21:19
+pubmed,llama_3.2_1B,supervised,43,4,init,learnable,5,95.69,95.08,94.54,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-27 21:19
+pubmed,llama_3.2_1B,supervised,43,4,init,learnable_screened,4,95.69,95.08,94.54,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:init,uniform,5,95.23,94.7,94.09,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:init,uniform_screened,4,95.31,95.06,94.46,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:init,uniform,63,94.9,94.65,93.96,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:init,uniform_screened,44,95.0,94.93,94.33,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:encoder,uniform,25,93.86,93.15,92.22,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:encoder,uniform_screened,14,94.93,94.73,94.04,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:encoder,uniform,43,94.98,94.9,94.3,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:encoder,uniform_screened,34,94.95,94.95,94.36,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:view,uniform,10,94.88,94.7,94.06,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:view,uniform_screened,8,94.88,94.73,94.09,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:view,uniform,58,94.52,94.04,93.26,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:view,uniform_screened,40,95.28,95.01,94.37,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:propagation,uniform,10,93.86,93.1,92.42,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:propagation,uniform_screened,8,94.07,93.36,92.65,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:propagation,uniform,58,94.85,94.7,94.02,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:propagation,uniform_screened,41,94.98,94.98,94.39,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:input,uniform,8,95.41,94.73,94.13,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:input,uniform_screened,7,95.43,94.73,94.13,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:input,uniform,60,94.85,94.68,93.99,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:input,uniform_screened,41,95.0,94.88,94.26,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:objective,uniform,10,95.41,94.88,94.28,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,axis:objective,uniform_screened,8,95.26,95.21,94.65,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:objective,uniform,58,94.85,94.62,93.93,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,minus:objective,uniform_screened,40,94.98,94.85,94.23,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,d2,uniform,10,94.83,94.62,93.95,,2026-10-27 21:20
+pubmed,llama_3.2_1B,supervised,43,4,d2,uniform_screened,7,94.88,94.65,93.99,,2026-10-27 21:20
+wikics,llama_3.2_1B,supervised,42,1,all,uniform,68,88.46,88.81,88.12,,2026-10-27 21:22
+wikics,llama_3.2_1B,supervised,42,1,all,uniform_screened,62,88.68,88.94,88.26,,2026-10-27 21:22
+wikics,llama_3.2_1B,supervised,42,1,all,learnable,68,89.27,89.45,88.9,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.5, 'learning_rate': 0.0001}",2026-10-27 21:23
+wikics,llama_3.2_1B,supervised,42,1,all,learnable_screened,62,89.15,88.34,87.84,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.5, 'learning_rate': 0.0001}",2026-10-27 21:24
+wikics,llama_3.2_1B,supervised,42,1,init,uniform,5,88.55,88.47,87.45,,2026-10-27 21:24
+wikics,llama_3.2_1B,supervised,42,1,init,uniform_screened,5,88.55,88.47,87.45,,2026-10-27 21:24
+wikics,llama_3.2_1B,supervised,42,1,init,learnable,5,88.76,88.34,87.2,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,init,learnable_screened,5,88.76,88.34,87.2,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:init,uniform,5,88.55,88.47,87.45,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:init,uniform_screened,5,88.55,88.47,87.45,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:init,uniform,63,88.33,88.72,88.06,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:init,uniform_screened,57,88.55,88.89,88.22,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:encoder,uniform,25,88.25,88.85,88.04,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:encoder,uniform_screened,19,88.33,89.11,88.25,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:encoder,uniform,43,88.55,88.89,88.29,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:encoder,uniform_screened,43,88.55,88.89,88.29,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:view,uniform,10,88.5,89.06,88.47,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:view,uniform_screened,10,88.5,89.06,88.47,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:view,uniform,58,88.5,88.59,87.72,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:view,uniform_screened,52,88.59,88.81,87.94,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:propagation,uniform,10,86.88,87.74,86.74,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:propagation,uniform_screened,10,86.88,87.74,86.74,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:propagation,uniform,58,88.5,89.02,88.36,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:propagation,uniform_screened,52,88.8,89.06,88.53,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:input,uniform,8,89.06,88.81,88.14,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:input,uniform_screened,8,89.06,88.81,88.14,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:input,uniform,60,88.38,88.81,88.11,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:input,uniform_screened,54,88.46,88.89,88.25,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:objective,uniform,10,88.63,88.42,87.36,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,axis:objective,uniform_screened,10,88.63,88.42,87.36,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:objective,uniform,58,88.33,88.81,88.05,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,minus:objective,uniform_screened,52,88.59,88.94,88.24,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,d2,uniform,10,88.55,89.28,88.61,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,1,d2,uniform_screened,9,88.59,89.15,88.45,,2026-10-27 21:25
+wikics,llama_3.2_1B,supervised,42,2,all,uniform,68,88.38,88.77,87.86,,2026-10-27 22:52
+wikics,llama_3.2_1B,supervised,42,2,all,uniform_screened,60,88.33,88.59,87.7,,2026-10-27 22:52
+wikics,llama_3.2_1B,supervised,42,2,all,learnable,68,89.23,88.47,87.16,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-27 22:54
+wikics,llama_3.2_1B,supervised,42,2,all,learnable_screened,60,89.19,89.15,88.57,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,init,uniform,5,88.46,88.59,87.88,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,init,uniform_screened,5,88.46,88.59,87.88,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,init,learnable,5,88.85,87.91,86.66,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.5, 'learning_rate': 0.001}",2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,init,learnable_screened,5,88.85,87.91,86.66,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.5, 'learning_rate': 0.001}",2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:init,uniform,5,88.46,88.59,87.88,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:init,uniform_screened,5,88.46,88.59,87.88,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:init,uniform,63,88.42,88.81,87.88,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:init,uniform_screened,55,88.33,88.59,87.7,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:encoder,uniform,25,87.69,88.64,87.91,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:encoder,uniform_screened,18,88.33,88.89,88.15,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:encoder,uniform,43,88.29,88.51,87.59,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:encoder,uniform_screened,43,88.29,88.51,87.59,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:view,uniform,10,87.99,88.25,87.16,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:view,uniform_screened,10,87.99,88.25,87.16,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:view,uniform,58,88.76,88.77,87.95,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:view,uniform_screened,50,88.68,88.68,87.85,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:propagation,uniform,10,87.14,88.42,87.53,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:propagation,uniform_screened,10,87.14,88.42,87.53,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:propagation,uniform,58,88.38,88.72,87.83,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:propagation,uniform_screened,50,88.38,88.51,87.6,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:input,uniform,8,89.1,88.77,88.06,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:input,uniform_screened,8,89.1,88.77,88.06,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:input,uniform,60,88.33,88.77,87.85,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:input,uniform_screened,53,88.38,88.64,87.85,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:objective,uniform,10,88.5,88.12,87.11,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,axis:objective,uniform_screened,10,88.5,88.12,87.11,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:objective,uniform,58,88.33,88.81,87.87,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,minus:objective,uniform_screened,50,88.38,88.51,87.57,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,d2,uniform,10,88.03,88.38,87.34,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,2,d2,uniform_screened,8,88.03,88.34,87.31,,2026-10-27 22:55
+wikics,llama_3.2_1B,supervised,42,3,all,uniform,68,88.72,88.85,88.01,,2026-10-28 00:26
+wikics,llama_3.2_1B,supervised,42,3,all,uniform_screened,60,88.85,88.98,88.23,,2026-10-28 00:26
+wikics,llama_3.2_1B,supervised,42,3,all,learnable,68,89.44,89.19,88.04,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.5, 'learning_rate': 0.001}",2026-10-28 00:27
+wikics,llama_3.2_1B,supervised,42,3,all,learnable_screened,60,89.27,89.19,88.3,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.0001}",2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,init,uniform,5,88.42,88.47,87.36,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,init,uniform_screened,5,88.42,88.47,87.36,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,init,learnable,5,88.8,88.72,87.62,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,init,learnable_screened,5,88.8,88.72,87.62,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:init,uniform,5,88.42,88.47,87.36,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:init,uniform_screened,5,88.42,88.47,87.36,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:init,uniform,63,88.72,88.77,87.95,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:init,uniform_screened,55,88.89,88.89,88.17,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:encoder,uniform,25,88.38,88.85,87.98,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:encoder,uniform_screened,18,88.76,89.02,88.23,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:encoder,uniform,43,88.76,88.72,87.91,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:encoder,uniform_screened,43,88.76,88.72,87.91,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:view,uniform,10,88.42,88.72,87.88,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:view,uniform_screened,10,88.42,88.72,87.88,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:view,uniform,58,88.63,88.77,88.07,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:view,uniform_screened,50,88.72,88.81,88.11,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:propagation,uniform,10,87.18,88.25,87.4,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:propagation,uniform_screened,10,87.18,88.25,87.4,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:propagation,uniform,58,88.89,88.81,88.01,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:propagation,uniform_screened,50,88.8,88.94,88.16,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:input,uniform,8,88.97,88.94,88.31,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:input,uniform_screened,8,88.97,88.94,88.31,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:input,uniform,60,88.55,88.68,87.81,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:input,uniform_screened,53,88.63,88.85,88.05,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:objective,uniform,10,88.55,88.3,87.31,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,axis:objective,uniform_screened,10,88.55,88.3,87.31,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:objective,uniform,58,88.85,88.77,87.93,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,minus:objective,uniform_screened,50,88.85,88.85,88.07,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,d2,uniform,10,88.38,88.64,87.78,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,3,d2,uniform_screened,8,88.21,88.72,87.84,,2026-10-28 00:29
+wikics,llama_3.2_1B,supervised,42,4,all,uniform,68,87.22,87.95,86.49,,2026-10-28 01:53
+wikics,llama_3.2_1B,supervised,42,4,all,uniform_screened,59,88.21,88.94,88.27,,2026-10-28 01:53
+wikics,llama_3.2_1B,supervised,42,4,all,learnable,68,89.27,88.3,87.25,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.0001}",2026-10-28 01:55
+wikics,llama_3.2_1B,supervised,42,4,all,learnable_screened,59,89.19,88.98,88.02,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.0001}",2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,init,uniform,5,88.12,88.12,87.05,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,init,uniform_screened,5,88.12,88.12,87.05,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,init,learnable,5,88.68,88.3,87.37,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,init,learnable_screened,5,88.68,88.3,87.37,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:init,uniform,5,88.12,88.12,87.05,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:init,uniform_screened,5,88.12,88.12,87.05,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:init,uniform,63,87.18,87.87,86.44,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:init,uniform_screened,54,88.25,88.98,88.23,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:encoder,uniform,25,78.72,79.71,76.32,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:encoder,uniform_screened,16,88.72,89.11,88.28,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:encoder,uniform,43,88.21,88.68,87.99,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:encoder,uniform_screened,43,88.21,88.68,87.99,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:view,uniform,10,87.82,88.59,87.89,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:view,uniform_screened,10,87.82,88.59,87.89,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:view,uniform,58,84.91,85.6,83.31,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:view,uniform_screened,49,88.85,88.77,87.9,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:propagation,uniform,10,87.18,88.12,87.15,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:propagation,uniform_screened,10,87.18,88.12,87.15,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:propagation,uniform,58,87.14,88.0,86.58,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:propagation,uniform_screened,49,88.33,88.77,88.09,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:input,uniform,8,89.1,89.02,88.29,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:input,uniform_screened,8,89.1,89.02,88.29,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:input,uniform,60,87.05,87.87,86.49,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:input,uniform_screened,51,88.16,89.02,88.28,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:objective,uniform,10,88.59,88.34,87.37,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,axis:objective,uniform_screened,10,88.59,88.34,87.37,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:objective,uniform,58,87.18,87.83,86.46,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,minus:objective,uniform_screened,49,88.25,88.98,88.23,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,d2,uniform,10,87.35,88.47,87.44,,2026-10-28 01:56
+wikics,llama_3.2_1B,supervised,42,4,d2,uniform_screened,8,87.91,88.59,87.83,,2026-10-28 01:56
+pubmed,llama_3.2_1B,supervised,42,0,all,uniform,68,95.0,95.51,94.87,,2026-11-03 03:03
+pubmed,llama_3.2_1B,supervised,42,0,all,uniform_screened,49,95.16,95.64,95.02,,2026-11-03 03:03
+pubmed,llama_3.2_1B,supervised,42,0,all,learnable,68,95.38,95.51,94.88,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.0001}",2026-11-03 03:04
+pubmed,llama_3.2_1B,supervised,42,0,all,learnable_screened,49,95.43,95.61,95.05,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.0001}",2026-11-03 03:05
+pubmed,llama_3.2_1B,supervised,42,0,init,uniform,5,94.93,95.28,94.62,,2026-11-03 03:05
+pubmed,llama_3.2_1B,supervised,42,0,init,uniform_screened,5,94.93,95.28,94.62,,2026-11-03 03:05
+pubmed,llama_3.2_1B,supervised,42,0,init,learnable,5,95.36,95.44,94.81,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.01}",2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,init,learnable_screened,5,95.36,95.44,94.81,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.01}",2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:init,uniform,5,94.93,95.28,94.62,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:init,uniform_screened,5,94.93,95.28,94.62,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:init,uniform,63,95.05,95.56,94.93,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:init,uniform_screened,44,95.21,95.64,95.02,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:encoder,uniform,25,94.67,94.88,94.13,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:encoder,uniform_screened,11,95.08,95.21,94.57,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:encoder,uniform,43,95.11,95.59,94.96,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:encoder,uniform_screened,38,95.18,95.61,94.99,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:view,uniform,10,95.13,95.49,94.83,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:view,uniform_screened,10,95.13,95.49,94.83,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:view,uniform,58,94.72,95.39,94.7,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:view,uniform_screened,39,94.98,95.46,94.83,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:propagation,uniform,10,93.56,94.45,93.66,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:propagation,uniform_screened,5,94.57,95.13,94.35,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:propagation,uniform,58,95.13,95.56,94.92,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:propagation,uniform_screened,44,95.16,95.66,95.05,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:input,uniform,8,95.18,95.54,94.95,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:input,uniform_screened,8,95.18,95.54,94.95,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:input,uniform,60,94.95,95.44,94.77,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:input,uniform_screened,41,95.13,95.61,94.99,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:objective,uniform,10,94.95,95.44,94.83,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,axis:objective,uniform_screened,10,94.95,95.44,94.83,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:objective,uniform,58,95.0,95.51,94.86,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,minus:objective,uniform_screened,39,95.21,95.61,94.99,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,d2,uniform,10,95.08,95.44,94.76,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,42,0,d2,uniform_screened,7,95.13,95.41,94.73,,2026-11-03 03:06
+pubmed,llama_3.2_1B,supervised,44,0,all,uniform,68,94.83,95.46,94.99,,2026-11-03 03:33
+pubmed,llama_3.2_1B,supervised,44,0,all,uniform_screened,40,95.11,95.54,95.08,,2026-11-03 03:33
+pubmed,llama_3.2_1B,supervised,44,0,all,learnable,68,95.16,95.39,94.92,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.001}",2026-11-03 03:34
+pubmed,llama_3.2_1B,supervised,44,0,all,learnable_screened,40,95.21,95.13,94.62,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.5, 'learning_rate': 0.001}",2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,init,uniform,5,94.75,95.13,94.52,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,init,uniform_screened,4,94.9,95.26,94.68,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,init,learnable,5,95.18,95.13,94.62,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.5, 'learning_rate': 0.01}",2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,init,learnable_screened,4,95.18,95.13,94.63,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.01}",2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:init,uniform,5,94.75,95.13,94.52,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:init,uniform_screened,4,94.9,95.26,94.68,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:init,uniform,63,94.8,95.46,94.99,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:init,uniform_screened,36,95.11,95.54,95.08,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:encoder,uniform,25,94.47,94.65,94.03,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:encoder,uniform_screened,9,94.67,95.56,95.03,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:encoder,uniform,43,95.0,95.46,94.99,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:encoder,uniform_screened,31,95.13,95.46,94.99,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:view,uniform,10,95.13,95.46,94.99,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:view,uniform_screened,8,95.21,95.46,94.99,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:view,uniform,58,94.7,94.98,94.38,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:view,uniform_screened,32,94.83,95.59,95.03,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:propagation,uniform,10,94.12,93.97,93.36,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:propagation,uniform_screened,4,94.62,94.83,94.34,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:propagation,uniform,58,94.93,95.44,94.96,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:propagation,uniform_screened,36,95.13,95.51,95.04,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:input,uniform,8,94.95,95.18,94.56,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:input,uniform_screened,7,94.9,95.36,94.78,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:input,uniform,60,94.78,95.44,94.96,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:input,uniform_screened,33,95.05,95.51,95.06,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:objective,uniform,10,94.67,95.13,94.54,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,axis:objective,uniform_screened,8,94.7,95.39,94.81,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:objective,uniform,58,94.83,95.49,95.01,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,minus:objective,uniform_screened,32,95.11,95.46,94.99,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,d2,uniform,10,95.13,95.46,94.99,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,44,0,d2,uniform_screened,7,95.21,95.49,95.02,,2026-11-03 03:35
+pubmed,llama_3.2_1B,supervised,45,0,all,uniform,68,89.8,89.17,89.26,,2026-11-03 04:02
+pubmed,llama_3.2_1B,supervised,45,0,all,uniform_screened,40,95.74,94.62,94.16,,2026-11-03 04:02
+pubmed,llama_3.2_1B,supervised,45,0,all,learnable,68,95.99,94.24,93.76,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.001}",2026-11-03 04:03
+pubmed,llama_3.2_1B,supervised,45,0,all,learnable_screened,40,96.32,94.62,94.2,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.001}",2026-11-03 04:04
+pubmed,llama_3.2_1B,supervised,45,0,init,uniform,5,95.41,94.19,93.65,,2026-11-03 04:04
+pubmed,llama_3.2_1B,supervised,45,0,init,uniform_screened,4,95.64,94.47,93.96,,2026-11-03 04:04
+pubmed,llama_3.2_1B,supervised,45,0,init,learnable,5,95.76,94.47,93.96,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.5, 'learning_rate': 0.01}",2026-11-03 04:04
+pubmed,llama_3.2_1B,supervised,45,0,init,learnable_screened,4,95.79,94.42,93.9,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.01}",2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:init,uniform,5,95.41,94.19,93.65,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:init,uniform_screened,4,95.64,94.47,93.96,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:init,uniform,63,89.8,89.1,89.19,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:init,uniform_screened,36,95.74,94.62,94.16,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:encoder,uniform,25,59.32,58.52,56.21,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:encoder,uniform_screened,9,95.74,94.52,94.08,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:encoder,uniform,43,95.64,94.6,94.12,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:encoder,uniform_screened,31,95.71,94.62,94.16,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:view,uniform,10,95.76,94.68,94.22,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:view,uniform_screened,8,95.79,94.7,94.25,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:view,uniform,58,71.92,70.87,71.62,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:view,uniform_screened,32,95.92,94.6,94.12,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:propagation,uniform,10,94.85,93.61,93.05,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:propagation,uniform_screened,6,95.23,93.84,93.27,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:propagation,uniform,58,89.58,88.97,89.09,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:propagation,uniform_screened,35,95.71,94.75,94.31,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:input,uniform,8,95.87,94.55,94.05,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:input,uniform_screened,7,95.84,94.6,94.13,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:input,uniform,60,89.63,89.02,89.13,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:input,uniform_screened,33,95.74,94.65,94.19,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:objective,uniform,10,95.56,94.22,93.7,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,axis:objective,uniform_screened,7,95.56,94.27,93.75,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:objective,uniform,58,89.65,89.05,89.16,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,minus:objective,uniform_screened,33,95.71,94.62,94.16,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,d2,uniform,10,94.24,92.98,92.66,,2026-11-03 04:05
+pubmed,llama_3.2_1B,supervised,45,0,d2,uniform_screened,6,95.79,94.73,94.28,,2026-11-03 04:05
+wikics,llama_3.2_1B,supervised,43,0,all,uniform,68,89.62,88.42,86.77,,2026-11-03 05:36
+wikics,llama_3.2_1B,supervised,43,0,all,uniform_screened,43,89.32,88.64,86.8,,2026-11-03 05:36
+wikics,llama_3.2_1B,supervised,43,0,all,learnable,68,90.64,89.28,87.49,"{'num_layers': 3, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.001}",2026-11-03 05:37
+wikics,llama_3.2_1B,supervised,43,0,all,learnable_screened,43,90.38,89.11,87.14,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 05:38
+wikics,llama_3.2_1B,supervised,43,0,init,uniform,5,89.27,88.08,86.03,,2026-11-03 05:38
+wikics,llama_3.2_1B,supervised,43,0,init,uniform_screened,4,89.4,88.34,86.59,,2026-11-03 05:38
+wikics,llama_3.2_1B,supervised,43,0,init,learnable,5,90.13,88.42,86.66,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.001}",2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,init,learnable_screened,4,90.09,88.47,86.54,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:init,uniform,5,89.27,88.08,86.03,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:init,uniform_screened,4,89.4,88.34,86.59,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:init,uniform,63,89.66,88.55,86.97,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:init,uniform_screened,40,89.32,88.55,86.73,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:encoder,uniform,25,87.82,87.74,85.77,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:encoder,uniform_screened,9,89.27,88.94,86.99,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:encoder,uniform,43,89.44,88.68,86.86,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:encoder,uniform_screened,35,89.15,88.51,86.7,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:view,uniform,10,89.23,88.64,86.84,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:view,uniform_screened,8,89.02,88.34,86.47,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:view,uniform,58,88.76,88.55,86.67,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:view,uniform_screened,35,89.49,88.85,86.99,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:propagation,uniform,10,88.29,88.25,86.51,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:propagation,uniform_screened,8,88.42,88.3,86.65,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:propagation,uniform,58,89.53,88.42,86.8,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:propagation,uniform_screened,35,89.19,88.55,86.66,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:input,uniform,8,89.44,88.68,86.88,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:input,uniform_screened,7,89.27,88.55,86.73,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:input,uniform,60,89.7,88.42,86.76,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:input,uniform_screened,36,89.19,88.47,86.63,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:objective,uniform,10,89.44,88.64,86.81,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,axis:objective,uniform_screened,8,89.32,88.47,86.26,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:objective,uniform,58,89.7,88.55,86.99,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,minus:objective,uniform_screened,35,89.19,88.55,86.74,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,d2,uniform,10,89.27,88.51,86.75,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,43,0,d2,uniform_screened,6,88.97,88.38,86.5,,2026-11-03 05:39
+wikics,llama_3.2_1B,supervised,44,0,all,uniform,68,89.66,88.94,87.34,,2026-11-03 07:09
+wikics,llama_3.2_1B,supervised,44,0,all,uniform_screened,59,89.57,89.06,87.55,,2026-11-03 07:09
+wikics,llama_3.2_1B,supervised,44,0,all,learnable,68,90.09,88.98,87.79,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.001}",2026-11-03 07:10
+wikics,llama_3.2_1B,supervised,44,0,all,learnable_screened,59,90.0,89.11,87.82,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 07:11
+wikics,llama_3.2_1B,supervised,44,0,init,uniform,5,88.93,88.85,87.27,,2026-11-03 07:11
+wikics,llama_3.2_1B,supervised,44,0,init,uniform_screened,5,88.93,88.85,87.27,,2026-11-03 07:11
+wikics,llama_3.2_1B,supervised,44,0,init,learnable,5,89.27,89.06,87.48,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,init,learnable_screened,5,89.27,89.06,87.48,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:init,uniform,5,88.93,88.85,87.27,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:init,uniform_screened,5,88.93,88.85,87.27,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:init,uniform,63,89.7,89.02,87.44,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:init,uniform_screened,54,89.66,89.06,87.61,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:encoder,uniform,25,88.72,88.51,86.64,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:encoder,uniform_screened,18,88.93,89.19,87.62,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:encoder,uniform,43,89.44,89.02,87.62,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:encoder,uniform_screened,43,89.44,89.02,87.62,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:view,uniform,10,89.57,89.15,87.85,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:view,uniform_screened,10,89.57,89.15,87.85,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:view,uniform,58,89.1,88.68,86.93,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:view,uniform_screened,49,89.36,88.72,87.2,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:propagation,uniform,10,88.12,88.47,86.94,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:propagation,uniform_screened,10,88.12,88.47,86.94,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:propagation,uniform,58,89.62,89.02,87.46,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:propagation,uniform_screened,49,89.57,89.19,87.69,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:input,uniform,8,89.74,89.15,87.92,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:input,uniform_screened,8,89.74,89.15,87.92,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:input,uniform,60,89.66,88.98,87.46,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:input,uniform_screened,51,89.53,89.15,87.69,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:objective,uniform,10,89.1,88.72,87.05,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,axis:objective,uniform_screened,10,89.1,88.72,87.05,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:objective,uniform,58,89.7,88.98,87.47,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,minus:objective,uniform_screened,50,89.57,89.02,87.58,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,d2,uniform,10,89.74,89.02,87.7,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,44,0,d2,uniform_screened,8,89.7,89.11,87.86,,2026-11-03 07:12
+wikics,llama_3.2_1B,supervised,45,0,all,uniform,68,89.87,87.91,86.79,,2026-11-03 08:42
+wikics,llama_3.2_1B,supervised,45,0,all,uniform_screened,56,90.09,88.12,86.87,,2026-11-03 08:42
+wikics,llama_3.2_1B,supervised,45,0,all,learnable,68,90.17,88.08,86.91,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 08:43
+wikics,llama_3.2_1B,supervised,45,0,all,learnable_screened,56,90.47,87.27,85.7,"{'num_layers': 2, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-11-03 08:44
+wikics,llama_3.2_1B,supervised,45,0,init,uniform,5,89.32,87.23,85.96,,2026-11-03 08:44
+wikics,llama_3.2_1B,supervised,45,0,init,uniform_screened,5,89.32,87.23,85.96,,2026-11-03 08:44
+wikics,llama_3.2_1B,supervised,45,0,init,learnable,5,90.0,87.27,86.11,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 08:44
+wikics,llama_3.2_1B,supervised,45,0,init,learnable_screened,5,90.0,87.27,86.11,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:init,uniform,5,89.32,87.23,85.96,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:init,uniform_screened,5,89.32,87.23,85.96,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:init,uniform,63,89.74,88.08,86.99,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:init,uniform_screened,51,90.13,88.21,87.06,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:encoder,uniform,25,88.63,86.76,85.42,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:encoder,uniform_screened,15,89.62,87.74,86.71,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:encoder,uniform,43,90.13,88.08,86.85,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:encoder,uniform_screened,43,90.13,88.08,86.85,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:view,uniform,10,89.79,87.87,86.53,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:view,uniform_screened,10,89.79,87.87,86.53,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:view,uniform,58,89.32,87.87,86.6,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:view,uniform_screened,46,89.53,87.61,86.43,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:propagation,uniform,10,88.33,87.06,85.77,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:propagation,uniform_screened,10,88.33,87.06,85.77,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:propagation,uniform,58,89.87,88.08,86.9,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:propagation,uniform_screened,46,90.3,88.12,86.88,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:input,uniform,8,89.4,87.87,86.53,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:input,uniform_screened,8,89.4,87.87,86.53,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:input,uniform,60,89.66,88.04,86.92,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:input,uniform_screened,48,90.04,88.21,87.09,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:objective,uniform,10,89.15,87.06,85.52,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,axis:objective,uniform_screened,10,89.15,87.06,85.52,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:objective,uniform,58,89.79,88.12,87.06,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,minus:objective,uniform_screened,46,90.21,88.21,87.07,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,d2,uniform,10,89.87,88.12,86.86,,2026-11-03 08:45
+wikics,llama_3.2_1B,supervised,45,0,d2,uniform_screened,8,89.91,88.0,86.73,,2026-11-03 08:45
+citeseer,llama_3.2_1B,supervised,42,0,all,uniform,68,77.39,81.19,76.87,,2026-11-03 09:53
+citeseer,llama_3.2_1B,supervised,42,0,all,uniform_screened,63,77.39,81.19,76.92,,2026-11-03 09:53
+citeseer,llama_3.2_1B,supervised,42,0,all,learnable,68,79.28,79.62,75.72,"{'num_layers': 2, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.01}",2026-11-03 09:54
+citeseer,llama_3.2_1B,supervised,42,0,all,learnable_screened,63,78.65,81.03,77.27,"{'num_layers': 2, 'hidden_dim': 256, 'dropout': 0.3, 'learning_rate': 0.0001}",2026-11-03 09:55
+citeseer,llama_3.2_1B,supervised,42,0,init,uniform,5,77.24,80.72,74.28,,2026-11-03 09:55
+citeseer,llama_3.2_1B,supervised,42,0,init,uniform_screened,5,77.24,80.72,74.28,,2026-11-03 09:55
+citeseer,llama_3.2_1B,supervised,42,0,init,learnable,5,78.18,79.31,74.28,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.01}",2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,init,learnable_screened,5,78.18,79.31,74.28,"{'num_layers': 3, 'hidden_dim': 128, 'dropout': 0.3, 'learning_rate': 0.01}",2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:init,uniform,5,77.24,80.72,74.28,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:init,uniform_screened,5,77.24,80.72,74.28,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:init,uniform,63,77.55,81.5,77.16,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:init,uniform_screened,58,77.39,81.35,77.07,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:encoder,uniform,25,77.86,80.72,75.85,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:encoder,uniform_screened,24,77.86,80.41,75.24,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:encoder,uniform,43,77.55,81.97,77.94,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:encoder,uniform_screened,39,77.86,81.66,77.45,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:view,uniform,10,77.71,81.19,77.37,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:view,uniform_screened,10,77.71,81.19,77.37,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:view,uniform,58,77.55,81.19,76.23,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:view,uniform_screened,53,77.71,81.03,75.78,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:propagation,uniform,10,78.65,79.94,73.66,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:propagation,uniform_screened,10,78.65,79.94,73.66,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:propagation,uniform,58,77.55,81.5,77.19,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:propagation,uniform_screened,53,77.39,81.35,77.17,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:input,uniform,8,76.77,80.41,75.97,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:input,uniform_screened,4,75.82,79.94,73.26,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:input,uniform,60,77.39,81.35,77.1,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:input,uniform_screened,59,77.39,81.5,77.23,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:objective,uniform,10,77.39,80.25,73.52,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,axis:objective,uniform_screened,10,77.39,80.25,73.52,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:objective,uniform,58,77.24,81.35,77.3,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,minus:objective,uniform_screened,53,77.39,81.5,77.41,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,d2,uniform,10,78.18,81.19,77.36,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,42,0,d2,uniform_screened,10,78.18,81.19,77.36,,2026-11-03 09:56
+citeseer,llama_3.2_1B,supervised,44,0,all,uniform,68,80.22,79.0,74.14,,2026-11-03 10:01
+citeseer,llama_3.2_1B,supervised,44,0,all,uniform_screened,60,80.22,78.84,73.98,,2026-11-03 10:01
+citeseer,llama_3.2_1B,supervised,44,0,all,learnable,68,82.89,78.68,74.34,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.5, 'learning_rate': 0.001}",2026-11-03 10:02
+citeseer,llama_3.2_1B,supervised,44,0,all,learnable_screened,60,82.57,77.59,73.19,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.01}",2026-11-03 10:03
+citeseer,llama_3.2_1B,supervised,44,0,init,uniform,5,80.38,77.59,72.81,,2026-11-03 10:03
+citeseer,llama_3.2_1B,supervised,44,0,init,uniform_screened,5,80.38,77.59,72.81,,2026-11-03 10:03
+citeseer,llama_3.2_1B,supervised,44,0,init,learnable,5,81.16,77.9,73.36,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.001}",2026-11-03 10:03
+citeseer,llama_3.2_1B,supervised,44,0,init,learnable_screened,5,81.16,77.9,73.36,"{'num_layers': 3, 'hidden_dim': 64, 'dropout': 0.3, 'learning_rate': 0.001}",2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:init,uniform,5,80.38,77.59,72.81,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:init,uniform_screened,5,80.38,77.59,72.81,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:init,uniform,63,80.38,79.0,74.14,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:init,uniform_screened,55,80.38,78.84,73.99,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:encoder,uniform,25,79.59,77.59,72.88,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:encoder,uniform_screened,25,79.59,77.59,72.88,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:encoder,uniform,43,80.38,79.0,74.17,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:encoder,uniform_screened,38,80.06,78.84,74.03,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:view,uniform,10,79.28,78.53,73.55,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:view,uniform_screened,10,79.28,78.53,73.55,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:view,uniform,58,80.22,78.06,73.25,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:view,uniform_screened,50,80.22,78.21,73.42,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:propagation,uniform,10,80.22,78.53,73.91,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:propagation,uniform_screened,10,80.22,78.53,73.91,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:propagation,uniform,58,80.38,78.84,73.99,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:propagation,uniform_screened,52,80.38,78.84,73.99,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:input,uniform,8,78.65,78.53,74.19,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:input,uniform_screened,3,78.65,78.37,73.91,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:input,uniform,60,80.06,78.84,73.99,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:input,uniform_screened,57,80.22,78.84,73.98,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:objective,uniform,10,80.53,77.74,73.43,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,axis:objective,uniform_screened,10,80.53,77.74,73.43,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:objective,uniform,58,80.38,79.0,74.14,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,minus:objective,uniform_screened,50,80.22,78.84,73.99,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,d2,uniform,10,79.59,79.0,73.92,,2026-11-03 10:04
+citeseer,llama_3.2_1B,supervised,44,0,d2,uniform_screened,10,79.59,79.0,73.92,,2026-11-03 10:04

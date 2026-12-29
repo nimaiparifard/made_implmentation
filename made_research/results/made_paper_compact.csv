@@ -1,0 +1,321 @@
+dataset,seed,K,method,draws,test,test_std,val,n_axes,composition
+cora,42,5,forward selection (validation),1,89.66789841651917,0.0,91.88191890716553,4.0,"{'init': 0, 'encoder': 1, 'view': 2, 'propagation': 0, 'input': 1, 'objective': 1}"
+cora,42,5,top-K by member validation accuracy,1,88.56088519096375,0.0,90.95941185951233,4.0,
+cora,42,5,random K,20,88.96678954362869,0.757581183320971,89.71402257680893,,
+cora,42,10,forward selection (validation),1,88.376384973526,0.0,92.2509253025055,5.0,"{'init': 0, 'encoder': 3, 'view': 2, 'propagation': 1, 'input': 1, 'objective': 3}"
+cora,42,10,top-K by member validation accuracy,1,88.74538540840149,0.0,90.40590524673462,5.0,
+cora,42,10,random K,20,89.1697409749031,0.5413801907550995,90.32287836074829,,
+cora,42,20,forward selection (validation),1,89.2988920211792,0.0,91.88191890716553,6.0,"{'init': 1, 'encoder': 7, 'view': 4, 'propagation': 1, 'input': 3, 'objective': 4}"
+cora,42,20,top-K by member validation accuracy,1,89.2988920211792,0.0,90.77490568161011,6.0,
+cora,42,20,random K,20,89.27121758460999,0.41369136143612045,90.75645744800568,,
+cora,42,30,forward selection (validation),1,88.74538540840149,0.0,91.88191890716553,6.0,"{'init': 2, 'encoder': 13, 'view': 5, 'propagation': 1, 'input': 3, 'objective': 6}"
+cora,42,30,top-K by member validation accuracy,1,89.11439180374146,0.0,90.77490568161011,6.0,
+cora,42,30,random K,20,89.14206624031067,0.2990696411429055,91.0701110959053,,
+cora,42,5,random K (screened pool),20,88.88376414775848,0.6850829447014736,90.01845061779022,,pool=55
+cora,42,10,random K (screened pool),20,89.21586692333221,0.5877330002057299,90.41512936353683,,pool=55
+cora,42,20,random K (screened pool),20,89.45571959018707,0.4177855723890345,90.82103312015533,,pool=55
+cora,42,30,random K (screened pool),20,89.40959393978119,0.28223328368981737,90.81180840730667,,pool=55
+cora,42,55,all members (screened),1,89.66789841651917,0.0,90.95941185951233,6.0,
+cora,42,5,"D1 (init axis, screened)",1,89.2988920211792,0.0,88.56088519096375,1.0,
+cora,42,5,D1 (init axis),1,89.2988920211792,0.0,88.56088519096375,1.0,
+cora,42,68,all members,1,89.2988920211792,0.0,91.51291251182556,6.0,
+cora,43,5,forward selection (validation),1,86.90037131309509,0.0,93.91143918037415,3.0,"{'init': 2, 'encoder': 0, 'view': 0, 'propagation': 1, 'input': 0, 'objective': 2}"
+cora,43,5,top-K by member validation accuracy,1,88.00737857818604,0.0,92.43542551994324,4.0,
+cora,43,5,random K,20,87.33394831418991,0.5450618297103238,92.29704827070236,,
+cora,43,10,forward selection (validation),1,86.71586513519287,0.0,94.09593939781189,5.0,"{'init': 3, 'encoder': 3, 'view': 1, 'propagation': 1, 'input': 0, 'objective': 2}"
+cora,43,10,top-K by member validation accuracy,1,86.90037131309509,0.0,92.80442595481873,5.0,
+cora,43,10,random K,20,87.85977929830551,0.5460763547935066,92.52767533063889,,
+cora,43,20,forward selection (validation),1,86.90037131309509,0.0,93.91143918037415,6.0,"{'init': 3, 'encoder': 6, 'view': 1, 'propagation': 2, 'input': 4, 'objective': 4}"
+cora,43,20,top-K by member validation accuracy,1,86.90037131309509,0.0,93.17343235015869,6.0,
+cora,43,20,random K,20,87.7121776342392,0.3422009107201299,92.60147660970688,,
+cora,43,30,forward selection (validation),1,87.08487153053284,0.0,93.91143918037415,6.0,"{'init': 3, 'encoder': 11, 'view': 4, 'propagation': 2, 'input': 4, 'objective': 6}"
+cora,43,30,top-K by member validation accuracy,1,87.26937174797058,0.0,93.17343235015869,6.0,
+cora,43,30,random K,20,87.89667934179306,0.4571775854836539,92.72140204906464,,
+cora,43,5,random K (screened pool),20,87.41697490215302,0.6667635570783667,92.30627298355103,,pool=61
+cora,43,10,random K (screened pool),20,87.70295232534409,0.6659343402327723,92.55535036325455,,pool=61
+cora,43,20,random K (screened pool),20,88.0258309841156,0.29114005862668274,92.4261999130249,,pool=61
+cora,43,30,random K (screened pool),20,87.97970443964005,0.3838133110970175,92.49077528715134,,pool=61
+cora,43,61,all members (screened),1,87.82287836074829,0.0,92.61992573738098,6.0,
+cora,43,5,"D1 (init axis, screened)",1,86.53136491775513,0.0,92.98893213272095,1.0,
+cora,43,5,D1 (init axis),1,86.53136491775513,0.0,92.98893213272095,1.0,
+cora,43,68,all members,1,87.82287836074829,0.0,92.61992573738098,6.0,
+cora,44,5,forward selection (validation),1,89.85239863395691,0.0,93.54243278503418,4.0,"{'init': 0, 'encoder': 1, 'view': 1, 'propagation': 2, 'input': 1, 'objective': 0}"
+cora,44,5,top-K by member validation accuracy,1,89.2988920211792,0.0,92.43542551994324,3.0,
+cora,44,5,random K,20,89.24354285001755,0.4408780600209287,91.66974186897278,,
+cora,44,10,forward selection (validation),1,89.2988920211792,0.0,93.54243278503418,5.0,"{'init': 0, 'encoder': 3, 'view': 2, 'propagation': 2, 'input': 1, 'objective': 2}"
+cora,44,10,top-K by member validation accuracy,1,89.2988920211792,0.0,92.43542551994324,4.0,
+cora,44,10,random K,20,89.4741690158844,0.36190109559620603,91.51291489601135,,
+cora,44,20,forward selection (validation),1,89.85239863395691,0.0,93.35793256759644,6.0,"{'init': 3, 'encoder': 6, 'view': 2, 'propagation': 3, 'input': 3, 'objective': 3}"
+cora,44,20,top-K by member validation accuracy,1,89.66789841651917,0.0,92.61992573738098,6.0,
+cora,44,20,random K,20,89.76014763116837,0.3059619627882738,91.82656794786453,,
+cora,44,30,forward selection (validation),1,90.03689885139465,0.0,93.17343235015869,6.0,"{'init': 5, 'encoder': 8, 'view': 3, 'propagation': 7, 'input': 4, 'objective': 3}"
+cora,44,30,top-K by member validation accuracy,1,89.85239863395691,0.0,92.80442595481873,6.0,
+cora,44,30,random K,20,89.82472330331802,0.23537523389685602,91.98339521884918,,
+cora,44,5,random K (screened pool),20,89.28044259548187,0.49127366339867684,91.34686350822449,,pool=63
+cora,44,10,random K (screened pool),20,89.58487063646317,0.39344790696771054,91.76199227571487,,pool=63
+cora,44,20,random K (screened pool),20,89.73247200250626,0.3156820057052586,91.92804515361786,,pool=63
+cora,44,30,random K (screened pool),20,89.7324725985527,0.21257829999628006,92.14022219181061,,pool=63
+cora,44,63,all members (screened),1,89.66789841651917,0.0,92.06641912460327,6.0,
+cora,44,5,"D1 (init axis, screened)",1,89.48339223861694,0.0,91.51291251182556,1.0,
+cora,44,5,D1 (init axis),1,89.48339223861694,0.0,91.51291251182556,1.0,
+cora,44,68,all members,1,90.03689885139465,0.0,92.43542551994324,6.0,
+cora,45,5,forward selection (validation),1,90.77490568161011,0.0,92.98893213272095,4.0,"{'init': 0, 'encoder': 2, 'view': 0, 'propagation': 1, 'input': 1, 'objective': 1}"
+cora,45,5,top-K by member validation accuracy,1,90.40590524673462,0.0,92.06641912460327,2.0,
+cora,45,5,random K,20,90.36900371313095,0.4466311838283949,90.036900639534,,
+cora,45,10,forward selection (validation),1,91.32841229438782,0.0,93.17343235015869,4.0,"{'init': 0, 'encoder': 3, 'view': 0, 'propagation': 2, 'input': 3, 'objective': 2}"
+cora,45,10,top-K by member validation accuracy,1,90.40590524673462,0.0,92.2509253025055,5.0,
+cora,45,10,random K,20,90.73800802230835,0.42715243797062835,90.25830268859863,,
+cora,45,20,forward selection (validation),1,90.59040546417236,0.0,92.80442595481873,5.0,"{'init': 1, 'encoder': 6, 'view': 0, 'propagation': 5, 'input': 5, 'objective': 3}"
+cora,45,20,top-K by member validation accuracy,1,90.77490568161011,0.0,91.51291251182556,6.0,
+cora,45,20,random K,20,90.91328501701355,0.2093510447440355,90.7564577460289,,
+cora,45,30,forward selection (validation),1,90.22140502929688,0.0,92.80442595481873,5.0,"{'init': 2, 'encoder': 12, 'view': 0, 'propagation': 7, 'input': 6, 'objective': 3}"
+cora,45,30,top-K by member validation accuracy,1,90.77490568161011,0.0,90.95941185951233,6.0,
+cora,45,30,random K,20,90.84870845079422,0.21357686262256007,90.61808109283447,,
+cora,45,5,random K (screened pool),20,90.36900401115417,0.3763119118822753,90.60885608196259,,pool=58
+cora,45,10,random K (screened pool),20,90.71033179759979,0.3365575766258309,90.76568335294724,,pool=58
+cora,45,20,random K (screened pool),20,90.6918814778328,0.2368176139274302,90.93173444271088,,pool=58
+cora,45,30,random K (screened pool),20,90.81180781126022,0.19871519526247233,90.99631071090698,,pool=58
+cora,45,58,all members (screened),1,90.95941185951233,0.0,90.95941185951233,6.0,
+cora,45,5,"D1 (init axis, screened)",1,90.40590524673462,0.0,90.95941185951233,1.0,
+cora,45,5,D1 (init axis),1,90.40590524673462,0.0,90.95941185951233,1.0,
+cora,45,68,all members,1,90.95941185951233,0.0,90.59040546417236,6.0,
+citeseer,42,5,forward selection (validation),1,81.03448152542114,0.0,79.1208803653717,3.0,"{'init': 0, 'encoder': 2, 'view': 0, 'propagation': 2, 'input': 0, 'objective': 1}"
+citeseer,42,5,top-K by member validation accuracy,1,80.40752410888672,0.0,78.64992022514343,2.0,
+citeseer,42,5,random K,20,80.16457617282867,0.7589753011360284,77.24489718675613,,
+citeseer,42,10,forward selection (validation),1,81.03448152542114,0.0,79.1208803653717,4.0,"{'init': 1, 'encoder': 3, 'view': 0, 'propagation': 4, 'input': 0, 'objective': 2}"
+citeseer,42,10,top-K by member validation accuracy,1,80.87774515151978,0.0,78.17896604537964,3.0,
+citeseer,42,10,random K,20,80.54858893156052,0.6703268450085003,77.44897842407227,,
+citeseer,42,20,forward selection (validation),1,81.34796023368835,0.0,78.80690693855286,6.0,"{'init': 2, 'encoder': 5, 'view': 2, 'propagation': 5, 'input': 2, 'objective': 4}"
+citeseer,42,20,top-K by member validation accuracy,1,81.66144490242004,0.0,78.02197933197021,6.0,
+citeseer,42,20,random K,20,81.0971787571907,0.5594541720854027,77.60596454143524,,
+citeseer,42,30,forward selection (validation),1,81.66144490242004,0.0,78.64992022514343,6.0,"{'init': 3, 'encoder': 9, 'view': 3, 'propagation': 6, 'input': 3, 'objective': 6}"
+citeseer,42,30,top-K by member validation accuracy,1,81.5047025680542,0.0,78.02197933197021,6.0,
+citeseer,42,30,random K,20,81.32445186376572,0.3145554516744877,77.61381447315216,,
+citeseer,42,5,random K (screened pool),20,80.07053256034851,0.6636503449615538,77.4646782875061,,pool=63
+citeseer,42,10,random K (screened pool),20,80.80721080303192,0.5978248958741678,77.45682775974274,,pool=63
+citeseer,42,20,random K (screened pool),20,81.105015873909,0.40411802584133,77.59811609983444,,pool=63
+citeseer,42,30,random K (screened pool),20,81.37147307395935,0.25406832420302145,77.6295131444931,,pool=63
+citeseer,42,63,all members (screened),1,81.19122385978699,0.0,77.39403247833252,6.0,
+citeseer,42,5,"D1 (init axis, screened)",1,80.72100281715393,0.0,77.2370457649231,1.0,
+citeseer,42,5,D1 (init axis),1,80.72100281715393,0.0,77.2370457649231,1.0,
+citeseer,42,68,all members,1,81.19122385978699,0.0,77.39403247833252,6.0,
+citeseer,43,5,forward selection (validation),1,77.27272510528564,0.0,81.9466233253479,3.0,"{'init': 0, 'encoder': 1, 'view': 2, 'propagation': 2, 'input': 0, 'objective': 0}"
+citeseer,43,5,top-K by member validation accuracy,1,77.11598873138428,0.0,80.84772229194641,3.0,
+citeseer,43,5,random K,20,77.72727340459824,0.4260902002846994,79.9529042840004,,
+citeseer,43,10,forward selection (validation),1,78.36990356445312,0.0,82.10361003875732,4.0,"{'init': 0, 'encoder': 3, 'view': 2, 'propagation': 4, 'input': 1, 'objective': 0}"
+citeseer,43,10,top-K by member validation accuracy,1,77.7429461479187,0.0,81.31868243217468,4.0,
+citeseer,43,10,random K,20,78.07210057973862,0.6345536636930804,80.25902688503265,,
+citeseer,43,20,forward selection (validation),1,78.84012460708618,0.0,82.26059675216675,5.0,"{'init': 0, 'encoder': 6, 'view': 3, 'propagation': 7, 'input': 2, 'objective': 2}"
+citeseer,43,20,top-K by member validation accuracy,1,78.05642485618591,0.0,80.69073557853699,6.0,
+citeseer,43,20,random K,20,78.51097226142883,0.4402687097023407,80.69073736667633,,
+citeseer,43,30,forward selection (validation),1,78.68338823318481,0.0,82.10361003875732,6.0,"{'init': 1, 'encoder': 12, 'view': 3, 'propagation': 7, 'input': 3, 'objective': 4}"
+citeseer,43,30,top-K by member validation accuracy,1,78.84012460708618,0.0,80.69073557853699,6.0,
+citeseer,43,30,random K,20,78.47962379455566,0.35776562522096106,80.77708005905151,,
+citeseer,43,5,random K (screened pool),20,77.74294704198837,0.6249977943198974,80.23547917604446,,pool=56
+citeseer,43,10,random K (screened pool),20,78.29153627157211,0.45562483100418993,80.29042452573776,,pool=56
+citeseer,43,20,random K (screened pool),20,78.60501557588577,0.2994515195482584,80.64364224672318,,pool=56
+citeseer,43,30,random K (screened pool),20,78.44827651977539,0.31151412988061483,80.82417458295822,,pool=56
+citeseer,43,56,all members (screened),1,78.36990356445312,0.0,81.00470900535583,6.0,
+citeseer,43,5,"D1 (init axis, screened)",1,77.58620977401733,0.0,79.1208803653717,1.0,
+citeseer,43,5,D1 (init axis),1,77.58620977401733,0.0,79.1208803653717,1.0,
+citeseer,43,68,all members,1,78.36990356445312,0.0,80.53375482559204,6.0,
+citeseer,44,5,forward selection (validation),1,78.05642485618591,0.0,82.5745701789856,3.0,"{'init': 0, 'encoder': 2, 'view': 0, 'propagation': 2, 'input': 0, 'objective': 1}"
+citeseer,44,5,top-K by member validation accuracy,1,78.21316719055176,0.0,81.78963661193848,4.0,
+citeseer,44,5,random K,20,78.00156772136688,0.508559085184973,79.89795953035355,,
+citeseer,44,10,forward selection (validation),1,78.68338823318481,0.0,82.5745701789856,5.0,"{'init': 0, 'encoder': 3, 'view': 2, 'propagation': 2, 'input': 1, 'objective': 2}"
+citeseer,44,10,top-K by member validation accuracy,1,77.89968848228455,0.0,81.4756691455841,6.0,
+citeseer,44,10,random K,20,78.61285269260406,0.5507677743879305,79.95290458202362,,
+citeseer,44,20,forward selection (validation),1,78.36990356445312,0.0,82.41758346557617,6.0,"{'init': 2, 'encoder': 7, 'view': 2, 'propagation': 4, 'input': 3, 'objective': 2}"
+citeseer,44,20,top-K by member validation accuracy,1,78.52664589881897,0.0,80.84772229194641,6.0,
+citeseer,44,20,random K,20,78.7852668762207,0.4988038635071114,80.44741034507751,,
+citeseer,44,30,forward selection (validation),1,78.84012460708618,0.0,82.26059675216675,6.0,"{'init': 3, 'encoder': 8, 'view': 5, 'propagation': 5, 'input': 4, 'objective': 5}"
+citeseer,44,30,top-K by member validation accuracy,1,79.4670820236206,0.0,80.37676811218262,6.0,
+citeseer,44,30,random K,20,79.04388636350632,0.3810421043762663,80.17268508672714,,
+citeseer,44,5,random K (screened pool),20,77.93887197971344,0.4750916682937374,79.89795953035355,,pool=60
+citeseer,44,10,random K (screened pool),20,78.50313514471054,0.5275286825781705,80.24332880973816,,pool=60
+citeseer,44,20,random K (screened pool),20,78.86363685131073,0.5367616329943997,80.29042422771454,,pool=60
+citeseer,44,30,random K (screened pool),20,79.13793116807938,0.27994520425751873,80.24332910776138,,pool=60
+citeseer,44,60,all members (screened),1,78.84012460708618,0.0,80.2197813987732,6.0,
+citeseer,44,5,"D1 (init axis, screened)",1,77.58620977401733,0.0,80.37676811218262,1.0,
+citeseer,44,5,D1 (init axis),1,77.58620977401733,0.0,80.37676811218262,1.0,
+citeseer,44,68,all members,1,78.99686694145203,0.0,80.2197813987732,6.0,
+citeseer,45,5,forward selection (validation),1,78.68338823318481,0.0,80.37676811218262,3.0,"{'init': 0, 'encoder': 0, 'view': 0, 'propagation': 1, 'input': 3, 'objective': 1}"
+citeseer,45,5,top-K by member validation accuracy,1,77.42946743965149,0.0,78.49293351173401,4.0,
+citeseer,45,5,random K,20,77.978056371212,0.5210277277326788,77.86499172449112,,
+citeseer,45,10,forward selection (validation),1,78.99686694145203,0.0,80.37676811218262,5.0,"{'init': 0, 'encoder': 2, 'view': 1, 'propagation': 2, 'input': 3, 'objective': 2}"
+citeseer,45,10,top-K by member validation accuracy,1,78.68338823318481,0.0,78.64992022514343,6.0,
+citeseer,45,10,random K,20,78.28369945287704,0.3790222856094672,78.53218138217926,,
+citeseer,45,20,forward selection (validation),1,78.36990356445312,0.0,80.53375482559204,6.0,"{'init': 1, 'encoder': 5, 'view': 2, 'propagation': 5, 'input': 3, 'objective': 4}"
+citeseer,45,20,top-K by member validation accuracy,1,78.52664589881897,0.0,78.33594679832458,6.0,
+citeseer,45,20,random K,20,78.6285263299942,0.32980618600630696,78.98744136095047,,
+citeseer,45,30,forward selection (validation),1,78.52664589881897,0.0,80.53375482559204,6.0,"{'init': 2, 'encoder': 9, 'view': 2, 'propagation': 8, 'input': 4, 'objective': 5}"
+citeseer,45,30,top-K by member validation accuracy,1,78.52664589881897,0.0,79.1208803653717,6.0,
+citeseer,45,30,random K,20,78.58150452375412,0.27272345801443626,79.01098936796188,,
+citeseer,45,5,random K (screened pool),20,77.95454621315002,0.758651684310324,78.124018907547,,pool=60
+citeseer,45,10,random K (screened pool),20,78.22100281715393,0.410152275666466,78.453688621521,,pool=60
+citeseer,45,20,random K (screened pool),20,78.51097136735916,0.2755236242609213,78.72056484222412,,pool=60
+citeseer,45,30,random K (screened pool),20,78.65987539291382,0.27719039084611846,78.75981122255325,,pool=60
+citeseer,45,60,all members (screened),1,78.68338823318481,0.0,79.27786707878113,6.0,
+citeseer,45,5,"D1 (init axis, screened)",1,78.36990356445312,0.0,77.2370457649231,1.0,
+citeseer,45,5,D1 (init axis),1,78.36990356445312,0.0,77.2370457649231,1.0,
+citeseer,45,68,all members,1,78.68338823318481,0.0,79.27786707878113,6.0,
+pubmed,42,5,forward selection (validation),1,95.84178328514099,0.0,95.68856358528137,4.0,"{'init': 0, 'encoder': 0, 'view': 1, 'propagation': 1, 'input': 2, 'objective': 1}"
+pubmed,42,5,top-K by member validation accuracy,1,95.53752541542053,0.0,95.28278112411499,3.0,
+pubmed,42,5,random K,20,94.80476647615433,0.694277340842537,94.44965779781342,,
+pubmed,42,10,forward selection (validation),1,95.74036598205566,0.0,95.66320180892944,5.0,"{'init': 0, 'encoder': 4, 'view': 1, 'propagation': 1, 'input': 2, 'objective': 2}"
+pubmed,42,10,top-K by member validation accuracy,1,95.56288123130798,0.0,95.23205757141113,5.0,
+pubmed,42,10,random K,20,95.33975720405579,0.3627261071764359,94.8567083477974,,
+pubmed,42,20,forward selection (validation),1,95.68965435028076,0.0,95.61247825622559,6.0,"{'init': 1, 'encoder': 9, 'view': 1, 'propagation': 2, 'input': 3, 'objective': 4}"
+pubmed,42,20,top-K by member validation accuracy,1,95.56288123130798,0.0,95.28278112411499,6.0,
+pubmed,42,20,random K,20,95.36637961864471,0.26299281530437957,94.85924422740936,,
+pubmed,42,30,forward selection (validation),1,95.71501016616821,0.0,95.51103115081787,6.0,"{'init': 2, 'encoder': 14, 'view': 2, 'propagation': 3, 'input': 3, 'objective': 6}"
+pubmed,42,30,top-K by member validation accuracy,1,95.76572179794312,0.0,95.25741934776306,6.0,
+pubmed,42,30,random K,20,95.4069471359253,0.3452634207684803,94.88206952810287,,
+pubmed,42,5,random K (screened pool),20,95.17748475074768,0.5318870398071585,94.82881009578705,,pool=49
+pubmed,42,10,random K (screened pool),20,95.25228202342987,0.4012878280470586,94.86431658267975,,pool=49
+pubmed,42,20,random K (screened pool),20,95.54893493652344,0.14127872001664582,95.07735222578049,,pool=49
+pubmed,42,30,random K (screened pool),20,95.5565419793129,0.11807790126502118,95.08622825145721,,pool=49
+pubmed,42,49,all members (screened),1,95.63894271850586,0.0,95.15597224235535,6.0,
+pubmed,42,5,"D1 (init axis, screened)",1,95.2839732170105,0.0,94.92772221565247,1.0,
+pubmed,42,5,D1 (init axis),1,95.2839732170105,0.0,94.92772221565247,1.0,
+pubmed,42,68,all members,1,95.51216959953308,0.0,95.00380158424377,6.0,
+pubmed,43,5,forward selection (validation),1,94.80223059654236,0.0,95.79000473022461,4.0,"{'init': 1, 'encoder': 1, 'view': 0, 'propagation': 0, 'input': 2, 'objective': 1}"
+pubmed,43,5,top-K by member validation accuracy,1,95.15720009803772,0.0,95.46030759811401,4.0,
+pubmed,43,5,random K,20,93.43306303024292,1.5868650529765513,93.9855444431305,,
+pubmed,43,10,forward selection (validation),1,95.13184428215027,0.0,95.79000473022461,5.0,"{'init': 2, 'encoder': 3, 'view': 1, 'propagation': 0, 'input': 3, 'objective': 1}"
+pubmed,43,10,top-K by member validation accuracy,1,95.30932903289795,0.0,95.48566937446594,5.0,
+pubmed,43,10,random K,20,94.4865620136261,0.6421597669193856,94.93405967950821,,
+pubmed,43,20,forward selection (validation),1,94.97971534729004,0.0,95.79000473022461,6.0,"{'init': 3, 'encoder': 4, 'view': 2, 'propagation': 1, 'input': 5, 'objective': 5}"
+pubmed,43,20,top-K by member validation accuracy,1,94.92900371551514,0.0,95.18133401870728,6.0,
+pubmed,43,20,random K,20,94.74518328905106,0.3925416388116358,95.02662897109985,,
+pubmed,43,30,forward selection (validation),1,95.08113861083984,0.0,95.73928713798523,6.0,"{'init': 4, 'encoder': 9, 'view': 3, 'propagation': 2, 'input': 5, 'objective': 7}"
+pubmed,43,30,top-K by member validation accuracy,1,94.90365386009216,0.0,95.15597224235535,6.0,
+pubmed,43,30,random K,20,94.75659251213074,0.4061227588967127,95.06213515996933,,
+pubmed,43,5,random K (screened pool),20,94.74391520023346,0.4375544204091165,95.09510546922684,,pool=50
+pubmed,43,10,random K (screened pool),20,94.67545658349991,0.48281009457910523,95.0393095612526,,pool=50
+pubmed,43,20,random K (screened pool),20,94.78575021028519,0.33963133536885226,95.15850871801376,,pool=50
+pubmed,43,30,random K (screened pool),20,94.97971594333649,0.3674288761060441,95.09510427713394,,pool=50
+pubmed,43,50,all members (screened),1,94.85294222831726,0.0,95.2066957950592,6.0,
+pubmed,43,4,"D1 (init axis, screened)",1,94.85294222831726,0.0,95.30814290046692,1.0,
+pubmed,43,5,D1 (init axis),1,94.59939002990723,0.0,95.23205757141113,1.0,
+pubmed,43,68,all members,1,94.77687478065491,0.0,95.15597224235535,6.0,
+pubmed,44,5,forward selection (validation),1,95.58823704719543,0.0,95.38422226905823,3.0,"{'init': 0, 'encoder': 3, 'view': 0, 'propagation': 1, 'input': 1, 'objective': 0}"
+pubmed,44,5,top-K by member validation accuracy,1,95.10648846626282,0.0,95.07988691329956,4.0,
+pubmed,44,5,random K,20,94.46754604578018,1.3963109155998619,94.14532095193863,,
+pubmed,44,10,forward selection (validation),1,95.53752541542053,0.0,95.23205757141113,4.0,"{'init': 1, 'encoder': 7, 'view': 0, 'propagation': 1, 'input': 1, 'objective': 0}"
+pubmed,44,10,top-K by member validation accuracy,1,95.51216959953308,0.0,95.23205757141113,5.0,
+pubmed,44,10,random K,20,94.91125822067261,0.31301820580144446,94.7260969877243,,
+pubmed,44,20,forward selection (validation),1,95.18255591392517,0.0,95.35886645317078,6.0,"{'init': 2, 'encoder': 10, 'view': 2, 'propagation': 2, 'input': 3, 'objective': 1}"
+pubmed,44,20,top-K by member validation accuracy,1,95.46145796775818,0.0,95.10524868965149,6.0,
+pubmed,44,20,random K,20,95.13564854860306,0.2562328590074822,94.90489453077316,,
+pubmed,44,30,forward selection (validation),1,95.10648846626282,0.0,95.15597224235535,6.0,"{'init': 3, 'encoder': 14, 'view': 2, 'propagation': 3, 'input': 4, 'objective': 4}"
+pubmed,44,30,top-K by member validation accuracy,1,95.46145796775818,0.0,95.05452513694763,6.0,
+pubmed,44,30,random K,20,95.31186580657959,0.24450146963402952,94.951813519001,,
+pubmed,44,5,random K (screened pool),20,95.25988817214966,0.18605699407489384,94.89475071430206,,pool=40
+pubmed,44,10,random K (screened pool),20,95.3587731719017,0.2303646450536711,94.94547337293625,,pool=40
+pubmed,44,20,random K (screened pool),20,95.41328519582748,0.14228237229673066,94.989854991436,,pool=40
+pubmed,44,30,random K (screened pool),20,95.44244438409805,0.09617319100288924,95.03550589084625,,pool=40
+pubmed,44,40,all members (screened),1,95.53752541542053,0.0,95.10524868965149,6.0,
+pubmed,44,4,"D1 (init axis, screened)",1,95.25862336158752,0.0,94.90236043930054,1.0,
+pubmed,44,5,D1 (init axis),1,95.13184428215027,0.0,94.75018978118896,1.0,
+pubmed,44,68,all members,1,95.46145796775818,0.0,94.82627511024475,6.0,
+pubmed,45,5,forward selection (validation),1,94.65010166168213,0.0,96.06898427009583,3.0,"{'init': 0, 'encoder': 2, 'view': 0, 'propagation': 1, 'input': 2, 'objective': 0}"
+pubmed,45,5,top-K by member validation accuracy,1,94.4979727268219,0.0,95.99289894104004,5.0,
+pubmed,45,5,random K,20,84.9961969256401,14.041959276427733,86.20339870452881,,
+pubmed,45,10,forward selection (validation),1,94.67545747756958,0.0,96.19578719139099,4.0,"{'init': 1, 'encoder': 5, 'view': 0, 'propagation': 1, 'input': 3, 'objective': 0}"
+pubmed,45,10,top-K by member validation accuracy,1,94.57403421401978,0.0,95.40958404541016,5.0,
+pubmed,45,10,random K,20,79.90238279104233,15.03404116992991,81.16916000843048,,
+pubmed,45,20,forward selection (validation),1,94.65010166168213,0.0,96.11970782279968,6.0,"{'init': 2, 'encoder': 7, 'view': 1, 'propagation': 3, 'input': 6, 'objective': 1}"
+pubmed,45,20,top-K by member validation accuracy,1,94.65010166168213,0.0,95.73928713798523,6.0,
+pubmed,45,20,random K,20,83.54335725307465,11.199598424538125,84.8123249411583,,
+pubmed,45,30,forward selection (validation),1,94.47261691093445,0.0,96.06898427009583,6.0,"{'init': 3, 'encoder': 10, 'view': 3, 'propagation': 3, 'input': 7, 'objective': 4}"
+pubmed,45,30,top-K by member validation accuracy,1,94.62474584579468,0.0,95.7139253616333,6.0,
+pubmed,45,30,random K,20,83.45968633890152,9.053554534555149,84.63099181652069,,
+pubmed,45,5,random K (screened pool),20,94.31288033723831,0.21605326846099396,95.60740500688553,,pool=40
+pubmed,45,10,random K (screened pool),20,94.4130328297615,0.1665093738470449,95.63530325889587,,pool=40
+pubmed,45,20,random K (screened pool),20,94.541075527668,0.09456421156184296,95.65686047077179,,pool=40
+pubmed,45,30,random K (screened pool),20,94.58291113376617,0.09080997561508419,95.68602681159973,,pool=40
+pubmed,45,40,all members (screened),1,94.62474584579468,0.0,95.73928713798523,6.0,
+pubmed,45,4,"D1 (init axis, screened)",1,94.47261691093445,0.0,95.63784003257751,1.0,
+pubmed,45,5,D1 (init axis),1,94.19371485710144,0.0,95.40958404541016,1.0,
+pubmed,45,68,all members,1,89.17343020439148,0.0,89.8047149181366,6.0,
+wikics,42,5,forward selection (validation),1,88.80820274353027,0.0,89.18803334236145,2.0,"{'init': 0, 'encoder': 0, 'view': 0, 'propagation': 1, 'input': 4, 'objective': 0}"
+wikics,42,5,top-K by member validation accuracy,1,89.27808403968811,0.0,88.84615302085876,3.0,
+wikics,42,5,random K,20,87.289619743824,4.664948313685642,86.94658130407333,,
+wikics,42,10,forward selection (validation),1,88.89363408088684,0.0,89.3589735031128,4.0,"{'init': 0, 'encoder': 2, 'view': 0, 'propagation': 1, 'input': 6, 'objective': 1}"
+wikics,42,10,top-K by member validation accuracy,1,89.32080268859863,0.0,88.76068592071533,4.0,
+wikics,42,10,random K,20,85.63220798969269,8.35469036683887,85.32264918088913,,
+wikics,42,20,forward selection (validation),1,89.23537135124207,0.0,89.57265019416809,6.0,"{'init': 1, 'encoder': 5, 'view': 3, 'propagation': 1, 'input': 6, 'objective': 4}"
+wikics,42,20,top-K by member validation accuracy,1,89.10722136497498,0.0,88.88888955116272,6.0,
+wikics,42,20,random K,20,85.91413855552673,5.441536624358852,85.49999982118607,,
+wikics,42,30,forward selection (validation),1,89.10722136497498,0.0,89.40171003341675,6.0,"{'init': 3, 'encoder': 7, 'view': 4, 'propagation': 3, 'input': 8, 'objective': 5}"
+wikics,42,30,top-K by member validation accuracy,1,89.06450271606445,0.0,88.50427269935608,6.0,
+wikics,42,30,random K,20,82.85348117351532,5.463231374029683,81.82692348957062,,
+wikics,42,5,random K (screened pool),20,88.38103353977203,0.5388076160396033,88.1217947602272,,pool=60
+wikics,42,10,random K (screened pool),20,88.49209636449814,0.41818865446640285,88.1452989578247,,pool=60
+wikics,42,20,random K (screened pool),20,88.75266939401627,0.27653986844269435,88.50000023841858,,pool=60
+wikics,42,30,random K (screened pool),20,88.73558312654495,0.2616202301109965,88.55769276618958,,pool=60
+wikics,42,60,all members (screened),1,89.02178406715393,0.0,88.54700922966003,6.0,
+wikics,42,5,"D1 (init axis, screened)",1,88.29560279846191,0.0,88.37606906890869,1.0,
+wikics,42,5,D1 (init axis),1,88.29560279846191,0.0,88.37606906890869,1.0,
+wikics,42,68,all members,1,84.19479131698608,0.0,83.29060077667236,6.0,
+wikics,43,5,forward selection (validation),1,89.32080268859863,0.0,90.17093777656555,4.0,"{'init': 1, 'encoder': 2, 'view': 1, 'propagation': 0, 'input': 1, 'objective': 0}"
+wikics,43,5,top-K by member validation accuracy,1,89.06450271606445,0.0,89.61538672447205,4.0,
+wikics,43,5,random K,20,86.7727467417717,2.8939877904556,87.02777743339539,,
+wikics,43,10,forward selection (validation),1,89.27808403968811,0.0,90.17093777656555,4.0,"{'init': 1, 'encoder': 6, 'view': 1, 'propagation': 0, 'input': 2, 'objective': 0}"
+wikics,43,10,top-K by member validation accuracy,1,88.85091543197632,0.0,89.82905745506287,5.0,
+wikics,43,10,random K,20,88.24647605419159,0.5094369234197564,88.83333384990692,,
+wikics,43,20,forward selection (validation),1,89.06450271606445,0.0,90.3418779373169,6.0,"{'init': 1, 'encoder': 7, 'view': 2, 'propagation': 2, 'input': 5, 'objective': 3}"
+wikics,43,20,top-K by member validation accuracy,1,88.76548409461975,0.0,89.95726704597473,6.0,
+wikics,43,20,random K,20,88.46006035804749,0.30663275334758805,89.16453003883362,,
+wikics,43,30,forward selection (validation),1,88.76548409461975,0.0,89.95726704597473,6.0,"{'init': 1, 'encoder': 11, 'view': 2, 'propagation': 5, 'input': 5, 'objective': 6}"
+wikics,43,30,top-K by member validation accuracy,1,88.85091543197632,0.0,89.70085382461548,6.0,
+wikics,43,30,random K,20,88.38744074106216,0.3030402783800947,89.18589800596237,,
+wikics,43,5,random K (screened pool),20,88.25715512037277,0.5120491398170526,88.89529913663864,,pool=43
+wikics,43,10,random K (screened pool),20,88.2187095284462,0.46414082855637895,88.9658123254776,,pool=43
+wikics,43,20,random K (screened pool),20,88.46646696329117,0.2755156859435975,89.31196600198746,,pool=43
+wikics,43,30,random K (screened pool),20,88.48568916320801,0.1380715299503498,89.29914504289627,,pool=43
+wikics,43,43,all members (screened),1,88.63733410835266,0.0,89.31623697280884,6.0,
+wikics,43,4,"D1 (init axis, screened)",1,88.33831548690796,0.0,89.40171003341675,1.0,
+wikics,43,5,D1 (init axis),1,88.08201551437378,0.0,89.27350640296936,1.0,
+wikics,43,68,all members,1,88.423752784729,0.0,89.61538672447205,6.0,
+wikics,44,5,forward selection (validation),1,89.87612128257751,0.0,89.95726704597473,3.0,"{'init': 0, 'encoder': 2, 'view': 0, 'propagation': 0, 'input': 1, 'objective': 2}"
+wikics,44,5,top-K by member validation accuracy,1,89.27808403968811,0.0,89.48717713356018,2.0,
+wikics,44,5,random K,20,88.63733410835266,0.24687171205851993,88.83547008037567,,
+wikics,44,10,forward selection (validation),1,89.74797129631042,0.0,90.17093777656555,4.0,"{'init': 1, 'encoder': 2, 'view': 0, 'propagation': 0, 'input': 3, 'objective': 4}"
+wikics,44,10,top-K by member validation accuracy,1,89.61982131004333,0.0,89.65811729431152,4.0,
+wikics,44,10,random K,20,88.68005096912384,0.2643613666848338,88.90384674072266,,
+wikics,44,20,forward selection (validation),1,89.23537135124207,0.0,90.04273414611816,6.0,"{'init': 2, 'encoder': 3, 'view': 2, 'propagation': 2, 'input': 6, 'objective': 5}"
+wikics,44,20,top-K by member validation accuracy,1,89.49167132377625,0.0,89.82905745506287,6.0,
+wikics,44,20,random K,20,89.06877428293228,0.23970861509166422,89.28632467985153,,
+wikics,44,30,forward selection (validation),1,89.06450271606445,0.0,89.87179398536682,6.0,"{'init': 4, 'encoder': 7, 'view': 2, 'propagation': 4, 'input': 8, 'objective': 5}"
+wikics,44,30,top-K by member validation accuracy,1,89.4062340259552,0.0,89.74359035491943,6.0,
+wikics,44,30,random K,20,88.96411776542664,0.1798548721862889,89.33119624853134,,
+wikics,44,5,random K (screened pool),20,88.60316127538681,0.309394156513503,88.84188026189804,,pool=59
+wikics,44,10,random K (screened pool),20,88.78257185220718,0.20144936776074499,88.8333335518837,,pool=59
+wikics,44,20,random K (screened pool),20,89.04314398765564,0.19458485579840548,89.27777767181396,,pool=59
+wikics,44,30,random K (screened pool),20,89.017513692379,0.21860843799026977,89.18375998735428,,pool=59
+wikics,44,59,all members (screened),1,89.06450271606445,0.0,89.57265019416809,6.0,
+wikics,44,5,"D1 (init axis, screened)",1,88.85091543197632,0.0,88.93162608146667,1.0,
+wikics,44,5,D1 (init axis),1,88.85091543197632,0.0,88.93162608146667,1.0,
+wikics,44,68,all members,1,88.93635272979736,0.0,89.65811729431152,6.0,
+wikics,45,5,forward selection (validation),1,87.65484690666199,0.0,90.47008752822876,3.0,"{'init': 0, 'encoder': 2, 'view': 0, 'propagation': 1, 'input': 2, 'objective': 0}"
+wikics,45,5,top-K by member validation accuracy,1,87.56941556930542,0.0,89.65811729431152,3.0,
+wikics,45,5,random K,20,86.83682233095169,1.3175394317649698,88.73931616544724,,
+wikics,45,10,forward selection (validation),1,87.74028420448303,0.0,90.59829115867615,4.0,"{'init': 1, 'encoder': 5, 'view': 0, 'propagation': 1, 'input': 3, 'objective': 0}"
+wikics,45,10,top-K by member validation accuracy,1,88.21016550064087,0.0,89.65811729431152,5.0,
+wikics,45,10,random K,20,87.13797479867935,0.6823866571233894,88.99999976158142,,
+wikics,45,20,forward selection (validation),1,87.8257155418396,0.0,90.68375825881958,6.0,"{'init': 2, 'encoder': 7, 'view': 1, 'propagation': 2, 'input': 5, 'objective': 3}"
+wikics,45,20,top-K by member validation accuracy,1,88.21016550064087,0.0,89.95726704597473,6.0,
+wikics,45,20,random K,20,87.72533118724823,0.41772427780452154,89.55555528402328,,
+wikics,45,30,forward selection (validation),1,87.91114687919617,0.0,90.51281809806824,6.0,"{'init': 2, 'encoder': 9, 'view': 2, 'propagation': 5, 'input': 6, 'objective': 6}"
+wikics,45,30,top-K by member validation accuracy,1,88.16744685173035,0.0,90.04273414611816,6.0,
+wikics,45,30,random K,20,87.757368683815,0.3688021669262774,89.52564090490341,,
+wikics,45,5,random K (screened pool),20,87.26185321807861,0.47846683975204535,89.0811961889267,,pool=56
+wikics,45,10,random K (screened pool),20,87.25117474794388,0.4100536386266847,89.17307674884796,,pool=56
+wikics,45,20,random K (screened pool),20,87.66552805900574,0.33222367472663156,89.6175217628479,,pool=56
+wikics,45,30,random K (screened pool),20,87.91114836931229,0.2691500851602276,89.72008526325226,,pool=56
+wikics,45,56,all members (screened),1,88.1247341632843,0.0,90.08547067642212,6.0,
+wikics,45,5,"D1 (init axis, screened)",1,87.2276782989502,0.0,89.31623697280884,1.0,
+wikics,45,5,D1 (init axis),1,87.2276782989502,0.0,89.31623697280884,1.0,
+wikics,45,68,all members,1,87.91114687919617,0.0,89.87179398536682,6.0,

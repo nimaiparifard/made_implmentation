@@ -1,0 +1,25 @@
+dataset,llm,seed,method,val,test,f1,cfg
+cora,llama_3.2_1B,42,MAD-E (axis-greedy by val),91.51,88.75,87.43,init+view+encoder+propagation
+cora,llama_3.2_1B,42,MAD-E (all axes),91.33,89.48,88.55,all
+cora,llama_3.2_1B,42,D1 uniform,88.56,89.3,88.29,init
+cora,llama_3.2_1B,43,MAD-E (axis-greedy by val),93.17,87.08,85.27,init+input
+cora,llama_3.2_1B,43,MAD-E (all axes),92.8,87.64,86.18,all
+cora,llama_3.2_1B,43,D1 uniform,92.99,86.53,84.57,init
+cora,llama_3.2_1B,44,MAD-E (axis-greedy by val),92.44,89.3,88.24,init+view
+cora,llama_3.2_1B,44,MAD-E (all axes),92.25,90.04,88.82,all
+cora,llama_3.2_1B,44,D1 uniform,91.51,89.48,88.3,init
+cora,llama_3.2_1B,45,MAD-E (axis-greedy by val),91.14,90.96,89.54,init+objective
+cora,llama_3.2_1B,45,MAD-E (all axes),90.77,91.14,89.7,all
+cora,llama_3.2_1B,45,D1 uniform,90.96,90.41,88.9,init
+citeseer,llama_3.2_1B,42,MAD-E (axis-greedy by val),78.65,81.82,77.81,init+view+propagation
+citeseer,llama_3.2_1B,42,MAD-E (all axes),78.18,80.88,76.17,all
+citeseer,llama_3.2_1B,42,D1 uniform,77.55,79.94,73.15,init
+citeseer,llama_3.2_1B,43,MAD-E (axis-greedy by val),80.85,78.37,74.95,init+view+objective
+citeseer,llama_3.2_1B,43,MAD-E (all axes),80.38,78.21,74.22,all
+citeseer,llama_3.2_1B,43,D1 uniform,79.12,77.59,72.75,init
+citeseer,llama_3.2_1B,44,MAD-E (axis-greedy by val),80.38,78.53,73.69,init+propagation+input
+citeseer,llama_3.2_1B,44,MAD-E (all axes),80.69,79.0,73.8,all
+citeseer,llama_3.2_1B,44,D1 uniform,79.75,77.59,72.96,init
+citeseer,llama_3.2_1B,45,MAD-E (axis-greedy by val),78.81,79.0,73.98,init+encoder
+citeseer,llama_3.2_1B,45,MAD-E (all axes),79.12,79.15,74.65,all
+citeseer,llama_3.2_1B,45,D1 uniform,77.24,78.37,72.52,init

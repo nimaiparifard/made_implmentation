@@ -1,0 +1,146 @@
+{
+ "best": {
+  "detector": "hybrid",
+  "alpha": 0.5,
+  "p": 0.0
+ },
+ "val": 77.84625,
+ "grid": [
+  {
+   "detector": "none",
+   "alpha": NaN,
+   "p": 0.0,
+   "val": 77.84625
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 5.0,
+   "val": 77.65875
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 5.0,
+   "val": 77.61
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 5.0,
+   "val": 77.59
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 10.0,
+   "val": 77.521875
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 5.0,
+   "val": 77.50125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 5.0,
+   "val": 77.453125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 10.0,
+   "val": 77.37375
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 10.0,
+   "val": 77.128125
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 10.0,
+   "val": 77.06125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 10.0,
+   "val": 77.05062500000001
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 20.0,
+   "val": 77.020625
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 20.0,
+   "val": 76.855625
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 20.0,
+   "val": 76.834375
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 20.0,
+   "val": 76.814375
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 20.0,
+   "val": 76.765
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 30.0,
+   "val": 76.686875
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 30.0,
+   "val": 76.530625
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 30.0,
+   "val": 76.51125
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 30.0,
+   "val": 76.433125
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 30.0,
+   "val": 76.35375
+  }
+ ],
+ "noises": [
+  "none",
+  "random:0.2"
+ ],
+ "seeds": [
+  42,
+  43,
+  44,
+  45
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "pubmed": {
+  "cfg": "hybrid cos>0.9 ep>0.5 k=5",
+  "edge_rule": "hybrid",
+  "cos_thr": 0.9,
+  "ep_thr": 0.5,
+  "top_k": 5,
+  "val": 88.0,
+  "test": 85.4
+ },
+ "wikics": {
+  "cfg": "hybrid cos>0.7 ep>0.5 k=10",
+  "edge_rule": "hybrid",
+  "cos_thr": 0.7,
+  "ep_thr": 0.5,
+  "top_k": 10,
+  "val": 84.625,
+  "test": 82.66499999999999
+ }
+}

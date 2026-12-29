@@ -1,0 +1,19 @@
+kind,a,b,mean,wins,n,p,p_holm
+library vs size-matched homogeneous,library (all axes),D1 + 63 homogeneous,0.3949999999999996,4,8,0.4224984410895908,1.0
+library vs D1,library (all axes),D1,0.5650000000000013,4,8,0.31777589532655887,1.0
+size-matched homogeneous vs D1,D1 + 63 homogeneous,D1,0.1700000000000017,3,8,0.39513567642164493,1.0
+"D1+encoder vs D1+25 homogeneous (axis effect, size-controlled)",D1 + encoder,D1 + 25 homogeneous,0.3675000000000015,5,8,0.12818333863203474,1.0
+library minus encoder vs library (drop one axis),library minus encoder,library (all axes),-0.08874999999999744,4,8,0.5644595248684119,1.0
+encoder alone vs D1,encoder alone,D1,0.533750000000003,6,8,0.26480296371361695,1.0
+"D1+view vs D1+10 homogeneous (axis effect, size-controlled)",D1 + view,D1 + 10 homogeneous,0.6162500000000026,7,8,0.07544355319347418,1.0
+library minus view vs library (drop one axis),library minus view,library (all axes),-0.5249999999999968,1,8,0.06546403931043579,1.0
+view alone vs D1,view alone,D1,0.7312500000000046,7,8,0.0988544264429734,1.0
+"D1+propagation vs D1+10 homogeneous (axis effect, size-controlled)",D1 + propagation,D1 + 10 homogeneous,0.2300000000000022,5,8,0.21773474213785196,1.0
+library minus propagation vs library (drop one axis),library minus propagation,library (all axes),0.0037500000000019185,4,8,0.9648034196696318,1.0
+propagation alone vs D1,propagation alone,D1,0.6775000000000002,6,8,0.1460763972356307,1.0
+"D1+input vs D1+8 homogeneous (axis effect, size-controlled)",D1 + input,D1 + 8 homogeneous,-0.9737500000000026,3,8,0.11981734908497155,1.0
+library minus input vs library (drop one axis),library minus input,library (all axes),0.27000000000000135,2,8,0.565101740971767,1.0
+input alone vs D1,input alone,D1,-1.0449999999999982,1,8,0.10515916444983331,1.0
+"D1+objective vs D1+10 homogeneous (axis effect, size-controlled)",D1 + objective,D1 + 10 homogeneous,-0.10999999999999588,2,8,0.43455341173883866,1.0
+library minus objective vs library (drop one axis),library minus objective,library (all axes),0.03250000000000419,4,8,0.7892303576722938,1.0
+objective alone vs D1,objective alone,D1,0.012500000000002842,4,8,0.9646044168145604,1.0

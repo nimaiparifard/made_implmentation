@@ -1,0 +1,86 @@
+{
+ "cora": {
+  "stage1": {
+   "gaussian": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 85.06666666666666
+   },
+   "gmm": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 84.39999999999999
+   },
+   "kmeans_gauss": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 84.0
+   },
+   "agglo_gauss": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 84.93333333333334
+   },
+   "smote": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 84.33333333333333
+   },
+   "kde": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 83.66666666666667
+   }
+  },
+  "stage2": {
+   "best_generator": "gaussian",
+   "edge_rule": "hybrid",
+   "cos_thr": 0.7,
+   "ep_thr": 0.7,
+   "top_k": 10.0,
+   "val": 85.8
+  }
+ },
+ "citeseer": {
+  "stage1": {
+   "gaussian": {
+    "m_per_class": 20,
+    "lam": 1.0,
+    "val": 74.33333333333333
+   },
+   "gmm": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 74.53333333333333
+   },
+   "kmeans_gauss": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 74.60000000000001
+   },
+   "agglo_gauss": {
+    "m_per_class": 20,
+    "lam": 1.0,
+    "val": 75.26666666666667
+   },
+   "smote": {
+    "m_per_class": 20,
+    "lam": 0.5,
+    "val": 75.46666666666665
+   },
+   "kde": {
+    "m_per_class": 60,
+    "lam": 0.5,
+    "val": 75.0
+   }
+  },
+  "stage2": {
+   "best_generator": "smote",
+   "edge_rule": "ep",
+   "cos_thr": 0.9,
+   "ep_thr": 0.7,
+   "top_k": 10.0,
+   "val": 76.2
+  }
+ }
+}

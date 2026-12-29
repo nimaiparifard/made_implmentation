@@ -1,0 +1,47 @@
+{
+ "best": {
+  "method": "tfidf",
+  "model": "rgcn"
+ },
+ "val": 78.21875,
+ "grid": [
+  {
+   "method": "tfidf",
+   "val": 78.21875
+  },
+  {
+   "method": "khop",
+   "val": 78.08125000000001
+  },
+  {
+   "method": "full",
+   "val": 78.04124999999999
+  },
+  {
+   "method": "topo+knn",
+   "val": 77.9825
+  },
+  {
+   "method": "init_stability",
+   "val": 77.905
+  },
+  {
+   "method": "topo+knn+ppr",
+   "val": 77.63
+  },
+  {
+   "method": "topo+ppr",
+   "val": 77.45375
+  },
+  {
+   "method": "topics",
+   "val": 76.9425
+  }
+ ],
+ "seeds": [
+  42,
+  43,
+  44,
+  45
+ ]
+}

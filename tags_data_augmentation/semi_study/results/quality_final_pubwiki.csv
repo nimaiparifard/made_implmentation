@@ -1,0 +1,73 @@
+dataset,arm,variant,repeat,n_nodes,n_train,method,val,test,f1,mode,n_aug_kept,n_kept,n_total
+pubmed,augFull,curated_raw,0,20167,510,D1 uniform,86.6,84.79,84.07,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,0,20167,510,D1 uniform (screened),88.0,85.66,84.86,weight (selected earlier),450,4.0,5.0
+pubmed,augFull,curated_raw,0,20167,510,D1 learnable,88.2,85.08,84.28,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,0,20167,510,D2 uniform (S2+S4),87.2,87.55,86.68,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,0,20167,510,D2 uniform (screened),88.4,88.14,87.36,weight (selected earlier),450,5.0,10.0
+pubmed,augFull,curated_raw,0,20167,510,D2 learnable (S2+S4),88.8,87.85,87.14,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,0,20167,510,MAD-E uniform (68-member library),86.0,85.45,83.99,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,0,20167,510,MAD-E (screened),88.4,88.21,87.44,weight (selected earlier),450,34.0,68.0
+pubmed,augFull,curated_raw,0,20167,510,mean single SAGE member,,83.282,,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,1,20167,510,D1 uniform,86.6,85.28,84.49,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,1,20167,510,D1 uniform (screened),87.0,86.08,85.21,weight (selected earlier),450,4.0,5.0
+pubmed,augFull,curated_raw,1,20167,510,D1 learnable,89.4,86.31,85.51,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,1,20167,510,D2 uniform (S2+S4),86.6,87.47,86.66,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,1,20167,510,D2 uniform (screened),87.0,87.82,86.98,weight (selected earlier),450,5.0,10.0
+pubmed,augFull,curated_raw,1,20167,510,D2 learnable (S2+S4),88.0,85.27,84.57,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,1,20167,510,MAD-E uniform (68-member library),87.6,87.83,87.04,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,1,20167,510,MAD-E (screened),87.6,87.9,87.06,weight (selected earlier),450,33.0,68.0
+pubmed,augFull,curated_raw,1,20167,510,mean single SAGE member,,83.216,,weight (selected earlier),450,,
+pubmed,augFull,curated_raw,0,20167,444,D1 uniform,88.8,86.94,85.98,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,0,20167,444,D1 uniform (screened),89.8,86.94,85.92,smallloss (quality search),384,4.0,5.0
+pubmed,augFull,curated_raw,0,20167,444,D1 learnable,89.2,86.74,85.83,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,0,20167,444,D2 uniform (S2+S4),87.6,88.44,87.7,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,0,20167,444,D2 uniform (screened),87.8,87.7,86.99,smallloss (quality search),384,5.0,10.0
+pubmed,augFull,curated_raw,0,20167,444,D2 learnable (S2+S4),89.2,87.47,86.76,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,0,20167,444,MAD-E uniform (68-member library),87.8,87.89,86.88,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,0,20167,444,MAD-E (screened),87.8,87.86,87.15,smallloss (quality search),384,32.0,68.0
+pubmed,augFull,curated_raw,0,20167,444,mean single SAGE member,,83.83,,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,1,20167,444,D1 uniform,87.2,86.25,85.15,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,1,20167,444,D1 uniform (screened),87.4,86.66,85.48,smallloss (quality search),384,4.0,5.0
+pubmed,augFull,curated_raw,1,20167,444,D1 learnable,87.8,85.98,84.9,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,1,20167,444,D2 uniform (S2+S4),87.0,88.01,87.29,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,1,20167,444,D2 uniform (screened),86.8,87.68,86.97,smallloss (quality search),384,6.0,10.0
+pubmed,augFull,curated_raw,1,20167,444,D2 learnable (S2+S4),89.0,86.67,85.98,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,1,20167,444,MAD-E uniform (68-member library),87.4,88.35,87.61,smallloss (quality search),384,,
+pubmed,augFull,curated_raw,1,20167,444,MAD-E (screened),87.0,87.79,87.08,smallloss (quality search),384,33.0,68.0
+pubmed,augFull,curated_raw,1,20167,444,mean single SAGE member,,83.22999999999999,,smallloss (quality search),384,,
+wikics,augFull,curated_raw,0,12701,1580,D1 uniform,85.02,83.34,82.05,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,0,12701,1580,D1 uniform (screened),85.02,83.34,82.05,weight (selected earlier),1000,5.0,5.0
+wikics,augFull,curated_raw,0,12701,1580,D1 learnable,85.59,83.48,82.19,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,0,12701,1580,D2 uniform (S2+S4),85.47,84.3,82.92,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,0,12701,1580,D2 uniform (screened),85.42,84.28,82.9,weight (selected earlier),1000,9.0,10.0
+wikics,augFull,curated_raw,0,12701,1580,D2 learnable (S2+S4),85.13,82.33,80.79,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,0,12701,1580,MAD-E uniform (68-member library),85.7,84.62,83.35,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,0,12701,1580,MAD-E (screened),85.59,84.61,83.33,weight (selected earlier),1000,60.0,68.0
+wikics,augFull,curated_raw,0,12701,1580,mean single SAGE member,,82.268,,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,1,12701,1580,D1 uniform,85.02,83.34,81.85,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,1,12701,1580,D1 uniform (screened),85.02,83.34,81.85,weight (selected earlier),1000,5.0,5.0
+wikics,augFull,curated_raw,1,12701,1580,D1 learnable,85.3,83.6,82.03,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,1,12701,1580,D2 uniform (S2+S4),86.26,84.25,83.18,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,1,12701,1580,D2 uniform (screened),86.21,84.18,83.12,weight (selected earlier),1000,8.0,10.0
+wikics,augFull,curated_raw,1,12701,1580,D2 learnable (S2+S4),85.64,82.83,81.1,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,1,12701,1580,MAD-E uniform (68-member library),86.43,84.44,83.26,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,1,12701,1580,MAD-E (screened),86.43,84.4,83.23,weight (selected earlier),1000,57.0,68.0
+wikics,augFull,curated_raw,1,12701,1580,mean single SAGE member,,82.22999999999999,,weight (selected earlier),1000,,
+wikics,augFull,curated_raw,0,12701,1163,D1 uniform,85.13,83.15,81.95,flex (quality search),583,,
+wikics,augFull,curated_raw,0,12701,1163,D1 uniform (screened),85.13,83.15,81.95,flex (quality search),583,5.0,5.0
+wikics,augFull,curated_raw,0,12701,1163,D1 learnable,85.75,83.24,82.04,flex (quality search),583,,
+wikics,augFull,curated_raw,0,12701,1163,D2 uniform (S2+S4),85.64,84.23,83.14,flex (quality search),583,,
+wikics,augFull,curated_raw,0,12701,1163,D2 uniform (screened),85.64,84.27,83.17,flex (quality search),583,9.0,10.0
+wikics,augFull,curated_raw,0,12701,1163,D2 learnable (S2+S4),85.75,83.15,81.58,flex (quality search),583,,
+wikics,augFull,curated_raw,0,12701,1163,MAD-E uniform (68-member library),85.98,84.28,83.21,flex (quality search),583,,
+wikics,augFull,curated_raw,0,12701,1163,MAD-E (screened),85.98,84.33,83.24,flex (quality search),583,62.0,68.0
+wikics,augFull,curated_raw,0,12701,1163,mean single SAGE member,,82.236,,flex (quality search),583,,
+wikics,augFull,curated_raw,1,12701,1163,D1 uniform,85.19,83.5,82.12,flex (quality search),583,,
+wikics,augFull,curated_raw,1,12701,1163,D1 uniform (screened),85.19,83.5,82.12,flex (quality search),583,5.0,5.0
+wikics,augFull,curated_raw,1,12701,1163,D1 learnable,85.7,83.5,82.2,flex (quality search),583,,
+wikics,augFull,curated_raw,1,12701,1163,D2 uniform (S2+S4),85.87,84.08,83.06,flex (quality search),583,,
+wikics,augFull,curated_raw,1,12701,1163,D2 uniform (screened),85.87,84.09,83.09,flex (quality search),583,9.0,10.0
+wikics,augFull,curated_raw,1,12701,1163,D2 learnable (S2+S4),85.98,83.48,82.1,flex (quality search),583,,
+wikics,augFull,curated_raw,1,12701,1163,MAD-E uniform (68-member library),86.49,84.32,83.34,flex (quality search),583,,
+wikics,augFull,curated_raw,1,12701,1163,MAD-E (screened),86.49,84.33,83.33,flex (quality search),583,59.0,68.0
+wikics,augFull,curated_raw,1,12701,1163,mean single SAGE member,,82.34200000000001,,flex (quality search),583,,

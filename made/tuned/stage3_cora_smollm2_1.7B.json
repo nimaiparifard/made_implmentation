@@ -1,0 +1,146 @@
+{
+ "best": {
+  "detector": "hybrid",
+  "alpha": 0.5,
+  "p": 0.0
+ },
+ "val": 89.77125,
+ "grid": [
+  {
+   "detector": "none",
+   "alpha": NaN,
+   "p": 0.0,
+   "val": 89.77125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 5.0,
+   "val": 89.41499999999999
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 5.0,
+   "val": 89.35624999999999
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 10.0,
+   "val": 89.29875
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 5.0,
+   "val": 89.298125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 5.0,
+   "val": 89.195625
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 5.0,
+   "val": 89.19437500000001
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 10.0,
+   "val": 89.045625
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 10.0,
+   "val": 88.93
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 10.0,
+   "val": 88.884375
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 10.0,
+   "val": 88.82499999999999
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 20.0,
+   "val": 88.444375
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 20.0,
+   "val": 88.226875
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 20.0,
+   "val": 88.2025
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 20.0,
+   "val": 88.0425
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 20.0,
+   "val": 87.925625
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 30.0,
+   "val": 87.419375
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 30.0,
+   "val": 87.3275
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 30.0,
+   "val": 87.154375
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 30.0,
+   "val": 87.119375
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 30.0,
+   "val": 87.02625
+  }
+ ],
+ "noises": [
+  "none",
+  "random:0.2"
+ ],
+ "seeds": [
+  42,
+  43,
+  44,
+  45
+ ]
+}

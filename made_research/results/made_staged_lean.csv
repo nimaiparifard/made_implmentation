@@ -1,0 +1,49 @@
+dataset,seed,subset,n,uniform,screened
+cora,42,init (D1),5,89.3,89.3
+cora,42,init+view,15,89.11,89.11
+cora,42,init+view+objective,25,89.3,89.3
+cora,42,init+view+input,23,89.85,89.48
+cora,42,all minus encoder,43,89.48,89.48
+cora,42,all (68),68,89.3,89.67
+cora,43,init (D1),5,86.53,86.53
+cora,43,init+view,15,88.38,88.38
+cora,43,init+view+objective,25,88.19,88.19
+cora,43,init+view+input,23,88.56,88.56
+cora,43,all minus encoder,43,88.19,88.19
+cora,43,all (68),68,87.82,87.82
+cora,44,init (D1),5,89.48,89.48
+cora,44,init+view,15,89.3,89.3
+cora,44,init+view+objective,25,89.3,89.3
+cora,44,init+view+input,23,89.67,89.67
+cora,44,all minus encoder,43,89.85,89.85
+cora,44,all (68),68,90.04,89.67
+cora,45,init (D1),5,90.41,90.41
+cora,45,init+view,15,90.59,90.59
+cora,45,init+view+objective,25,90.96,90.77
+cora,45,init+view+input,23,90.96,90.96
+cora,45,all minus encoder,43,90.96,90.77
+cora,45,all (68),68,90.96,90.96
+citeseer,43,init (D1),5,77.59,77.59
+citeseer,43,init+view,15,78.37,78.37
+citeseer,43,init+view+objective,25,78.21,78.21
+citeseer,43,init+view+input,23,78.53,78.68
+citeseer,43,all minus encoder,43,78.53,78.37
+citeseer,43,all (68),68,78.37,78.37
+citeseer,45,init (D1),5,78.37,78.37
+citeseer,45,init+view,15,78.21,78.21
+citeseer,45,init+view+objective,25,78.53,78.53
+citeseer,45,init+view+input,23,78.53,78.53
+citeseer,45,all minus encoder,43,78.06,78.21
+citeseer,45,all (68),68,78.68,78.68
+pubmed,43,init (D1),5,94.6,94.85
+pubmed,43,init+view,15,94.68,94.85
+pubmed,43,init+view+objective,25,94.7,94.85
+pubmed,43,init+view+input,23,94.8,94.88
+pubmed,43,all minus encoder,43,94.8,94.9
+pubmed,43,all (68),68,94.78,94.85
+wikics,42,init (D1),5,88.3,88.3
+wikics,42,init+view,15,88.72,88.72
+wikics,42,init+view+objective,25,88.85,88.85
+wikics,42,init+view+input,23,88.81,88.81
+wikics,42,all minus encoder,43,88.94,88.94
+wikics,42,all (68),68,84.19,89.02

@@ -1,0 +1,14 @@
+{
+  "python_files": 122,
+  "syntax_errors": [],
+  "missing_local_imports": [],
+  "legacy_package_imports": [],
+  "changed_historical_csvs": [],
+  "gpu_training_run": false,
+  "refactored": true,
+  "cli_help_checks": {
+    "made_research.made_staged.export_axis": "passed (exit 0)",
+    "made_research.made_staged.combine": "passed (exit 0)",
+    "made_research.made_staged.verify_weights": "passed (exit 0)"
+  }
+}

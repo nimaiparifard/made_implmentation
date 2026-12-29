@@ -1,0 +1,393 @@
+dataset,seed,pct,n_train,method,val,test,f1,n_kept,n_total
+cora,42,2,54,D1 uniform,75.93,78.78,74.66,,
+cora,42,2,54,D1 uniform (screened),85.19,75.09,70.77,1.0,5.0
+cora,42,2,54,D1 best single (val),85.19,75.09,70.77,,
+cora,42,2,54,D2 uniform (S2+S4),74.07,76.75,73.49,,
+cora,42,2,54,D2 uniform (screened),75.93,78.41,75.71,5.0,10.0
+cora,42,2,54,MAD-E uniform,77.78,78.6,75.76,,
+cora,42,2,54,MAD-E (screened),85.19,78.97,74.78,11.0,68.0
+cora,42,2,54,GLIDE (graph+feature),85.19,78.6,74.52,,
+cora,42,2,54,GLIDE graph-only,85.19,80.26,76.22,,
+cora,42,2,54,LoRA-LLM best-val init,57.41,58.49,44.48,,
+cora,42,2,54,LoRA-LLM logit mean,51.85,51.11,37.21,,
+cora,42,2,54,frozen LLM + SAGE,77.78,74.72,70.24,,
+cora,42,2,54,STAGE-like (frozen) uniform,75.93,75.28,69.54,,
+cora,43,2,54,D1 uniform,79.63,77.86,74.94,,
+cora,43,2,54,D1 uniform (screened),79.63,78.04,75.1,4.0,5.0
+cora,43,2,54,D1 best single (val),79.63,76.38,73.19,,
+cora,43,2,54,D2 uniform (S2+S4),75.93,73.99,71.99,,
+cora,43,2,54,D2 uniform (screened),79.63,78.23,74.68,4.0,10.0
+cora,43,2,54,MAD-E uniform,68.52,67.9,64.98,,
+cora,43,2,54,MAD-E (screened),79.63,78.97,75.65,18.0,68.0
+cora,43,2,54,GLIDE (graph+feature),85.19,77.68,74.9,,
+cora,43,2,54,GLIDE graph-only,85.19,77.68,74.9,,
+cora,43,2,54,LoRA-LLM best-val init,48.15,57.2,53.4,,
+cora,43,2,54,LoRA-LLM logit mean,48.15,53.51,51.45,,
+cora,43,2,54,frozen LLM + SAGE,74.07,74.91,72.73,,
+cora,43,2,54,STAGE-like (frozen) uniform,70.37,70.85,66.85,,
+cora,44,2,54,D1 uniform,85.19,78.78,76.17,,
+cora,44,2,54,D1 uniform (screened),87.04,79.15,76.61,3.0,5.0
+cora,44,2,54,D1 best single (val),87.04,75.83,72.82,,
+cora,44,2,54,D2 uniform (S2+S4),77.78,72.32,71.55,,
+cora,44,2,54,D2 uniform (screened),81.48,78.97,77.84,4.0,10.0
+cora,44,2,54,MAD-E uniform,55.56,46.86,38.72,,
+cora,44,2,54,MAD-E (screened),87.04,79.7,78.27,16.0,68.0
+cora,44,2,54,GLIDE (graph+feature),90.74,81.92,80.15,,
+cora,44,2,54,GLIDE graph-only,88.89,81.37,78.97,,
+cora,44,2,54,LoRA-LLM best-val init,57.41,46.86,37.66,,
+cora,44,2,54,LoRA-LLM logit mean,59.26,44.1,33.86,,
+cora,44,2,54,frozen LLM + SAGE,87.04,74.91,71.02,,
+cora,44,2,54,STAGE-like (frozen) uniform,33.33,29.34,6.48,,
+citeseer,42,2,64,D1 uniform,70.31,65.52,55.16,,
+citeseer,42,2,64,D1 uniform (screened),70.31,65.52,55.16,5.0,5.0
+citeseer,42,2,64,D1 best single (val),76.56,65.52,57.79,,
+citeseer,42,2,64,D2 uniform (S2+S4),73.44,64.58,55.92,,
+citeseer,42,2,64,D2 uniform (screened),73.44,64.58,55.92,9.0,10.0
+citeseer,42,2,64,MAD-E uniform,73.44,65.52,57.34,,
+citeseer,42,2,64,MAD-E (screened),76.56,70.22,61.65,18.0,68.0
+citeseer,42,2,64,GLIDE (graph+feature),81.25,68.03,60.21,,
+citeseer,42,2,64,GLIDE graph-only,78.12,70.69,62.54,,
+citeseer,42,2,64,LoRA-LLM best-val init,54.69,51.72,45.35,,
+citeseer,42,2,64,LoRA-LLM logit mean,57.81,47.96,41.72,,
+citeseer,42,2,64,frozen LLM + SAGE,71.88,69.91,61.17,,
+citeseer,42,2,64,STAGE-like (frozen) uniform,70.31,64.11,55.78,,
+citeseer,43,2,64,D1 uniform,78.12,68.97,60.0,,
+citeseer,43,2,64,D1 uniform (screened),78.12,68.97,60.0,5.0,5.0
+citeseer,43,2,64,D1 best single (val),78.12,66.77,57.98,,
+citeseer,43,2,64,D2 uniform (S2+S4),82.81,70.22,64.77,,
+citeseer,43,2,64,D2 uniform (screened),82.81,70.38,64.9,7.0,10.0
+citeseer,43,2,64,MAD-E uniform,76.56,69.91,60.98,,
+citeseer,43,2,64,MAD-E (screened),81.25,70.53,63.03,17.0,68.0
+citeseer,43,2,64,GLIDE (graph+feature),82.81,69.12,61.52,,
+citeseer,43,2,64,GLIDE graph-only,82.81,69.91,62.74,,
+citeseer,43,2,64,LoRA-LLM best-val init,56.25,56.74,50.07,,
+citeseer,43,2,64,LoRA-LLM logit mean,50.0,51.41,45.95,,
+citeseer,43,2,64,frozen LLM + SAGE,73.44,62.23,52.52,,
+citeseer,43,2,64,STAGE-like (frozen) uniform,75.0,66.3,57.78,,
+citeseer,44,2,64,D1 uniform,73.44,73.35,66.33,,
+citeseer,44,2,64,D1 uniform (screened),75.0,73.82,66.94,2.0,5.0
+citeseer,44,2,64,D1 best single (val),79.69,73.51,64.34,,
+citeseer,44,2,64,D2 uniform (S2+S4),75.0,71.32,65.37,,
+citeseer,44,2,64,D2 uniform (screened),75.0,71.32,65.37,9.0,10.0
+citeseer,44,2,64,MAD-E uniform,78.12,73.51,67.03,,
+citeseer,44,2,64,MAD-E (screened),76.56,71.16,64.87,20.0,68.0
+citeseer,44,2,64,GLIDE (graph+feature),79.69,73.51,66.98,,
+citeseer,44,2,64,GLIDE graph-only,79.69,73.35,66.85,,
+citeseer,44,2,64,LoRA-LLM best-val init,65.62,60.03,51.4,,
+citeseer,44,2,64,LoRA-LLM logit mean,57.81,57.52,49.9,,
+citeseer,44,2,64,frozen LLM + SAGE,67.19,68.65,59.25,,
+citeseer,44,2,64,STAGE-like (frozen) uniform,70.31,70.85,63.83,,
+cora,42,5,135,D1 uniform,81.48,82.1,78.66,,
+cora,42,5,135,D1 uniform (screened),81.48,82.1,78.66,5.0,5.0
+cora,42,5,135,D1 best single (val),82.96,81.92,77.92,,
+cora,42,5,135,D2 uniform (S2+S4),81.48,84.13,81.27,,
+cora,42,5,135,D2 uniform (screened),81.48,84.13,81.27,8.0,10.0
+cora,42,5,135,MAD-E uniform,81.48,85.06,82.34,,
+cora,42,5,135,MAD-E (screened),84.44,84.5,81.58,18.0,68.0
+cora,42,5,135,GLIDE (graph+feature),85.93,84.69,82.96,,
+cora,42,5,135,GLIDE graph-only,85.19,84.32,82.03,,
+cora,42,5,135,LoRA-LLM best-val init,68.89,72.32,67.89,,
+cora,42,5,135,LoRA-LLM logit mean,67.41,66.42,60.26,,
+cora,42,5,135,frozen LLM + SAGE,82.22,80.07,77.2,,
+cora,42,5,135,STAGE-like (frozen) uniform,82.96,83.39,80.94,,
+cora,43,5,135,D1 uniform,88.89,80.81,77.32,,
+cora,43,5,135,D1 uniform (screened),88.89,80.81,77.32,5.0,5.0
+cora,43,5,135,D1 best single (val),88.15,79.52,76.75,,
+cora,43,5,135,D2 uniform (S2+S4),86.67,81.0,78.2,,
+cora,43,5,135,D2 uniform (screened),86.67,81.37,78.82,7.0,10.0
+cora,43,5,135,MAD-E uniform,82.22,79.7,75.14,,
+cora,43,5,135,MAD-E (screened),87.41,81.18,78.11,39.0,68.0
+cora,43,5,135,GLIDE (graph+feature),91.11,82.29,79.09,,
+cora,43,5,135,GLIDE graph-only,91.11,81.55,77.86,,
+cora,43,5,135,LoRA-LLM best-val init,57.04,65.5,60.8,,
+cora,43,5,135,LoRA-LLM logit mean,58.52,62.36,55.62,,
+cora,43,5,135,frozen LLM + SAGE,84.44,79.34,76.26,,
+cora,43,5,135,STAGE-like (frozen) uniform,84.44,80.63,77.74,,
+cora,44,5,135,D1 uniform,37.04,29.7,7.27,,
+cora,44,5,135,D1 uniform (screened),82.96,82.84,78.35,4.0,5.0
+cora,44,5,135,D1 best single (val),85.19,81.0,76.43,,
+cora,44,5,135,D2 uniform (S2+S4),67.41,66.42,65.09,,
+cora,44,5,135,D2 uniform (screened),82.22,82.47,80.66,6.0,10.0
+cora,44,5,135,MAD-E uniform,44.44,36.72,24.36,,
+cora,44,5,135,MAD-E (screened),84.44,82.1,80.18,18.0,68.0
+cora,44,5,135,GLIDE (graph+feature),86.67,81.73,78.91,,
+cora,44,5,135,GLIDE graph-only,85.93,82.29,79.72,,
+cora,44,5,135,LoRA-LLM best-val init,60.0,59.78,53.82,,
+cora,44,5,135,LoRA-LLM logit mean,57.78,53.32,43.49,,
+cora,44,5,135,frozen LLM + SAGE,82.22,77.12,69.89,,
+cora,44,5,135,STAGE-like (frozen) uniform,80.0,79.89,75.21,,
+citeseer,42,5,159,D1 uniform,74.84,72.41,64.29,,
+citeseer,42,5,159,D1 uniform (screened),74.84,72.41,64.29,5.0,5.0
+citeseer,42,5,159,D1 best single (val),75.47,72.1,67.23,,
+citeseer,42,5,159,D2 uniform (S2+S4),72.33,74.14,67.91,,
+citeseer,42,5,159,D2 uniform (screened),72.33,74.14,67.91,9.0,10.0
+citeseer,42,5,159,MAD-E uniform,72.33,74.76,68.14,,
+citeseer,42,5,159,MAD-E (screened),72.33,74.61,68.35,51.0,68.0
+citeseer,42,5,159,GLIDE (graph+feature),79.25,73.51,65.51,,
+citeseer,42,5,159,GLIDE graph-only,76.1,74.76,66.6,,
+citeseer,42,5,159,LoRA-LLM best-val init,69.81,66.3,60.03,,
+citeseer,42,5,159,LoRA-LLM logit mean,61.64,57.84,53.57,,
+citeseer,42,5,159,frozen LLM + SAGE,73.58,70.69,63.26,,
+citeseer,42,5,159,STAGE-like (frozen) uniform,72.96,74.14,66.49,,
+citeseer,43,5,159,D1 uniform,47.8,42.16,31.82,,
+citeseer,43,5,159,D1 uniform (screened),71.7,70.85,65.26,4.0,5.0
+citeseer,43,5,159,D1 best single (val),74.21,69.44,66.28,,
+citeseer,43,5,159,D2 uniform (S2+S4),77.99,71.63,63.67,,
+citeseer,43,5,159,D2 uniform (screened),79.87,71.16,63.25,7.0,10.0
+citeseer,43,5,159,MAD-E uniform,77.99,71.47,63.12,,
+citeseer,43,5,159,MAD-E (screened),78.62,71.79,63.83,40.0,68.0
+citeseer,43,5,159,GLIDE (graph+feature),79.25,70.85,64.5,,
+citeseer,43,5,159,GLIDE graph-only,79.25,70.85,64.5,,
+citeseer,43,5,159,LoRA-LLM best-val init,60.38,56.11,52.45,,
+citeseer,43,5,159,LoRA-LLM logit mean,49.06,49.69,43.95,,
+citeseer,43,5,159,frozen LLM + SAGE,73.58,67.87,61.98,,
+citeseer,43,5,159,STAGE-like (frozen) uniform,74.21,70.69,64.83,,
+citeseer,44,5,159,D1 uniform,71.7,73.98,65.69,,
+citeseer,44,5,159,D1 uniform (screened),72.33,73.98,66.3,4.0,5.0
+citeseer,44,5,159,D1 best single (val),74.84,73.67,64.84,,
+citeseer,44,5,159,D2 uniform (S2+S4),74.21,73.82,63.8,,
+citeseer,44,5,159,D2 uniform (screened),73.58,73.82,63.8,8.0,10.0
+citeseer,44,5,159,MAD-E uniform,73.58,73.82,63.83,,
+citeseer,44,5,159,MAD-E (screened),73.58,74.14,64.13,47.0,68.0
+citeseer,44,5,159,GLIDE (graph+feature),76.73,73.67,63.66,,
+citeseer,44,5,159,GLIDE graph-only,75.47,73.67,63.65,,
+citeseer,44,5,159,LoRA-LLM best-val init,66.04,69.75,60.56,,
+citeseer,44,5,159,LoRA-LLM logit mean,61.64,67.24,58.31,,
+citeseer,44,5,159,frozen LLM + SAGE,70.44,72.88,64.11,,
+citeseer,44,5,159,STAGE-like (frozen) uniform,72.96,72.88,62.93,,
+cora,45,2,54,D1 uniform,66.67,78.23,73.95,,
+cora,45,2,54,D1 uniform (screened),70.37,77.86,74.28,3.0,5.0
+cora,45,2,54,D1 best single (val),72.22,75.28,71.53,,
+cora,45,2,54,D2 uniform (S2+S4),55.56,64.39,59.47,,
+cora,45,2,54,D2 uniform (screened),64.81,81.37,78.05,5.0,10.0
+cora,45,2,54,MAD-E uniform,51.85,56.09,52.98,,
+cora,45,2,54,MAD-E (screened),79.63,83.39,81.38,1.0,68.0
+cora,45,2,54,GLIDE (graph+feature),77.78,82.84,81.16,,
+cora,45,2,54,GLIDE graph-only,77.78,82.84,81.16,,
+cora,45,2,54,LoRA-LLM best-val init,57.41,51.29,41.81,,
+cora,45,2,54,LoRA-LLM logit mean,46.3,49.82,39.16,,
+cora,45,2,54,frozen LLM + SAGE,72.22,76.75,73.18,,
+cora,45,2,54,STAGE-like (frozen) uniform,72.22,75.65,71.08,,
+cora,46,2,54,D1 uniform,79.63,80.63,79.45,,
+cora,46,2,54,D1 uniform (screened),81.48,80.44,79.24,4.0,5.0
+cora,46,2,54,D1 best single (val),83.33,78.41,76.77,,
+cora,46,2,54,D2 uniform (S2+S4),83.33,78.6,77.09,,
+cora,46,2,54,D2 uniform (screened),85.19,79.7,78.43,7.0,10.0
+cora,46,2,54,MAD-E uniform,87.04,80.26,78.72,,
+cora,46,2,54,MAD-E (screened),85.19,80.63,79.37,25.0,68.0
+cora,46,2,54,GLIDE (graph+feature),92.59,78.78,77.67,,
+cora,46,2,54,GLIDE graph-only,92.59,78.78,77.67,,
+cora,46,2,54,LoRA-LLM best-val init,70.37,59.41,53.15,,
+cora,46,2,54,LoRA-LLM logit mean,64.81,55.17,48.02,,
+cora,46,2,54,frozen LLM + SAGE,38.89,29.52,6.51,,
+cora,46,2,54,STAGE-like (frozen) uniform,68.52,52.4,37.01,,
+citeseer,45,2,64,D1 uniform,79.69,69.59,63.3,,
+citeseer,45,2,64,D1 uniform (screened),79.69,69.59,63.3,5.0,5.0
+citeseer,45,2,64,D1 best single (val),79.69,70.22,63.72,,
+citeseer,45,2,64,D2 uniform (S2+S4),68.75,69.91,64.4,,
+citeseer,45,2,64,D2 uniform (screened),78.12,70.22,63.52,3.0,10.0
+citeseer,45,2,64,MAD-E uniform,73.44,69.91,62.63,,
+citeseer,45,2,64,MAD-E (screened),79.69,71.0,63.37,16.0,68.0
+citeseer,45,2,64,GLIDE (graph+feature),81.25,70.69,62.66,,
+citeseer,45,2,64,GLIDE graph-only,79.69,70.69,63.54,,
+citeseer,45,2,64,LoRA-LLM best-val init,45.31,51.41,44.32,,
+citeseer,45,2,64,LoRA-LLM logit mean,43.75,47.81,42.24,,
+citeseer,45,2,64,frozen LLM + SAGE,78.12,68.5,61.84,,
+citeseer,45,2,64,STAGE-like (frozen) uniform,75.0,71.63,64.06,,
+citeseer,46,2,64,D1 uniform,70.31,74.61,65.38,,
+citeseer,46,2,64,D1 uniform (screened),70.31,74.61,65.38,5.0,5.0
+citeseer,46,2,64,D1 best single (val),71.88,72.57,65.79,,
+citeseer,46,2,64,D2 uniform (S2+S4),75.0,74.76,65.56,,
+citeseer,46,2,64,D2 uniform (screened),75.0,74.61,65.43,8.0,10.0
+citeseer,46,2,64,MAD-E uniform,76.56,75.86,66.39,,
+citeseer,46,2,64,MAD-E (screened),76.56,75.86,66.4,43.0,68.0
+citeseer,46,2,64,GLIDE (graph+feature),79.69,74.76,67.41,,
+citeseer,46,2,64,GLIDE graph-only,79.69,74.76,67.41,,
+citeseer,46,2,64,LoRA-LLM best-val init,50.0,49.84,42.86,,
+citeseer,46,2,64,LoRA-LLM logit mean,42.19,48.9,42.58,,
+citeseer,46,2,64,frozen LLM + SAGE,70.31,66.93,56.82,,
+citeseer,46,2,64,STAGE-like (frozen) uniform,70.31,73.04,62.73,,
+cora,45,5,135,D1 uniform,59.26,58.67,42.0,,
+cora,45,5,135,D1 uniform (screened),84.44,82.66,80.1,4.0,5.0
+cora,45,5,135,D1 best single (val),85.19,81.55,77.18,,
+cora,45,5,135,D2 uniform (S2+S4),83.7,83.21,80.36,,
+cora,45,5,135,D2 uniform (screened),83.7,83.21,80.34,8.0,10.0
+cora,45,5,135,MAD-E uniform,71.11,69.74,64.61,,
+cora,45,5,135,MAD-E (screened),91.11,83.39,81.73,8.0,68.0
+cora,45,5,135,GLIDE (graph+feature),91.11,85.06,83.55,,
+cora,45,5,135,GLIDE graph-only,91.11,83.95,82.18,,
+cora,45,5,135,LoRA-LLM best-val init,59.26,60.52,54.45,,
+cora,45,5,135,LoRA-LLM logit mean,53.33,58.86,49.16,,
+cora,45,5,135,frozen LLM + SAGE,85.93,80.44,77.4,,
+cora,45,5,135,STAGE-like (frozen) uniform,85.93,81.55,79.62,,
+cora,46,5,135,D1 uniform,81.48,83.21,80.06,,
+cora,46,5,135,D1 uniform (screened),85.19,83.03,79.99,4.0,5.0
+cora,46,5,135,D1 best single (val),83.7,83.58,80.41,,
+cora,46,5,135,D2 uniform (S2+S4),80.74,83.21,80.5,,
+cora,46,5,135,D2 uniform (screened),80.74,83.21,80.5,8.0,10.0
+cora,46,5,135,MAD-E uniform,74.81,80.63,77.65,,
+cora,46,5,135,MAD-E (screened),82.22,84.13,81.22,38.0,68.0
+cora,46,5,135,GLIDE (graph+feature),85.93,84.32,81.19,,
+cora,46,5,135,GLIDE graph-only,85.93,84.32,81.19,,
+cora,46,5,135,LoRA-LLM best-val init,58.52,60.7,57.95,,
+cora,46,5,135,LoRA-LLM logit mean,57.04,59.96,55.24,,
+cora,46,5,135,frozen LLM + SAGE,80.0,77.12,72.21,,
+cora,46,5,135,STAGE-like (frozen) uniform,79.26,81.37,77.96,,
+citeseer,45,5,159,D1 uniform,68.55,71.16,61.64,,
+citeseer,45,5,159,D1 uniform (screened),72.96,74.29,68.43,4.0,5.0
+citeseer,45,5,159,D1 best single (val),73.58,73.04,67.06,,
+citeseer,45,5,159,D2 uniform (S2+S4),72.96,73.98,68.42,,
+citeseer,45,5,159,D2 uniform (screened),72.96,73.67,68.05,7.0,10.0
+citeseer,45,5,159,MAD-E uniform,73.58,73.98,66.88,,
+citeseer,45,5,159,MAD-E (screened),72.33,73.67,68.04,37.0,68.0
+citeseer,45,5,159,GLIDE (graph+feature),74.84,73.35,68.24,,
+citeseer,45,5,159,GLIDE graph-only,74.84,71.94,65.92,,
+citeseer,45,5,159,LoRA-LLM best-val init,51.57,59.4,54.05,,
+citeseer,45,5,159,LoRA-LLM logit mean,48.43,53.45,47.81,,
+citeseer,45,5,159,frozen LLM + SAGE,73.58,73.35,65.77,,
+citeseer,45,5,159,STAGE-like (frozen) uniform,76.73,73.35,68.5,,
+citeseer,46,5,159,D1 uniform,74.84,73.35,67.52,,
+citeseer,46,5,159,D1 uniform (screened),74.21,71.94,65.92,4.0,5.0
+citeseer,46,5,159,D1 best single (val),76.1,71.94,65.87,,
+citeseer,46,5,159,D2 uniform (S2+S4),74.84,72.88,65.65,,
+citeseer,46,5,159,D2 uniform (screened),74.84,73.04,65.79,9.0,10.0
+citeseer,46,5,159,MAD-E uniform,72.96,74.29,66.87,,
+citeseer,46,5,159,MAD-E (screened),72.96,74.14,66.7,48.0,68.0
+citeseer,46,5,159,GLIDE (graph+feature),76.73,73.82,67.56,,
+citeseer,46,5,159,GLIDE graph-only,76.73,73.82,67.56,,
+citeseer,46,5,159,LoRA-LLM best-val init,61.01,67.55,63.41,,
+citeseer,46,5,159,LoRA-LLM logit mean,64.15,65.67,59.45,,
+citeseer,46,5,159,frozen LLM + SAGE,72.96,69.12,58.5,,
+citeseer,46,5,159,STAGE-like (frozen) uniform,74.21,74.45,65.54,,
+pubmed,42,2,394,D1 uniform,69.54,70.21,52.82,,
+pubmed,42,2,394,D1 uniform (screened),92.89,91.48,90.75,4.0,5.0
+pubmed,42,2,394,D1 best single (val),92.64,90.77,89.99,,
+pubmed,42,2,394,D2 uniform (S2+S4),94.16,93.05,92.52,,
+pubmed,42,2,394,D2 uniform (screened),94.16,93.05,92.51,5.0,10.0
+pubmed,42,2,394,MAD-E uniform,88.83,90.09,89.55,,
+pubmed,42,2,394,MAD-E (screened),94.16,93.33,92.81,26.0,68.0
+pubmed,42,2,394,LoRA-LLM best-val init,90.1,91.2,90.28,,
+pubmed,42,2,394,LoRA-LLM logit mean,90.36,91.56,90.84,,
+pubmed,42,2,394,frozen LLM + SAGE,85.03,84.0,83.49,,
+pubmed,42,2,394,STAGE-like (frozen) uniform,86.55,85.95,85.75,,
+pubmed,43,2,394,D1 uniform,89.59,87.78,87.08,,
+pubmed,43,2,394,D1 uniform (screened),91.88,90.9,89.89,3.0,5.0
+pubmed,43,2,394,D1 best single (val),93.4,90.77,89.67,,
+pubmed,43,2,394,D2 uniform (S2+S4),90.61,92.19,91.44,,
+pubmed,43,2,394,D2 uniform (screened),90.61,92.17,91.37,4.0,10.0
+pubmed,43,2,394,MAD-E uniform,84.26,86.03,82.38,,
+pubmed,43,2,394,MAD-E (screened),90.61,92.34,91.53,17.0,68.0
+pubmed,43,2,394,LoRA-LLM best-val init,91.62,91.15,90.32,,
+pubmed,43,2,394,LoRA-LLM logit mean,90.61,91.86,91.19,,
+pubmed,43,2,394,frozen LLM + SAGE,84.01,81.9,81.37,,
+pubmed,43,2,394,STAGE-like (frozen) uniform,84.77,84.58,84.27,,
+pubmed,44,2,394,D1 uniform,40.86,40.04,19.06,,
+pubmed,44,2,394,D1 uniform (screened),91.88,92.19,91.18,3.0,5.0
+pubmed,44,2,394,D1 best single (val),92.89,92.8,92.04,,
+pubmed,44,2,394,D2 uniform (S2+S4),93.15,93.56,92.88,,
+pubmed,44,2,394,D2 uniform (screened),92.89,93.46,92.78,5.0,10.0
+pubmed,44,2,394,MAD-E uniform,91.37,91.43,90.68,,
+pubmed,44,2,394,MAD-E (screened),92.89,93.48,92.8,20.0,68.0
+pubmed,44,2,394,LoRA-LLM best-val init,91.37,92.49,92.02,,
+pubmed,44,2,394,LoRA-LLM logit mean,91.37,93.03,92.57,,
+pubmed,44,2,394,frozen LLM + SAGE,79.7,80.88,80.37,,
+pubmed,44,2,394,STAGE-like (frozen) uniform,81.98,84.81,84.93,,
+wikics,42,2,234,D1 uniform,78.63,78.68,75.7,,
+wikics,42,2,234,D1 uniform (screened),78.63,78.68,75.7,5.0,5.0
+wikics,42,2,234,D1 best single (val),79.49,77.79,74.4,,
+wikics,42,2,234,D2 uniform (S2+S4),78.63,79.62,77.97,,
+wikics,42,2,234,D2 uniform (screened),78.63,79.58,77.91,7.0,10.0
+wikics,42,2,234,MAD-E uniform,79.91,79.58,77.76,,
+wikics,42,2,234,MAD-E (screened),78.63,79.62,77.78,40.0,68.0
+wikics,42,2,234,LoRA-LLM best-val init,66.24,67.96,61.82,,
+wikics,42,2,234,LoRA-LLM logit mean,66.67,65.57,56.55,,
+wikics,42,2,234,frozen LLM + SAGE,76.92,76.89,73.33,,
+wikics,42,2,234,STAGE-like (frozen) uniform,77.35,78.94,76.09,,
+wikics,43,2,234,D1 uniform,75.64,75.78,71.53,,
+wikics,43,2,234,D1 uniform (screened),79.91,77.27,73.1,4.0,5.0
+wikics,43,2,234,D1 best single (val),80.77,77.36,73.05,,
+wikics,43,2,234,D2 uniform (S2+S4),56.84,55.23,51.96,,
+wikics,43,2,234,D2 uniform (screened),82.05,79.71,76.39,6.0,10.0
+wikics,43,2,234,MAD-E uniform,49.15,44.72,42.1,,
+wikics,43,2,234,MAD-E (screened),82.91,80.18,76.88,37.0,68.0
+wikics,43,2,234,LoRA-LLM best-val init,69.66,66.21,59.24,,
+wikics,43,2,234,LoRA-LLM logit mean,70.51,67.79,56.66,,
+wikics,43,2,234,frozen LLM + SAGE,78.63,75.87,71.19,,
+wikics,43,2,234,STAGE-like (frozen) uniform,80.34,79.84,74.97,,
+wikics,44,2,234,D1 uniform,79.91,78.6,75.15,,
+wikics,44,2,234,D1 uniform (screened),79.91,78.6,75.15,5.0,5.0
+wikics,44,2,234,D1 best single (val),82.48,79.24,76.32,,
+wikics,44,2,234,D2 uniform (S2+S4),84.62,81.93,78.92,,
+wikics,44,2,234,D2 uniform (screened),84.62,82.02,79.13,6.0,10.0
+wikics,44,2,234,MAD-E uniform,80.34,75.1,74.12,,
+wikics,44,2,234,MAD-E (screened),84.62,81.97,79.1,17.0,68.0
+wikics,44,2,234,LoRA-LLM best-val init,65.38,65.06,56.07,,
+wikics,44,2,234,LoRA-LLM logit mean,63.68,63.01,47.5,,
+wikics,44,2,234,frozen LLM + SAGE,74.36,71.38,68.86,,
+wikics,44,2,234,STAGE-like (frozen) uniform,80.34,78.68,76.47,,
+pubmed,42,5,986,D1 uniform,93.41,93.79,92.92,,
+pubmed,42,5,986,D1 uniform (screened),93.41,93.91,93.08,4.0,5.0
+pubmed,42,5,986,D1 best single (val),93.81,93.48,92.74,,
+pubmed,42,5,986,D2 uniform (S2+S4),94.02,93.86,93.02,,
+pubmed,42,5,986,D2 uniform (screened),93.91,94.37,93.68,5.0,10.0
+pubmed,42,5,986,MAD-E uniform,93.61,93.86,92.97,,
+pubmed,42,5,986,MAD-E (screened),94.12,94.5,93.79,32.0,68.0
+pubmed,42,5,986,LoRA-LLM best-val init,94.22,94.37,93.63,,
+pubmed,42,5,986,LoRA-LLM logit mean,94.12,94.68,94.01,,
+pubmed,42,5,986,frozen LLM + SAGE,53.85,48.94,42.55,,
+pubmed,42,5,986,STAGE-like (frozen) uniform,57.2,53.32,47.32,,
+pubmed,43,5,986,D1 uniform,41.28,39.0,18.7,,
+pubmed,43,5,986,D1 uniform (screened),94.22,92.72,91.96,3.0,5.0
+pubmed,43,5,986,D1 best single (val),94.73,93.08,92.32,,
+pubmed,43,5,986,D2 uniform (S2+S4),94.12,94.35,93.82,,
+pubmed,43,5,986,D2 uniform (screened),94.22,94.3,93.75,5.0,10.0
+pubmed,43,5,986,MAD-E uniform,81.44,81.14,77.98,,
+pubmed,43,5,986,MAD-E (screened),93.91,94.14,93.59,29.0,68.0
+pubmed,43,5,986,LoRA-LLM best-val init,93.51,93.56,92.96,,
+pubmed,43,5,986,LoRA-LLM logit mean,93.51,93.91,93.33,,
+pubmed,43,5,986,frozen LLM + SAGE,59.23,56.92,42.81,,
+pubmed,43,5,986,STAGE-like (frozen) uniform,69.17,68.81,51.72,,
+pubmed,44,5,986,D1 uniform,93.41,94.5,93.9,,
+pubmed,44,5,986,D1 uniform (screened),93.41,94.5,93.9,5.0,5.0
+pubmed,44,5,986,D1 best single (val),93.51,93.41,92.78,,
+pubmed,44,5,986,D2 uniform (S2+S4),94.22,94.37,93.75,,
+pubmed,44,5,986,D2 uniform (screened),94.22,94.37,93.75,6.0,10.0
+pubmed,44,5,986,MAD-E uniform,94.02,94.6,93.97,,
+pubmed,44,5,986,MAD-E (screened),94.02,94.3,93.65,37.0,68.0
+pubmed,44,5,986,LoRA-LLM best-val init,93.81,94.35,93.74,,
+pubmed,44,5,986,LoRA-LLM logit mean,94.42,94.6,93.96,,
+pubmed,44,5,986,frozen LLM + SAGE,82.35,82.68,82.03,,
+pubmed,44,5,986,STAGE-like (frozen) uniform,84.18,84.94,84.72,,
+wikics,42,5,585,D1 uniform,81.54,82.74,80.3,,
+wikics,42,5,585,D1 uniform (screened),81.54,82.74,80.3,5.0,5.0
+wikics,42,5,585,D1 best single (val),82.91,81.29,78.72,,
+wikics,42,5,585,D2 uniform (S2+S4),82.91,83.55,81.52,,
+wikics,42,5,585,D2 uniform (screened),82.91,83.55,81.52,9.0,10.0
+wikics,42,5,585,MAD-E uniform,84.1,84.28,82.23,,
+wikics,42,5,585,MAD-E (screened),83.93,84.28,82.32,57.0,68.0
+wikics,42,5,585,LoRA-LLM best-val init,78.8,79.11,76.09,,
+wikics,42,5,585,LoRA-LLM logit mean,78.29,79.37,77.0,,
+wikics,42,5,585,frozen LLM + SAGE,80.68,80.52,78.33,,
+wikics,42,5,585,STAGE-like (frozen) uniform,80.85,82.87,79.73,,
+wikics,43,5,585,D1 uniform,86.32,83.34,80.19,,
+wikics,43,5,585,D1 uniform (screened),86.32,83.34,80.19,5.0,5.0
+wikics,43,5,585,D1 best single (val),86.32,82.02,78.89,,
+wikics,43,5,585,D2 uniform (S2+S4),53.33,50.32,46.88,,
+wikics,43,5,585,D2 uniform (screened),86.84,84.62,82.39,8.0,10.0
+wikics,43,5,585,MAD-E uniform,43.59,42.55,38.64,,
+wikics,43,5,585,MAD-E (screened),86.84,84.88,82.55,54.0,68.0
+wikics,43,5,585,LoRA-LLM best-val init,79.49,78.09,74.58,,
+wikics,43,5,585,LoRA-LLM logit mean,81.37,80.69,77.88,,
+wikics,43,5,585,frozen LLM + SAGE,85.81,81.16,78.9,,
+wikics,43,5,585,STAGE-like (frozen) uniform,85.64,82.7,80.21,,
+wikics,44,5,585,D1 uniform,81.88,82.96,79.93,,
+wikics,44,5,585,D1 uniform (screened),81.88,82.96,80.18,4.0,5.0
+wikics,44,5,585,D1 best single (val),81.88,81.5,79.22,,
+wikics,44,5,585,D2 uniform (S2+S4),59.83,61.64,60.44,,
+wikics,44,5,585,D2 uniform (screened),82.05,84.49,82.86,8.0,10.0
+wikics,44,5,585,MAD-E uniform,44.96,47.42,46.94,,
+wikics,44,5,585,MAD-E (screened),82.22,84.62,82.94,45.0,68.0
+wikics,44,5,585,LoRA-LLM best-val init,75.56,77.1,74.31,,
+wikics,44,5,585,LoRA-LLM logit mean,76.58,78.0,73.64,,
+wikics,44,5,585,frozen LLM + SAGE,79.15,79.58,77.4,,
+wikics,44,5,585,STAGE-like (frozen) uniform,83.25,83.0,80.34,,

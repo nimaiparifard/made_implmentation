@@ -1,0 +1,961 @@
+dataset,group,variant,lora_seed,repeat,method,val,test,f1,n_aug_kept,n_aug_edges,n_nodes,ver_thr,ver_auc,ver_fallback
+cora,baseline,fx_A,-1,0,D1 uniform (screened),85.2,84.72,83.31,0,0,3758,,,False
+cora,baseline,fx_A,-1,0,D1 uniform,84.2,84.48,83.21,0,0,3758,,,False
+cora,baseline,fx_A,-1,0,D1 learnable,85.4,84.91,83.58,0,0,3758,,,False
+cora,baseline,fx_A,-1,0,mean single SAGE member,82.88,83.02799999999999,,0,0,3758,,,False
+cora,baseline,fx_A,-1,1,D1 uniform (screened),85.6,85.15,83.39,0,0,3758,,,False
+cora,baseline,fx_A,-1,1,D1 uniform,84.2,84.28,82.71,0,0,3758,,,False
+cora,baseline,fx_A,-1,1,D1 learnable,85.6,84.38,82.7,0,0,3758,,,False
+cora,baseline,fx_A,-1,1,mean single SAGE member,82.91999999999999,82.776,,0,0,3758,,,False
+cora,baseline,fx_A,-1,2,D1 uniform (screened),83.4,84.24,83.08,0,0,3758,,,False
+cora,baseline,fx_A,-1,2,D1 uniform,83.4,84.24,83.08,0,0,3758,,,False
+cora,baseline,fx_A,-1,2,D1 learnable,85.4,83.17,81.85,0,0,3758,,,False
+cora,baseline,fx_A,-1,2,mean single SAGE member,82.12,82.61,,0,0,3758,,,False
+cora,baseline,ref_plain,-1,0,D1 uniform (screened),85.0,85.59,84.43,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,0,D1 uniform,85.0,85.59,84.43,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,0,D1 learnable,85.8,85.78,84.71,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,0,mean single SAGE member,82.2,83.22999999999999,,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,1,D1 uniform (screened),84.6,85.15,83.43,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,1,D1 uniform,84.6,85.44,83.98,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,1,D1 learnable,85.8,84.91,83.15,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,1,mean single SAGE member,82.72,83.136,,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,2,D1 uniform (screened),84.6,84.57,83.48,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,2,D1 uniform,84.6,84.57,83.48,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,2,D1 learnable,86.2,84.77,83.43,1050,0,3758,,,False
+cora,baseline,ref_plain,-1,2,mean single SAGE member,83.28,83.268,,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,0,D1 uniform (screened),82.6,84.48,83.11,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,0,D1 uniform,82.6,84.48,83.11,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,0,D1 learnable,84.0,85.2,83.78,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,0,mean single SAGE member,81.28,81.77799999999999,,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,1,D1 uniform (screened),83.8,85.15,84.06,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,1,D1 uniform,83.6,85.11,83.86,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,1,D1 learnable,85.4,84.38,82.83,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,1,mean single SAGE member,82.2,83.02799999999999,,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,2,D1 uniform (screened),86.4,86.07,84.74,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,2,D1 uniform,85.6,85.49,84.22,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,2,D1 learnable,86.6,85.59,84.35,1050,0,3758,,,False
+cora,baseline,ref_selected,-1,2,mean single SAGE member,82.56,83.104,,1050,0,3758,,,False
+cora,baseline,com_vote,-1,0,D1 uniform (screened),82.8,84.33,83.1,606,0,3758,,,False
+cora,baseline,com_vote,-1,0,D1 uniform,82.8,84.33,83.1,606,0,3758,,,False
+cora,baseline,com_vote,-1,0,D1 learnable,85.0,85.2,83.66,606,0,3758,,,False
+cora,baseline,com_vote,-1,0,mean single SAGE member,81.8,82.28,,606,0,3758,,,False
+cora,baseline,com_vote,-1,1,D1 uniform (screened),85.2,85.69,84.38,606,0,3758,,,False
+cora,baseline,com_vote,-1,1,D1 uniform,85.2,85.69,84.38,606,0,3758,,,False
+cora,baseline,com_vote,-1,1,D1 learnable,86.2,85.69,84.49,606,0,3758,,,False
+cora,baseline,com_vote,-1,1,mean single SAGE member,83.0,83.096,,606,0,3758,,,False
+cora,baseline,com_vote,-1,2,D1 uniform (screened),83.8,84.77,83.51,606,0,3758,,,False
+cora,baseline,com_vote,-1,2,D1 uniform,83.8,85.11,83.89,606,0,3758,,,False
+cora,baseline,com_vote,-1,2,D1 learnable,85.4,84.24,82.82,606,0,3758,,,False
+cora,baseline,com_vote,-1,2,mean single SAGE member,82.16,82.96000000000001,,606,0,3758,,,False
+cora,baseline,com_full,-1,0,D1 uniform (screened),83.4,83.46,82.22,606,2914,3758,,,False
+cora,baseline,com_full,-1,0,D1 uniform,82.4,82.88,81.85,606,2914,3758,,,False
+cora,baseline,com_full,-1,0,D1 learnable,83.4,82.69,81.64,606,2914,3758,,,False
+cora,baseline,com_full,-1,0,mean single SAGE member,81.2,80.55,,606,2914,3758,,,False
+cora,baseline,com_full,-1,1,D1 uniform (screened),82.6,83.32,81.86,606,2914,3758,,,False
+cora,baseline,com_full,-1,1,D1 uniform,81.2,82.64,81.54,606,2914,3758,,,False
+cora,baseline,com_full,-1,1,D1 learnable,84.0,83.37,81.57,606,2914,3758,,,False
+cora,baseline,com_full,-1,1,mean single SAGE member,79.56,80.636,,606,2914,3758,,,False
+cora,baseline,com_full,-1,2,D1 uniform (screened),79.6,82.64,82.12,606,2914,3758,,,False
+cora,baseline,com_full,-1,2,D1 uniform,79.6,82.64,82.12,606,2914,3758,,,False
+cora,baseline,com_full,-1,2,D1 learnable,80.4,82.5,81.99,606,2914,3758,,,False
+cora,baseline,com_full,-1,2,mean single SAGE member,79.96000000000001,80.928,,606,2914,3758,,,False
+cora,lit,lit_cl,-1,0,D1 uniform (screened),85.2,85.35,83.79,602,0,3758,,,False
+cora,lit,lit_cl,-1,0,D1 uniform,84.0,85.3,84.06,602,0,3758,,,False
+cora,lit,lit_cl,-1,0,D1 learnable,85.8,85.78,84.28,602,0,3758,,,False
+cora,lit,lit_cl,-1,0,mean single SAGE member,82.4,82.524,,602,0,3758,,,False
+cora,lit,lit_cl,-1,1,D1 uniform (screened),84.2,85.44,84.17,602,0,3758,,,False
+cora,lit,lit_cl,-1,1,D1 uniform,85.0,85.11,84.05,602,0,3758,,,False
+cora,lit,lit_cl,-1,1,D1 learnable,85.4,85.3,84.26,602,0,3758,,,False
+cora,lit,lit_cl,-1,1,mean single SAGE member,82.03999999999999,82.65,,602,0,3758,,,False
+cora,lit,lit_cl,-1,2,D1 uniform (screened),83.6,85.44,83.89,602,0,3758,,,False
+cora,lit,lit_cl,-1,2,D1 uniform,83.8,84.77,83.33,602,0,3758,,,False
+cora,lit,lit_cl,-1,2,D1 learnable,84.2,84.77,83.26,602,0,3758,,,False
+cora,lit,lit_cl,-1,2,mean single SAGE member,81.88,83.024,,602,0,3758,,,False
+cora,lit,lit_carto,-1,0,D1 uniform (screened),86.0,85.49,83.92,1050,0,3758,,,False
+cora,lit,lit_carto,-1,0,D1 uniform,85.4,85.11,83.57,1050,0,3758,,,False
+cora,lit,lit_carto,-1,0,D1 learnable,86.4,85.11,83.63,1050,0,3758,,,False
+cora,lit,lit_carto,-1,0,mean single SAGE member,82.64,82.958,,1050,0,3758,,,False
+cora,lit,lit_carto,-1,1,D1 uniform (screened),85.6,85.64,83.9,1050,0,3758,,,False
+cora,lit,lit_carto,-1,1,D1 uniform,85.0,85.11,83.55,1050,0,3758,,,False
+cora,lit,lit_carto,-1,1,D1 learnable,86.4,85.44,83.65,1050,0,3758,,,False
+cora,lit,lit_carto,-1,1,mean single SAGE member,83.2,82.942,,1050,0,3758,,,False
+cora,lit,lit_carto,-1,2,D1 uniform (screened),85.4,85.59,84.21,1050,0,3758,,,False
+cora,lit,lit_carto,-1,2,D1 uniform,85.4,85.59,84.21,1050,0,3758,,,False
+cora,lit,lit_carto,-1,2,D1 learnable,86.4,85.59,84.31,1050,0,3758,,,False
+cora,lit,lit_carto,-1,2,mean single SAGE member,83.03999999999999,82.93,,1050,0,3758,,,False
+cora,lit,lit_galign,-1,0,D1 uniform (screened),85.0,84.82,83.14,637,0,3758,,,False
+cora,lit,lit_galign,-1,0,D1 uniform,85.0,85.06,83.43,637,0,3758,,,False
+cora,lit,lit_galign,-1,0,D1 learnable,85.8,85.06,83.63,637,0,3758,,,False
+cora,lit,lit_galign,-1,0,mean single SAGE member,82.47999999999999,82.20599999999999,,637,0,3758,,,False
+cora,lit,lit_galign,-1,1,D1 uniform (screened),85.6,85.3,83.95,637,0,3758,,,False
+cora,lit,lit_galign,-1,1,D1 uniform,84.4,85.11,83.96,637,0,3758,,,False
+cora,lit,lit_galign,-1,1,D1 learnable,85.8,85.06,83.76,637,0,3758,,,False
+cora,lit,lit_galign,-1,1,mean single SAGE member,82.67999999999999,82.908,,637,0,3758,,,False
+cora,lit,lit_galign,-1,2,D1 uniform (screened),85.0,85.01,83.56,637,0,3758,,,False
+cora,lit,lit_galign,-1,2,D1 uniform,85.0,85.01,83.56,637,0,3758,,,False
+cora,lit,lit_galign,-1,2,D1 learnable,86.2,85.15,83.92,637,0,3758,,,False
+cora,lit,lit_galign,-1,2,mean single SAGE member,83.08,83.51,,637,0,3758,,,False
+cora,lit,lit_smallloss,-1,0,D1 uniform (screened),86.4,85.11,83.37,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,0,D1 uniform,85.6,84.62,83.16,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,0,D1 learnable,86.6,85.11,83.47,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,0,mean single SAGE member,82.6,82.262,,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,1,D1 uniform (screened),85.8,85.54,84.04,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,1,D1 uniform,86.2,85.15,83.8,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,1,D1 learnable,86.6,84.96,83.75,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,1,mean single SAGE member,82.76,82.524,,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,2,D1 uniform (screened),83.8,84.82,83.61,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,2,D1 uniform,83.8,84.82,83.61,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,2,D1 learnable,85.6,84.91,83.75,735,0,3758,,,False
+cora,lit,lit_smallloss,-1,2,mean single SAGE member,82.84,82.862,,735,0,3758,,,False
+cora,lit,lit_upl,-1,0,D1 uniform (screened),84.6,85.25,83.92,747,0,3758,,,False
+cora,lit,lit_upl,-1,0,D1 uniform,84.6,85.25,83.92,747,0,3758,,,False
+cora,lit,lit_upl,-1,0,D1 learnable,86.0,85.78,84.44,747,0,3758,,,False
+cora,lit,lit_upl,-1,0,mean single SAGE member,82.44,82.584,,747,0,3758,,,False
+cora,lit,lit_upl,-1,1,D1 uniform (screened),83.4,85.35,84.18,743,0,3758,,,False
+cora,lit,lit_upl,-1,1,D1 uniform,83.2,85.01,83.78,743,0,3758,,,False
+cora,lit,lit_upl,-1,1,D1 learnable,86.0,85.54,84.01,743,0,3758,,,False
+cora,lit,lit_upl,-1,1,mean single SAGE member,82.6,83.184,,743,0,3758,,,False
+cora,lit,lit_upl,-1,2,D1 uniform (screened),85.4,85.59,84.26,747,0,3758,,,False
+cora,lit,lit_upl,-1,2,D1 uniform,84.2,85.2,83.98,747,0,3758,,,False
+cora,lit,lit_upl,-1,2,D1 learnable,86.2,85.59,84.36,747,0,3758,,,False
+cora,lit,lit_upl,-1,2,mean single SAGE member,82.03999999999999,83.086,,747,0,3758,,,False
+cora,lit,lit_peer,-1,0,D1 uniform (screened),86.8,85.3,83.5,617,0,3758,,,False
+cora,lit,lit_peer,-1,0,D1 uniform,85.6,84.62,82.77,617,0,3758,,,False
+cora,lit,lit_peer,-1,0,D1 learnable,87.8,84.33,82.49,617,0,3758,,,False
+cora,lit,lit_peer,-1,0,mean single SAGE member,83.0,82.322,,617,0,3758,,,False
+cora,lit,lit_peer,-1,1,D1 uniform (screened),85.6,85.25,84.05,617,0,3758,,,False
+cora,lit,lit_peer,-1,1,D1 uniform,85.6,85.25,84.05,617,0,3758,,,False
+cora,lit,lit_peer,-1,1,D1 learnable,86.2,85.01,83.67,617,0,3758,,,False
+cora,lit,lit_peer,-1,1,mean single SAGE member,82.68,82.71000000000001,,617,0,3758,,,False
+cora,lit,lit_peer,-1,2,D1 uniform (screened),84.8,85.11,83.85,617,0,3758,,,False
+cora,lit,lit_peer,-1,2,D1 uniform,84.8,85.11,83.85,617,0,3758,,,False
+cora,lit,lit_peer,-1,2,D1 learnable,85.6,85.01,83.59,617,0,3758,,,False
+cora,lit,lit_peer,-1,2,mean single SAGE member,81.96000000000001,82.66,,617,0,3758,,,False
+cora,lit,lit_flex,-1,0,D1 uniform (screened),85.0,85.2,83.82,597,0,3758,,,False
+cora,lit,lit_flex,-1,0,D1 uniform,85.0,85.2,83.82,597,0,3758,,,False
+cora,lit,lit_flex,-1,0,D1 learnable,86.0,84.62,83.34,597,0,3758,,,False
+cora,lit,lit_flex,-1,0,mean single SAGE member,83.36,83.19,,597,0,3758,,,False
+cora,lit,lit_flex,-1,1,D1 uniform (screened),83.6,85.49,84.33,597,0,3758,,,False
+cora,lit,lit_flex,-1,1,D1 uniform,83.8,85.01,83.98,597,0,3758,,,False
+cora,lit,lit_flex,-1,1,D1 learnable,85.0,85.15,84.12,597,0,3758,,,False
+cora,lit,lit_flex,-1,1,mean single SAGE member,81.76,82.282,,597,0,3758,,,False
+cora,lit,lit_flex,-1,2,D1 uniform (screened),84.0,85.01,83.79,597,0,3758,,,False
+cora,lit,lit_flex,-1,2,D1 uniform,83.6,84.67,83.51,597,0,3758,,,False
+cora,lit,lit_flex,-1,2,D1 learnable,85.6,84.38,82.63,597,0,3758,,,False
+cora,lit,lit_flex,-1,2,mean single SAGE member,81.72,82.33,,597,0,3758,,,False
+cora,lit,lit_disc,-1,0,D1 uniform (screened),84.6,84.62,82.88,735,0,3758,,,False
+cora,lit,lit_disc,-1,0,D1 uniform,85.0,85.3,83.79,735,0,3758,,,False
+cora,lit,lit_disc,-1,0,D1 learnable,86.4,84.28,82.34,735,0,3758,,,False
+cora,lit,lit_disc,-1,0,mean single SAGE member,81.03999999999999,80.24199999999999,,735,0,3758,,,False
+cora,lit,lit_disc,-1,1,D1 uniform (screened),86.2,85.35,83.84,735,0,3758,,,False
+cora,lit,lit_disc,-1,1,D1 uniform,85.6,84.91,83.64,735,0,3758,,,False
+cora,lit,lit_disc,-1,1,D1 learnable,86.8,84.72,83.38,735,0,3758,,,False
+cora,lit,lit_disc,-1,1,mean single SAGE member,83.24,82.6,,735,0,3758,,,False
+cora,lit,lit_disc,-1,2,D1 uniform (screened),84.2,85.2,83.68,735,0,3758,,,False
+cora,lit,lit_disc,-1,2,D1 uniform,84.2,85.2,83.68,735,0,3758,,,False
+cora,lit,lit_disc,-1,2,D1 learnable,86.2,85.01,83.24,735,0,3758,,,False
+cora,lit,lit_disc,-1,2,mean single SAGE member,82.8,82.69800000000001,,735,0,3758,,,False
+cora,lit,lit_conf,-1,0,D1 uniform (screened),84.6,85.2,83.86,729,0,3758,,,False
+cora,lit,lit_conf,-1,0,D1 uniform,84.6,84.96,83.64,729,0,3758,,,False
+cora,lit,lit_conf,-1,0,D1 learnable,85.8,84.91,83.55,729,0,3758,,,False
+cora,lit,lit_conf,-1,0,mean single SAGE member,81.64,82.786,,729,0,3758,,,False
+cora,lit,lit_conf,-1,1,D1 uniform (screened),84.4,84.96,83.8,729,0,3758,,,False
+cora,lit,lit_conf,-1,1,D1 uniform,84.4,84.96,83.8,729,0,3758,,,False
+cora,lit,lit_conf,-1,1,D1 learnable,85.4,85.98,84.76,729,0,3758,,,False
+cora,lit,lit_conf,-1,1,mean single SAGE member,82.67999999999999,83.43199999999999,,729,0,3758,,,False
+cora,lit,lit_conf,-1,2,D1 uniform (screened),84.4,85.54,84.33,729,0,3758,,,False
+cora,lit,lit_conf,-1,2,D1 uniform,84.6,85.54,84.33,729,0,3758,,,False
+cora,lit,lit_conf,-1,2,D1 learnable,85.2,85.25,84.09,729,0,3758,,,False
+cora,lit,lit_conf,-1,2,mean single SAGE member,82.08,83.588,,729,0,3758,,,False
+cora,lit,lit_riskctl,-1,0,D1 uniform (screened),84.6,85.74,84.17,762,0,3758,0.5187108797336633,0.8978999999999999,False
+cora,lit,lit_riskctl,-1,0,D1 uniform,84.2,86.17,84.74,762,0,3758,0.5187108797336633,0.8978999999999999,False
+cora,lit,lit_riskctl,-1,0,D1 learnable,85.6,85.64,84.17,762,0,3758,0.5187108797336633,0.8978999999999999,False
+cora,lit,lit_riskctl,-1,0,mean single SAGE member,81.68,82.168,,762,0,3758,0.5187108797336633,0.8978999999999999,False
+cora,lit,lit_riskctl,-1,1,D1 uniform (screened),84.8,85.49,84.04,761,0,3758,0.5055266128299213,0.899844,False
+cora,lit,lit_riskctl,-1,1,D1 uniform,84.0,85.35,84.12,761,0,3758,0.5055266128299213,0.899844,False
+cora,lit,lit_riskctl,-1,1,D1 learnable,85.8,85.25,83.75,761,0,3758,0.5055266128299213,0.899844,False
+cora,lit,lit_riskctl,-1,1,mean single SAGE member,82.12,82.1,,761,0,3758,0.5055266128299213,0.899844,False
+cora,lit,lit_riskctl,-1,2,D1 uniform (screened),84.8,85.78,84.27,746,0,3758,0.5591599673858938,0.8948519999999999,False
+cora,lit,lit_riskctl,-1,2,D1 uniform,84.6,85.74,84.42,746,0,3758,0.5591599673858938,0.8948519999999999,False
+cora,lit,lit_riskctl,-1,2,D1 learnable,85.4,85.78,84.45,746,0,3758,0.5591599673858938,0.8948519999999999,False
+cora,lit,lit_riskctl,-1,2,mean single SAGE member,81.8,82.738,,746,0,3758,0.5591599673858938,0.8948519999999999,False
+cora,own,own_viewdis,-1,0,D1 uniform (screened),84.6,85.83,84.22,735,0,3758,,,False
+cora,own,own_viewdis,-1,0,D1 uniform,84.0,85.54,83.97,735,0,3758,,,False
+cora,own,own_viewdis,-1,0,D1 learnable,85.6,85.69,83.92,735,0,3758,,,False
+cora,own,own_viewdis,-1,0,mean single SAGE member,82.28,82.69800000000001,,735,0,3758,,,False
+cora,own,own_viewdis,-1,1,D1 uniform (screened),85.2,85.01,83.19,735,0,3758,,,False
+cora,own,own_viewdis,-1,1,D1 uniform,84.4,84.77,83.05,735,0,3758,,,False
+cora,own,own_viewdis,-1,1,D1 learnable,85.4,84.86,83.04,735,0,3758,,,False
+cora,own,own_viewdis,-1,1,mean single SAGE member,82.03999999999999,82.51599999999999,,735,0,3758,,,False
+cora,own,own_viewdis,-1,2,D1 uniform (screened),86.6,85.49,84.03,735,0,3758,,,False
+cora,own,own_viewdis,-1,2,D1 uniform,85.6,85.49,84.12,735,0,3758,,,False
+cora,own,own_viewdis,-1,2,D1 learnable,86.6,85.3,83.97,735,0,3758,,,False
+cora,own,own_viewdis,-1,2,mean single SAGE member,82.32000000000001,82.58200000000001,,735,0,3758,,,False
+cora,own,own_attn,-1,0,D1 uniform (screened),85.4,86.27,84.7,600,0,3758,,,False
+cora,own,own_attn,-1,0,D1 uniform,85.4,86.03,84.52,600,0,3758,,,False
+cora,own,own_attn,-1,0,D1 learnable,86.2,86.36,84.78,600,0,3758,,,False
+cora,own,own_attn,-1,0,mean single SAGE member,82.92,82.978,,600,0,3758,,,False
+cora,own,own_attn,-1,1,D1 uniform (screened),84.6,85.3,84.13,600,0,3758,,,False
+cora,own,own_attn,-1,1,D1 uniform,85.2,84.96,83.63,600,0,3758,,,False
+cora,own,own_attn,-1,1,D1 learnable,85.4,85.11,83.9,600,0,3758,,,False
+cora,own,own_attn,-1,1,mean single SAGE member,82.16,82.872,,600,0,3758,,,False
+cora,own,own_attn,-1,2,D1 uniform (screened),84.2,85.69,84.1,600,0,3758,,,False
+cora,own,own_attn,-1,2,D1 uniform,82.6,85.4,84.0,600,0,3758,,,False
+cora,own,own_attn,-1,2,D1 learnable,85.0,85.64,84.06,600,0,3758,,,False
+cora,own,own_attn,-1,2,mean single SAGE member,81.32000000000001,82.89,,600,0,3758,,,False
+cora,own,own_bandit,-1,0,D1 uniform (screened),84.0,85.11,83.5,210,0,3758,,,False
+cora,own,own_bandit,-1,0,D1 uniform,83.8,84.67,83.19,210,0,3758,,,False
+cora,own,own_bandit,-1,0,D1 learnable,84.8,84.91,83.33,210,0,3758,,,False
+cora,own,own_bandit,-1,0,mean single SAGE member,82.08,82.59200000000001,,210,0,3758,,,False
+cora,own,own_bandit,-1,1,D1 uniform (screened),85.0,84.96,83.52,210,0,3758,,,False
+cora,own,own_bandit,-1,1,D1 uniform,84.8,84.24,82.92,210,0,3758,,,False
+cora,own,own_bandit,-1,1,D1 learnable,86.0,84.48,83.23,210,0,3758,,,False
+cora,own,own_bandit,-1,1,mean single SAGE member,82.64,82.50399999999999,,210,0,3758,,,False
+cora,own,own_bandit,-1,2,D1 uniform (screened),85.4,85.88,84.5,210,0,3758,,,False
+cora,own,own_bandit,-1,2,D1 uniform,84.8,85.3,84.08,210,0,3758,,,False
+cora,own,own_bandit,-1,2,D1 learnable,86.0,85.59,84.03,210,0,3758,,,False
+cora,own,own_bandit,-1,2,mean single SAGE member,82.52000000000001,83.132,,210,0,3758,,,False
+cora,own,own_calcls,-1,0,D1 uniform (screened),85.6,85.4,83.63,550,0,3758,,,False
+cora,own,own_calcls,-1,0,D1 uniform,85.2,85.44,83.85,550,0,3758,,,False
+cora,own,own_calcls,-1,0,D1 learnable,86.4,86.17,84.63,550,0,3758,,,False
+cora,own,own_calcls,-1,0,mean single SAGE member,82.8,82.834,,550,0,3758,,,False
+cora,own,own_calcls,-1,1,D1 uniform (screened),85.0,84.96,83.86,550,0,3758,,,False
+cora,own,own_calcls,-1,1,D1 uniform,85.0,84.96,83.86,550,0,3758,,,False
+cora,own,own_calcls,-1,1,D1 learnable,86.2,85.4,84.03,550,0,3758,,,False
+cora,own,own_calcls,-1,1,mean single SAGE member,82.24000000000001,82.796,,550,0,3758,,,False
+cora,own,own_calcls,-1,2,D1 uniform (screened),85.0,84.82,83.42,550,0,3758,,,False
+cora,own,own_calcls,-1,2,D1 uniform,84.2,84.43,83.23,550,0,3758,,,False
+cora,own,own_calcls,-1,2,D1 learnable,85.4,84.86,83.67,550,0,3758,,,False
+cora,own,own_calcls,-1,2,mean single SAGE member,82.47999999999999,82.15599999999999,,550,0,3758,,,False
+cora,own,own_verifier_w,-1,0,D1 uniform (screened),87.0,85.44,83.95,1050,0,3758,0.5187108797336633,0.8978999999999999,False
+cora,own,own_verifier_w,-1,0,D1 uniform,85.2,85.59,84.39,1050,0,3758,0.5187108797336633,0.8978999999999999,False
+cora,own,own_verifier_w,-1,0,D1 learnable,86.8,85.44,84.1,1050,0,3758,0.5187108797336633,0.8978999999999999,False
+cora,own,own_verifier_w,-1,0,mean single SAGE member,83.56,83.2,,1050,0,3758,0.5187108797336633,0.8978999999999999,False
+cora,own,own_verifier_w,-1,1,D1 uniform (screened),85.2,85.44,84.14,1050,0,3758,0.5055266128299213,0.899844,False
+cora,own,own_verifier_w,-1,1,D1 uniform,84.0,85.11,83.8,1050,0,3758,0.5055266128299213,0.899844,False
+cora,own,own_verifier_w,-1,1,D1 learnable,86.0,85.2,83.64,1050,0,3758,0.5055266128299213,0.899844,False
+cora,own,own_verifier_w,-1,1,mean single SAGE member,82.56,82.728,,1050,0,3758,0.5055266128299213,0.899844,False
+cora,own,own_verifier_w,-1,2,D1 uniform (screened),85.6,85.69,84.15,1050,0,3758,0.5591599673858938,0.8948519999999999,False
+cora,own,own_verifier_w,-1,2,D1 uniform,84.2,85.74,84.4,1050,0,3758,0.5591599673858938,0.8948519999999999,False
+cora,own,own_verifier_w,-1,2,D1 learnable,86.2,86.17,84.91,1050,0,3758,0.5591599673858938,0.8948519999999999,False
+cora,own,own_verifier_w,-1,2,mean single SAGE member,83.16,83.81,,1050,0,3758,0.5591599673858938,0.8948519999999999,False
+cora,diva,diva_mi,-1,0,D1 uniform (screened),83.8,83.9,82.6,455,2273,3758,,,False
+cora,diva,diva_mi,-1,0,D1 uniform,83.8,83.9,82.6,455,2273,3758,,,False
+cora,diva,diva_mi,-1,0,D1 learnable,84.4,84.09,82.75,455,2273,3758,,,False
+cora,diva,diva_mi,-1,0,mean single SAGE member,82.24,82.91,,455,2273,3758,,,False
+cora,diva,diva_mi,-1,1,D1 uniform (screened),82.6,84.19,82.37,455,2273,3758,,,False
+cora,diva,diva_mi,-1,1,D1 uniform,82.4,83.56,82.12,455,2273,3758,,,False
+cora,diva,diva_mi,-1,1,D1 learnable,83.6,83.12,81.04,455,2273,3758,,,False
+cora,diva,diva_mi,-1,1,mean single SAGE member,80.67999999999999,81.09400000000001,,455,2273,3758,,,False
+cora,diva,diva_mi,-1,2,D1 uniform (screened),82.8,84.14,83.34,455,2273,3758,,,False
+cora,diva,diva_mi,-1,2,D1 uniform,82.0,84.04,83.39,455,2273,3758,,,False
+cora,diva,diva_mi,-1,2,D1 learnable,83.4,83.7,82.68,455,2273,3758,,,False
+cora,diva,diva_mi,-1,2,mean single SAGE member,81.56,82.194,,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,0,D1 uniform (screened),84.4,84.09,82.27,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,0,D1 uniform,83.4,83.95,82.33,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,0,D1 learnable,84.0,83.9,82.46,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,0,mean single SAGE member,80.76,81.122,,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,1,D1 uniform (screened),82.8,83.17,81.84,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,1,D1 uniform,81.4,83.22,82.12,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,1,D1 learnable,82.6,83.22,82.28,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,1,mean single SAGE member,80.88,81.588,,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,2,D1 uniform (screened),81.8,82.21,81.26,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,2,D1 uniform,80.4,83.03,82.02,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,2,D1 learnable,84.0,82.83,81.48,455,2273,3758,,,False
+cora,diva,diva_mi_nosoft,-1,2,mean single SAGE member,80.4,80.848,,455,2273,3758,,,False
+cora,diva,diva_mi_noedge,-1,0,D1 uniform (screened),85.2,84.91,83.37,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,0,D1 uniform,84.4,84.43,83.05,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,0,D1 learnable,85.6,84.43,83.17,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,0,mean single SAGE member,81.72,82.728,,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,1,D1 uniform (screened),85.0,84.91,83.94,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,1,D1 uniform,85.0,84.91,83.94,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,1,D1 learnable,86.0,85.4,84.26,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,1,mean single SAGE member,83.08000000000001,82.64,,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,2,D1 uniform (screened),84.6,85.49,84.24,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,2,D1 uniform,84.4,85.83,84.63,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,2,D1 learnable,86.2,84.86,82.97,455,0,3758,,,False
+cora,diva,diva_mi_noedge,-1,2,mean single SAGE member,81.96000000000001,82.106,,455,0,3758,,,False
+cora,diva,diva_full,-1,0,D1 uniform (screened),82.6,84.48,83.51,762,3233,3758,0.5187108797336633,0.8978999999999999,False
+cora,diva,diva_full,-1,0,D1 uniform,82.6,84.48,83.51,762,3233,3758,0.5187108797336633,0.8978999999999999,False
+cora,diva,diva_full,-1,0,D1 learnable,83.2,84.57,83.63,762,3233,3758,0.5187108797336633,0.8978999999999999,False
+cora,diva,diva_full,-1,0,mean single SAGE member,81.0,82.31,,762,3233,3758,0.5187108797336633,0.8978999999999999,False
+cora,diva,diva_full,-1,1,D1 uniform (screened),82.4,84.96,83.52,761,3229,3758,0.5055266128299213,0.899844,False
+cora,diva,diva_full,-1,1,D1 uniform,82.4,84.96,83.52,761,3229,3758,0.5055266128299213,0.899844,False
+cora,diva,diva_full,-1,1,D1 learnable,82.6,85.15,83.72,761,3229,3758,0.5055266128299213,0.899844,False
+cora,diva,diva_full,-1,1,mean single SAGE member,81.2,82.738,,761,3229,3758,0.5055266128299213,0.899844,False
+cora,diva,diva_full,-1,2,D1 uniform (screened),82.8,84.53,83.15,746,3193,3758,0.5591599673858938,0.8948519999999999,False
+cora,diva,diva_full,-1,2,D1 uniform,82.0,81.38,80.32,746,3193,3758,0.5591599673858938,0.8948519999999999,False
+cora,diva,diva_full,-1,2,D1 learnable,85.2,83.61,82.41,746,3193,3758,0.5591599673858938,0.8948519999999999,False
+cora,diva,diva_full,-1,2,mean single SAGE member,79.64,79.458,,746,3193,3758,0.5591599673858938,0.8948519999999999,False
+citeseer,baseline,fx_A,-1,0,D1 uniform (screened),76.0,73.15,67.02,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,0,D1 uniform,76.0,73.15,67.02,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,0,D1 learnable,77.8,72.02,66.98,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,0,mean single SAGE member,74.67999999999999,71.45,,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,1,D1 uniform (screened),76.4,73.58,65.17,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,1,D1 uniform,76.4,73.58,65.17,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,1,D1 learnable,78.0,73.66,67.94,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,1,mean single SAGE member,75.12,72.08,,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,2,D1 uniform (screened),76.4,73.46,69.12,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,2,D1 uniform,76.4,73.46,69.12,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,2,D1 learnable,77.8,73.62,69.33,0,0,4086,,,False
+citeseer,baseline,fx_A,-1,2,mean single SAGE member,75.03999999999999,71.566,,0,0,4086,,,False
+citeseer,baseline,ref_plain,-1,0,D1 uniform (screened),75.4,73.46,68.97,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,0,D1 uniform,75.4,73.46,68.97,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,0,D1 learnable,77.4,73.69,69.13,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,0,mean single SAGE member,74.6,72.158,,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,1,D1 uniform (screened),76.0,73.3,66.44,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,1,D1 uniform,76.0,73.3,66.44,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,1,D1 learnable,78.8,74.08,68.38,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,1,mean single SAGE member,74.72,72.3,,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,2,D1 uniform (screened),74.6,73.81,66.43,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,2,D1 uniform,74.6,73.81,66.43,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,2,D1 learnable,78.0,73.27,68.2,900,52,4086,,,False
+citeseer,baseline,ref_plain,-1,2,mean single SAGE member,75.03999999999999,72.018,,900,52,4086,,,False
+citeseer,baseline,ref_selected,-1,0,D1 uniform (screened),74.0,72.84,68.2,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,0,D1 uniform,74.0,72.84,68.2,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,0,D1 learnable,78.0,73.5,68.42,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,0,mean single SAGE member,75.44,72.072,,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,1,D1 uniform (screened),74.0,73.58,69.47,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,1,D1 uniform,74.0,73.58,69.47,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,1,D1 learnable,77.0,72.56,68.05,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,1,mean single SAGE member,74.47999999999999,71.372,,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,2,D1 uniform (screened),76.6,74.4,68.9,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,2,D1 uniform,76.6,74.4,68.9,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,2,D1 learnable,77.8,74.32,69.36,323,21,4086,,,False
+citeseer,baseline,ref_selected,-1,2,mean single SAGE member,74.64,71.714,,323,21,4086,,,False
+citeseer,baseline,com_vote,-1,0,D1 uniform (screened),75.4,73.27,67.53,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,0,D1 uniform,75.4,73.27,67.53,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,0,D1 learnable,78.2,73.07,67.23,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,0,mean single SAGE member,74.64000000000001,71.756,,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,1,D1 uniform (screened),76.0,74.01,68.05,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,1,D1 uniform,76.0,74.01,68.05,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,1,D1 learnable,76.8,74.01,68.77,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,1,mean single SAGE member,74.16,72.10600000000001,,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,2,D1 uniform (screened),75.8,73.93,68.06,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,2,D1 uniform,75.8,73.93,68.06,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,2,D1 learnable,77.6,73.03,69.7,197,14,4086,,,False
+citeseer,baseline,com_vote,-1,2,mean single SAGE member,75.2,72.3,,197,14,4086,,,False
+citeseer,baseline,com_full,-1,0,D1 uniform (screened),76.0,73.66,68.52,197,919,4086,,,False
+citeseer,baseline,com_full,-1,0,D1 uniform,76.0,73.66,68.52,197,919,4086,,,False
+citeseer,baseline,com_full,-1,0,D1 learnable,76.4,72.64,67.98,197,919,4086,,,False
+citeseer,baseline,com_full,-1,0,mean single SAGE member,74.8,71.52000000000001,,197,919,4086,,,False
+citeseer,baseline,com_full,-1,1,D1 uniform (screened),75.4,72.8,68.35,197,919,4086,,,False
+citeseer,baseline,com_full,-1,1,D1 uniform,75.4,72.8,68.35,197,919,4086,,,False
+citeseer,baseline,com_full,-1,1,D1 learnable,77.0,71.82,67.65,197,919,4086,,,False
+citeseer,baseline,com_full,-1,1,mean single SAGE member,74.84,71.30799999999999,,197,919,4086,,,False
+citeseer,baseline,com_full,-1,2,D1 uniform (screened),74.6,73.03,67.88,197,919,4086,,,False
+citeseer,baseline,com_full,-1,2,D1 uniform,74.6,73.03,67.88,197,919,4086,,,False
+citeseer,baseline,com_full,-1,2,D1 learnable,76.8,73.27,68.33,197,919,4086,,,False
+citeseer,baseline,com_full,-1,2,mean single SAGE member,74.67999999999999,71.55199999999999,,197,919,4086,,,False
+citeseer,lit,lit_cl,-1,0,D1 uniform (screened),75.8,73.27,65.52,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,0,D1 uniform,75.8,73.27,65.52,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,0,D1 learnable,77.6,73.34,66.2,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,0,mean single SAGE member,74.84,71.77000000000001,,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,1,D1 uniform (screened),76.4,73.77,68.19,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,1,D1 uniform,76.4,73.77,68.19,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,1,D1 learnable,77.2,73.38,69.05,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,1,mean single SAGE member,74.88,71.574,,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,2,D1 uniform (screened),76.8,73.93,65.86,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,2,D1 uniform,76.8,73.93,65.86,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,2,D1 learnable,76.6,74.28,67.54,253,13,4086,,,False
+citeseer,lit,lit_cl,-1,2,mean single SAGE member,74.67999999999999,72.236,,253,13,4086,,,False
+citeseer,lit,lit_carto,-1,0,D1 uniform (screened),75.8,73.69,67.29,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,0,D1 uniform,75.8,73.69,67.29,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,0,D1 learnable,77.4,73.54,68.96,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,0,mean single SAGE member,74.64,72.586,,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,1,D1 uniform (screened),76.2,74.55,69.73,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,1,D1 uniform,76.2,74.55,69.73,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,1,D1 learnable,77.0,74.01,69.37,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,1,mean single SAGE member,74.64,71.74600000000001,,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,2,D1 uniform (screened),75.2,73.77,65.4,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,2,D1 uniform,75.2,73.77,65.4,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,2,D1 learnable,78.0,72.76,65.97,900,52,4086,,,False
+citeseer,lit,lit_carto,-1,2,mean single SAGE member,74.64,71.94800000000001,,900,52,4086,,,False
+citeseer,lit,lit_galign,-1,0,D1 uniform (screened),77.0,73.89,67.26,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,0,D1 uniform,77.0,73.89,67.26,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,0,D1 learnable,77.6,73.89,67.81,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,0,mean single SAGE member,75.24,72.322,,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,1,D1 uniform (screened),74.6,72.1,62.56,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,1,D1 uniform,74.6,72.1,62.56,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,1,D1 learnable,77.8,72.92,68.17,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,1,mean single SAGE member,74.88,71.84,,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,2,D1 uniform (screened),75.6,73.54,68.32,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,2,D1 uniform,75.6,73.54,68.32,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,2,D1 learnable,79.2,73.42,68.43,597,36,4086,,,False
+citeseer,lit,lit_galign,-1,2,mean single SAGE member,75.64,72.516,,597,36,4086,,,False
+citeseer,lit,lit_smallloss,-1,0,D1 uniform (screened),75.8,74.47,68.93,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,0,D1 uniform,75.8,74.47,68.93,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,0,D1 learnable,77.6,74.4,69.23,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,0,mean single SAGE member,75.28,72.852,,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,1,D1 uniform (screened),73.0,73.5,69.1,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,1,D1 uniform,73.0,73.5,69.1,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,1,D1 learnable,77.4,74.43,67.46,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,1,mean single SAGE member,74.88,72.742,,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,2,D1 uniform (screened),75.8,73.11,65.76,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,2,D1 uniform,75.8,73.11,65.76,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,2,D1 learnable,78.4,73.46,67.51,630,37,4086,,,False
+citeseer,lit,lit_smallloss,-1,2,mean single SAGE member,74.8,71.838,,630,37,4086,,,False
+citeseer,lit,lit_upl,-1,0,D1 uniform (screened),74.6,71.47,61.62,594,34,4086,,,False
+citeseer,lit,lit_upl,-1,0,D1 uniform,74.6,71.47,61.62,594,34,4086,,,False
+citeseer,lit,lit_upl,-1,0,D1 learnable,77.0,72.25,63.61,594,34,4086,,,False
+citeseer,lit,lit_upl,-1,0,mean single SAGE member,74.28,70.942,,594,34,4086,,,False
+citeseer,lit,lit_upl,-1,1,D1 uniform (screened),75.8,73.5,67.53,594,35,4086,,,False
+citeseer,lit,lit_upl,-1,1,D1 uniform,75.8,73.5,67.53,594,35,4086,,,False
+citeseer,lit,lit_upl,-1,1,D1 learnable,77.6,73.93,68.14,594,35,4086,,,False
+citeseer,lit,lit_upl,-1,1,mean single SAGE member,75.44,73.01599999999999,,594,35,4086,,,False
+citeseer,lit,lit_upl,-1,2,D1 uniform (screened),77.2,73.69,68.38,599,34,4086,,,False
+citeseer,lit,lit_upl,-1,2,D1 uniform,77.2,73.69,68.38,599,34,4086,,,False
+citeseer,lit,lit_upl,-1,2,D1 learnable,77.8,73.93,68.57,599,34,4086,,,False
+citeseer,lit,lit_upl,-1,2,mean single SAGE member,74.6,71.818,,599,34,4086,,,False
+citeseer,lit,lit_peer,-1,0,D1 uniform (screened),74.4,71.47,63.53,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,0,D1 uniform,74.4,71.47,63.53,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,0,D1 learnable,76.8,73.19,67.68,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,0,mean single SAGE member,74.8,71.756,,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,1,D1 uniform (screened),74.4,73.27,63.44,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,1,D1 uniform,74.4,73.27,63.44,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,1,D1 learnable,77.2,73.73,65.26,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,1,mean single SAGE member,74.64,71.846,,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,2,D1 uniform (screened),76.4,74.67,69.67,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,2,D1 uniform,76.4,74.67,69.67,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,2,D1 learnable,77.6,73.15,68.68,206,10,4086,,,False
+citeseer,lit,lit_peer,-1,2,mean single SAGE member,74.67999999999999,72.036,,206,10,4086,,,False
+citeseer,lit,lit_flex,-1,0,D1 uniform (screened),75.4,73.38,69.76,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,0,D1 uniform,75.4,73.38,69.76,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,0,D1 learnable,77.2,72.25,68.0,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,0,mean single SAGE member,74.56,71.934,,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,1,D1 uniform (screened),77.0,73.69,65.22,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,1,D1 uniform,77.0,73.69,65.22,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,1,D1 learnable,77.8,73.54,66.82,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,1,mean single SAGE member,75.44,72.27799999999999,,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,2,D1 uniform (screened),76.0,73.93,67.45,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,2,D1 uniform,76.0,73.93,67.45,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,2,D1 learnable,77.4,74.47,68.01,224,23,4086,,,False
+citeseer,lit,lit_flex,-1,2,mean single SAGE member,74.72,72.298,,224,23,4086,,,False
+citeseer,lit,lit_disc,-1,0,D1 uniform (screened),77.0,73.97,69.5,630,39,4086,,,False
+citeseer,lit,lit_disc,-1,0,D1 uniform,77.0,73.97,69.5,630,39,4086,,,False
+citeseer,lit,lit_disc,-1,0,D1 learnable,77.2,73.89,69.42,630,39,4086,,,False
+citeseer,lit,lit_disc,-1,0,mean single SAGE member,75.44,72.604,,630,39,4086,,,False
+citeseer,lit,lit_disc,-1,1,D1 uniform (screened),76.6,74.28,67.92,630,40,4086,,,False
+citeseer,lit,lit_disc,-1,1,D1 uniform,76.6,74.28,67.92,630,40,4086,,,False
+citeseer,lit,lit_disc,-1,1,D1 learnable,77.8,73.97,68.84,630,40,4086,,,False
+citeseer,lit,lit_disc,-1,1,mean single SAGE member,75.28,72.292,,630,40,4086,,,False
+citeseer,lit,lit_disc,-1,2,D1 uniform (screened),76.0,74.08,64.7,630,37,4086,,,False
+citeseer,lit,lit_disc,-1,2,D1 uniform,76.0,74.08,64.7,630,37,4086,,,False
+citeseer,lit,lit_disc,-1,2,D1 learnable,77.4,73.73,69.21,630,37,4086,,,False
+citeseer,lit,lit_disc,-1,2,mean single SAGE member,74.92,72.534,,630,37,4086,,,False
+citeseer,lit,lit_conf,-1,0,D1 uniform (screened),77.0,73.3,66.99,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,0,D1 uniform,77.0,73.3,66.99,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,0,D1 learnable,78.0,73.89,67.63,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,0,mean single SAGE member,74.56,72.22200000000001,,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,1,D1 uniform (screened),75.0,74.24,69.22,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,1,D1 uniform,75.0,74.24,69.22,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,1,D1 learnable,78.0,74.2,67.52,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,1,mean single SAGE member,75.03999999999999,72.712,,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,2,D1 uniform (screened),76.2,73.73,65.98,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,2,D1 uniform,76.2,73.73,65.98,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,2,D1 learnable,77.2,74.08,69.59,753,46,4086,,,False
+citeseer,lit,lit_conf,-1,2,mean single SAGE member,75.2,72.572,,753,46,4086,,,False
+citeseer,lit,lit_riskctl,-1,0,D1 uniform (screened),75.2,72.84,63.05,781,49,4086,0.46773049461905924,0.891236,False
+citeseer,lit,lit_riskctl,-1,0,D1 uniform,75.2,72.84,63.05,781,49,4086,0.46773049461905924,0.891236,False
+citeseer,lit,lit_riskctl,-1,0,D1 learnable,77.4,73.77,69.02,781,49,4086,0.46773049461905924,0.891236,False
+citeseer,lit,lit_riskctl,-1,0,mean single SAGE member,74.96000000000001,72.2,,781,49,4086,0.46773049461905924,0.891236,False
+citeseer,lit,lit_riskctl,-1,1,D1 uniform (screened),74.6,73.23,64.97,752,45,4086,0.4973837044919068,0.883884,False
+citeseer,lit,lit_riskctl,-1,1,D1 uniform,74.6,73.23,64.97,752,45,4086,0.4973837044919068,0.883884,False
+citeseer,lit,lit_riskctl,-1,1,D1 learnable,77.8,72.8,67.64,752,45,4086,0.4973837044919068,0.883884,False
+citeseer,lit,lit_riskctl,-1,1,mean single SAGE member,75.44,72.65,,752,45,4086,0.4973837044919068,0.883884,False
+citeseer,lit,lit_riskctl,-1,2,D1 uniform (screened),75.2,73.3,67.71,714,41,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,lit,lit_riskctl,-1,2,D1 uniform,75.2,73.3,67.71,714,41,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,lit,lit_riskctl,-1,2,D1 learnable,78.0,73.62,69.02,714,41,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,lit,lit_riskctl,-1,2,mean single SAGE member,74.76,72.39399999999999,,714,41,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,own,own_viewdis,-1,0,D1 uniform (screened),77.4,74.2,69.27,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,0,D1 uniform,74.6,72.17,67.3,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,0,D1 learnable,77.4,73.81,69.31,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,0,mean single SAGE member,75.32000000000001,72.45599999999999,,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,1,D1 uniform (screened),74.0,73.58,65.3,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,1,D1 uniform,74.0,73.58,65.3,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,1,D1 learnable,76.8,72.8,67.33,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,1,mean single SAGE member,74.28,72.216,,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,2,D1 uniform (screened),76.2,73.11,68.07,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,2,D1 uniform,76.2,73.11,68.07,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,2,D1 learnable,76.4,74.01,69.45,630,38,4086,,,False
+citeseer,own,own_viewdis,-1,2,mean single SAGE member,73.8,71.792,,630,38,4086,,,False
+citeseer,own,own_attn,-1,0,D1 uniform (screened),76.6,74.28,65.14,443,30,4086,,,False
+citeseer,own,own_attn,-1,0,D1 uniform,76.6,74.28,65.14,443,30,4086,,,False
+citeseer,own,own_attn,-1,0,D1 learnable,77.2,74.12,65.9,443,30,4086,,,False
+citeseer,own,own_attn,-1,0,mean single SAGE member,75.04,72.73400000000001,,443,30,4086,,,False
+citeseer,own,own_attn,-1,1,D1 uniform (screened),75.8,73.46,66.55,443,30,4086,,,False
+citeseer,own,own_attn,-1,1,D1 uniform,75.8,73.46,66.55,443,30,4086,,,False
+citeseer,own,own_attn,-1,1,D1 learnable,77.4,73.58,66.59,443,30,4086,,,False
+citeseer,own,own_attn,-1,1,mean single SAGE member,75.2,72.33,,443,30,4086,,,False
+citeseer,own,own_attn,-1,2,D1 uniform (screened),74.2,73.58,68.08,443,30,4086,,,False
+citeseer,own,own_attn,-1,2,D1 uniform,74.2,73.58,68.08,443,30,4086,,,False
+citeseer,own,own_attn,-1,2,D1 learnable,76.2,71.98,67.7,443,30,4086,,,False
+citeseer,own,own_attn,-1,2,mean single SAGE member,74.52,71.464,,443,30,4086,,,False
+citeseer,own,own_bandit,-1,0,D1 uniform (screened),76.6,74.51,68.81,429,21,4086,,,False
+citeseer,own,own_bandit,-1,0,D1 uniform,76.6,74.51,68.81,429,21,4086,,,False
+citeseer,own,own_bandit,-1,0,D1 learnable,77.4,74.63,69.59,429,21,4086,,,False
+citeseer,own,own_bandit,-1,0,mean single SAGE member,75.2,72.51599999999999,,429,21,4086,,,False
+citeseer,own,own_bandit,-1,1,D1 uniform (screened),74.8,72.64,64.21,429,21,4086,,,False
+citeseer,own,own_bandit,-1,1,D1 uniform,74.8,72.64,64.21,429,21,4086,,,False
+citeseer,own,own_bandit,-1,1,D1 learnable,77.2,73.19,68.34,429,21,4086,,,False
+citeseer,own,own_bandit,-1,1,mean single SAGE member,74.24,71.824,,429,21,4086,,,False
+citeseer,own,own_bandit,-1,2,D1 uniform (screened),74.0,73.66,67.99,429,21,4086,,,False
+citeseer,own,own_bandit,-1,2,D1 uniform,75.0,74.01,68.53,429,21,4086,,,False
+citeseer,own,own_bandit,-1,2,D1 learnable,78.8,72.68,67.01,429,21,4086,,,False
+citeseer,own,own_bandit,-1,2,mean single SAGE member,74.72,72.134,,429,21,4086,,,False
+citeseer,own,own_calcls,-1,0,D1 uniform (screened),75.4,72.68,62.75,180,12,4086,,,False
+citeseer,own,own_calcls,-1,0,D1 uniform,75.4,72.68,62.75,180,12,4086,,,False
+citeseer,own,own_calcls,-1,0,D1 learnable,77.0,72.37,68.13,180,12,4086,,,False
+citeseer,own,own_calcls,-1,0,mean single SAGE member,75.03999999999999,72.152,,180,12,4086,,,False
+citeseer,own,own_calcls,-1,1,D1 uniform (screened),75.8,74.59,67.58,180,12,4086,,,False
+citeseer,own,own_calcls,-1,1,D1 uniform,75.8,74.59,67.58,180,12,4086,,,False
+citeseer,own,own_calcls,-1,1,D1 learnable,77.0,74.67,68.98,180,12,4086,,,False
+citeseer,own,own_calcls,-1,1,mean single SAGE member,74.47999999999999,72.104,,180,12,4086,,,False
+citeseer,own,own_calcls,-1,2,D1 uniform (screened),75.6,74.2,69.75,180,12,4086,,,False
+citeseer,own,own_calcls,-1,2,D1 uniform,75.6,74.2,69.75,180,12,4086,,,False
+citeseer,own,own_calcls,-1,2,D1 learnable,77.6,73.19,68.99,180,12,4086,,,False
+citeseer,own,own_calcls,-1,2,mean single SAGE member,74.4,72.05,,180,12,4086,,,False
+citeseer,own,own_verifier_w,-1,0,D1 uniform (screened),76.8,73.5,68.28,900,52,4086,0.46773049461905924,0.891236,False
+citeseer,own,own_verifier_w,-1,0,D1 uniform,73.4,72.06,62.27,900,52,4086,0.46773049461905924,0.891236,False
+citeseer,own,own_verifier_w,-1,0,D1 learnable,77.6,74.32,69.03,900,52,4086,0.46773049461905924,0.891236,False
+citeseer,own,own_verifier_w,-1,0,mean single SAGE member,74.47999999999999,71.776,,900,52,4086,0.46773049461905924,0.891236,False
+citeseer,own,own_verifier_w,-1,1,D1 uniform (screened),74.8,74.32,67.17,900,52,4086,0.4973837044919068,0.883884,False
+citeseer,own,own_verifier_w,-1,1,D1 uniform,74.8,74.32,67.17,900,52,4086,0.4973837044919068,0.883884,False
+citeseer,own,own_verifier_w,-1,1,D1 learnable,78.2,73.97,65.33,900,52,4086,0.4973837044919068,0.883884,False
+citeseer,own,own_verifier_w,-1,1,mean single SAGE member,74.92,72.19,,900,52,4086,0.4973837044919068,0.883884,False
+citeseer,own,own_verifier_w,-1,2,D1 uniform (screened),75.4,74.08,68.67,900,52,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,own,own_verifier_w,-1,2,D1 uniform,75.4,74.08,68.67,900,52,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,own,own_verifier_w,-1,2,D1 learnable,77.6,73.97,68.53,900,52,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,own,own_verifier_w,-1,2,mean single SAGE member,75.0,72.422,,900,52,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,diva,diva_mi,-1,0,D1 uniform (screened),75.2,72.8,66.99,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,0,D1 uniform,75.2,72.8,66.99,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,0,D1 learnable,77.4,73.15,69.05,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,0,mean single SAGE member,75.0,72.152,,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,1,D1 uniform (screened),75.6,72.64,64.05,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,1,D1 uniform,75.6,72.64,64.05,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,1,D1 learnable,77.2,72.6,64.78,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,1,mean single SAGE member,73.8,70.75399999999999,,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,2,D1 uniform (screened),76.4,72.99,67.37,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,2,D1 uniform,73.0,71.63,66.89,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,2,D1 learnable,77.2,72.29,67.27,242,1073,4086,,,False
+citeseer,diva,diva_mi,-1,2,mean single SAGE member,74.0,70.44399999999999,,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,0,D1 uniform (screened),76.4,73.38,68.64,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,0,D1 uniform,76.4,73.38,68.64,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,0,D1 learnable,76.8,72.56,67.53,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,0,mean single SAGE member,75.2,72.36800000000001,,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,1,D1 uniform (screened),78.2,73.15,63.32,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,1,D1 uniform,77.8,73.58,64.05,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,1,D1 learnable,78.2,74.01,65.17,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,1,mean single SAGE member,75.52000000000001,71.662,,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,2,D1 uniform (screened),76.8,72.88,66.16,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,2,D1 uniform,76.8,72.88,66.16,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,2,D1 learnable,77.6,73.11,67.35,242,1073,4086,,,False
+citeseer,diva,diva_mi_nosoft,-1,2,mean single SAGE member,74.96000000000001,70.78,,242,1073,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,0,D1 uniform (screened),75.0,73.15,67.3,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,0,D1 uniform,75.0,73.15,67.3,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,0,D1 learnable,77.0,72.37,68.24,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,0,mean single SAGE member,75.03999999999999,71.792,,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,1,D1 uniform (screened),76.2,73.38,64.17,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,1,D1 uniform,76.2,73.38,64.17,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,1,D1 learnable,77.0,73.38,66.89,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,1,mean single SAGE member,74.6,70.904,,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,2,D1 uniform (screened),76.2,74.24,69.37,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,2,D1 uniform,76.2,74.24,69.37,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,2,D1 learnable,77.2,71.75,67.98,242,13,4086,,,False
+citeseer,diva,diva_mi_noedge,-1,2,mean single SAGE member,74.96000000000001,72.166,,242,13,4086,,,False
+citeseer,diva,diva_full,-1,0,D1 uniform (screened),77.0,73.3,64.8,781,2559,4086,0.46773049461905924,0.891236,False
+citeseer,diva,diva_full,-1,0,D1 uniform,73.8,71.82,62.03,781,2559,4086,0.46773049461905924,0.891236,False
+citeseer,diva,diva_full,-1,0,D1 learnable,77.8,73.66,63.84,781,2559,4086,0.46773049461905924,0.891236,False
+citeseer,diva,diva_full,-1,0,mean single SAGE member,75.52000000000001,71.964,,781,2559,4086,0.46773049461905924,0.891236,False
+citeseer,diva,diva_full,-1,1,D1 uniform (screened),76.8,73.34,65.07,752,2491,4086,0.4973837044919068,0.883884,False
+citeseer,diva,diva_full,-1,1,D1 uniform,76.8,73.34,65.07,752,2491,4086,0.4973837044919068,0.883884,False
+citeseer,diva,diva_full,-1,1,D1 learnable,78.4,73.54,68.23,752,2491,4086,0.4973837044919068,0.883884,False
+citeseer,diva,diva_full,-1,1,mean single SAGE member,75.0,71.582,,752,2491,4086,0.4973837044919068,0.883884,False
+citeseer,diva,diva_full,-1,2,D1 uniform (screened),74.6,71.12,61.72,714,2400,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,diva,diva_full,-1,2,D1 uniform,74.6,71.12,61.72,714,2400,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,diva,diva_full,-1,2,D1 learnable,78.0,72.49,64.49,714,2400,4086,0.5342083138059691,0.8804799999999999,False
+citeseer,diva,diva_full,-1,2,mean single SAGE member,75.44,71.534,,714,2400,4086,0.5342083138059691,0.8804799999999999,False
+pubmed,baseline,fx_A,-1,0,D1 uniform (screened),86.8,83.8,82.83,0,0,20167,,,False
+pubmed,baseline,fx_A,-1,0,D1 uniform,86.0,83.25,82.33,0,0,20167,,,False
+pubmed,baseline,fx_A,-1,0,D1 learnable,87.0,83.36,82.31,0,0,20167,,,False
+pubmed,baseline,fx_A,-1,0,mean single SAGE member,84.84,82.338,,0,0,20167,,,False
+pubmed,baseline,fx_A,-1,1,D1 uniform (screened),86.0,84.48,83.59,0,0,20167,,,False
+pubmed,baseline,fx_A,-1,1,D1 uniform,85.8,83.96,83.11,0,0,20167,,,False
+pubmed,baseline,fx_A,-1,1,D1 learnable,86.6,84.8,83.92,0,0,20167,,,False
+pubmed,baseline,fx_A,-1,1,mean single SAGE member,84.36,82.08,,0,0,20167,,,False
+pubmed,baseline,ref_plain,-1,0,D1 uniform (screened),87.6,85.22,84.33,450,0,20167,,,False
+pubmed,baseline,ref_plain,-1,0,D1 uniform,87.4,85.0,84.18,450,0,20167,,,False
+pubmed,baseline,ref_plain,-1,0,D1 learnable,87.6,84.51,83.6,450,0,20167,,,False
+pubmed,baseline,ref_plain,-1,0,mean single SAGE member,85.6,83.486,,450,0,20167,,,False
+pubmed,baseline,ref_plain,-1,1,D1 uniform (screened),86.8,86.53,85.47,450,0,20167,,,False
+pubmed,baseline,ref_plain,-1,1,D1 uniform,87.2,85.4,84.51,450,0,20167,,,False
+pubmed,baseline,ref_plain,-1,1,D1 learnable,87.4,85.03,84.05,450,0,20167,,,False
+pubmed,baseline,ref_plain,-1,1,mean single SAGE member,83.88000000000001,82.712,,450,0,20167,,,False
+pubmed,baseline,ref_selected,-1,0,D1 uniform (screened),88.0,85.66,84.86,450,0,20167,,,False
+pubmed,baseline,ref_selected,-1,0,D1 uniform,86.6,84.79,84.07,450,0,20167,,,False
+pubmed,baseline,ref_selected,-1,0,D1 learnable,88.2,85.08,84.28,450,0,20167,,,False
+pubmed,baseline,ref_selected,-1,0,mean single SAGE member,85.08,83.282,,450,0,20167,,,False
+pubmed,baseline,ref_selected,-1,1,D1 uniform (screened),87.0,86.08,85.21,450,0,20167,,,False
+pubmed,baseline,ref_selected,-1,1,D1 uniform,86.6,85.28,84.49,450,0,20167,,,False
+pubmed,baseline,ref_selected,-1,1,D1 learnable,89.4,86.31,85.51,450,0,20167,,,False
+pubmed,baseline,ref_selected,-1,1,mean single SAGE member,84.72,83.216,,450,0,20167,,,False
+pubmed,baseline,com_vote,-1,0,D1 uniform (screened),88.2,85.55,84.61,153,0,20167,,,False
+pubmed,baseline,com_vote,-1,0,D1 uniform,86.6,84.2,83.25,153,0,20167,,,False
+pubmed,baseline,com_vote,-1,0,D1 learnable,87.8,84.99,84.14,153,0,20167,,,False
+pubmed,baseline,com_vote,-1,0,mean single SAGE member,85.04,82.386,,153,0,20167,,,False
+pubmed,baseline,com_vote,-1,1,D1 uniform (screened),86.8,85.4,84.61,153,0,20167,,,False
+pubmed,baseline,com_vote,-1,1,D1 uniform,86.8,85.4,84.61,153,0,20167,,,False
+pubmed,baseline,com_vote,-1,1,D1 learnable,86.6,85.04,84.25,153,0,20167,,,False
+pubmed,baseline,com_vote,-1,1,mean single SAGE member,85.24,83.19,,153,0,20167,,,False
+pubmed,baseline,com_full,-1,0,D1 uniform (screened),85.6,82.05,81.06,153,745,20167,,,False
+pubmed,baseline,com_full,-1,0,D1 uniform,85.6,82.05,81.06,153,745,20167,,,False
+pubmed,baseline,com_full,-1,0,D1 learnable,86.4,81.98,81.05,153,745,20167,,,False
+pubmed,baseline,com_full,-1,0,mean single SAGE member,83.88,80.542,,153,745,20167,,,False
+pubmed,baseline,com_full,-1,1,D1 uniform (screened),85.4,82.61,81.74,153,745,20167,,,False
+pubmed,baseline,com_full,-1,1,D1 uniform,85.4,82.61,81.74,153,745,20167,,,False
+pubmed,baseline,com_full,-1,1,D1 learnable,86.0,82.71,81.84,153,745,20167,,,False
+pubmed,baseline,com_full,-1,1,mean single SAGE member,84.67999999999999,81.316,,153,745,20167,,,False
+pubmed,lit,lit_cl,-1,0,D1 uniform (screened),87.8,85.25,84.19,119,0,20167,,,False
+pubmed,lit,lit_cl,-1,0,D1 uniform,87.8,85.25,84.19,119,0,20167,,,False
+pubmed,lit,lit_cl,-1,0,D1 learnable,87.8,85.16,84.12,119,0,20167,,,False
+pubmed,lit,lit_cl,-1,0,mean single SAGE member,85.4,82.916,,119,0,20167,,,False
+pubmed,lit,lit_cl,-1,1,D1 uniform (screened),86.8,85.06,84.32,119,0,20167,,,False
+pubmed,lit,lit_cl,-1,1,D1 uniform,86.8,85.06,84.32,119,0,20167,,,False
+pubmed,lit,lit_cl,-1,1,D1 learnable,87.4,84.75,84.09,119,0,20167,,,False
+pubmed,lit,lit_cl,-1,1,mean single SAGE member,85.12,83.096,,119,0,20167,,,False
+pubmed,lit,lit_carto,-1,0,D1 uniform (screened),86.4,84.76,83.94,450,0,20167,,,False
+pubmed,lit,lit_carto,-1,0,D1 uniform,86.8,84.5,83.71,450,0,20167,,,False
+pubmed,lit,lit_carto,-1,0,D1 learnable,88.8,86.08,85.09,450,0,20167,,,False
+pubmed,lit,lit_carto,-1,0,mean single SAGE member,85.16,83.318,,450,0,20167,,,False
+pubmed,lit,lit_carto,-1,1,D1 uniform (screened),87.6,86.64,85.65,450,0,20167,,,False
+pubmed,lit,lit_carto,-1,1,D1 uniform,86.0,84.37,83.54,450,0,20167,,,False
+pubmed,lit,lit_carto,-1,1,D1 learnable,88.8,86.55,85.63,450,0,20167,,,False
+pubmed,lit,lit_carto,-1,1,mean single SAGE member,84.88,82.75999999999999,,450,0,20167,,,False
+pubmed,lit,lit_galign,-1,0,D1 uniform (screened),87.6,86.66,85.61,283,0,20167,,,False
+pubmed,lit,lit_galign,-1,0,D1 uniform,87.6,85.69,84.74,283,0,20167,,,False
+pubmed,lit,lit_galign,-1,0,D1 learnable,88.2,85.97,85.04,283,0,20167,,,False
+pubmed,lit,lit_galign,-1,0,mean single SAGE member,85.2,83.502,,283,0,20167,,,False
+pubmed,lit,lit_galign,-1,1,D1 uniform (screened),88.0,86.78,85.84,283,0,20167,,,False
+pubmed,lit,lit_galign,-1,1,D1 uniform,87.6,86.12,85.2,283,0,20167,,,False
+pubmed,lit,lit_galign,-1,1,D1 learnable,89.0,85.89,84.86,283,0,20167,,,False
+pubmed,lit,lit_galign,-1,1,mean single SAGE member,85.16,83.166,,283,0,20167,,,False
+pubmed,lit,lit_smallloss,-1,0,D1 uniform (screened),87.6,85.49,84.64,315,0,20167,,,False
+pubmed,lit,lit_smallloss,-1,0,D1 uniform,87.6,85.49,84.64,315,0,20167,,,False
+pubmed,lit,lit_smallloss,-1,0,D1 learnable,87.8,85.32,84.44,315,0,20167,,,False
+pubmed,lit,lit_smallloss,-1,0,mean single SAGE member,85.8,83.34400000000001,,315,0,20167,,,False
+pubmed,lit,lit_smallloss,-1,1,D1 uniform (screened),88.2,86.99,85.81,315,0,20167,,,False
+pubmed,lit,lit_smallloss,-1,1,D1 uniform,86.4,86.06,85.06,315,0,20167,,,False
+pubmed,lit,lit_smallloss,-1,1,D1 learnable,87.4,87.08,86.1,315,0,20167,,,False
+pubmed,lit,lit_smallloss,-1,1,mean single SAGE member,84.76,83.056,,315,0,20167,,,False
+pubmed,lit,lit_upl,-1,0,D1 uniform (screened),87.4,85.5,84.69,251,0,20167,,,False
+pubmed,lit,lit_upl,-1,0,D1 uniform,87.0,85.13,84.41,251,0,20167,,,False
+pubmed,lit,lit_upl,-1,0,D1 learnable,87.4,84.97,84.23,251,0,20167,,,False
+pubmed,lit,lit_upl,-1,0,mean single SAGE member,84.52000000000001,82.7,,251,0,20167,,,False
+pubmed,lit,lit_upl,-1,1,D1 uniform (screened),87.0,85.17,84.21,244,0,20167,,,False
+pubmed,lit,lit_upl,-1,1,D1 uniform,85.8,83.95,83.27,244,0,20167,,,False
+pubmed,lit,lit_upl,-1,1,D1 learnable,85.8,84.26,83.58,244,0,20167,,,False
+pubmed,lit,lit_upl,-1,1,mean single SAGE member,84.32000000000001,81.798,,244,0,20167,,,False
+pubmed,lit,lit_peer,-1,0,D1 uniform (screened),87.0,84.45,83.92,164,0,20167,,,False
+pubmed,lit,lit_peer,-1,0,D1 uniform,85.6,83.96,83.38,164,0,20167,,,False
+pubmed,lit,lit_peer,-1,0,D1 learnable,86.4,84.31,83.64,164,0,20167,,,False
+pubmed,lit,lit_peer,-1,0,mean single SAGE member,84.88,82.624,,164,0,20167,,,False
+pubmed,lit,lit_peer,-1,1,D1 uniform (screened),86.6,85.96,85.08,164,0,20167,,,False
+pubmed,lit,lit_peer,-1,1,D1 uniform,86.6,85.35,84.51,164,0,20167,,,False
+pubmed,lit,lit_peer,-1,1,D1 learnable,87.0,85.15,84.34,164,0,20167,,,False
+pubmed,lit,lit_peer,-1,1,mean single SAGE member,85.56,83.36,,164,0,20167,,,False
+pubmed,lit,lit_flex,-1,0,D1 uniform (screened),87.6,84.65,83.76,90,0,20167,,,False
+pubmed,lit,lit_flex,-1,0,D1 uniform,86.2,84.09,83.23,90,0,20167,,,False
+pubmed,lit,lit_flex,-1,0,D1 learnable,86.8,84.17,83.33,90,0,20167,,,False
+pubmed,lit,lit_flex,-1,0,mean single SAGE member,85.0,82.484,,90,0,20167,,,False
+pubmed,lit,lit_flex,-1,1,D1 uniform (screened),87.4,85.6,84.91,90,0,20167,,,False
+pubmed,lit,lit_flex,-1,1,D1 uniform,85.6,84.72,84.06,90,0,20167,,,False
+pubmed,lit,lit_flex,-1,1,D1 learnable,86.4,85.27,84.62,90,0,20167,,,False
+pubmed,lit,lit_flex,-1,1,mean single SAGE member,84.32000000000001,82.688,,90,0,20167,,,False
+pubmed,lit,lit_disc,-1,0,D1 uniform (screened),87.0,85.63,84.83,315,0,20167,,,False
+pubmed,lit,lit_disc,-1,0,D1 uniform,87.0,85.63,84.83,315,0,20167,,,False
+pubmed,lit,lit_disc,-1,0,D1 learnable,88.2,86.94,85.99,315,0,20167,,,False
+pubmed,lit,lit_disc,-1,0,mean single SAGE member,85.24,83.288,,315,0,20167,,,False
+pubmed,lit,lit_disc,-1,1,D1 uniform (screened),87.6,86.23,85.08,315,0,20167,,,False
+pubmed,lit,lit_disc,-1,1,D1 uniform,87.0,84.17,83.3,315,0,20167,,,False
+pubmed,lit,lit_disc,-1,1,D1 learnable,88.2,84.66,83.64,315,0,20167,,,False
+pubmed,lit,lit_disc,-1,1,mean single SAGE member,84.64,82.402,,315,0,20167,,,False
+pubmed,lit,lit_conf,-1,0,D1 uniform (screened),86.0,85.62,84.93,327,0,20167,,,False
+pubmed,lit,lit_conf,-1,0,D1 uniform,84.6,85.02,84.36,327,0,20167,,,False
+pubmed,lit,lit_conf,-1,0,D1 learnable,85.8,84.42,83.79,327,0,20167,,,False
+pubmed,lit,lit_conf,-1,0,mean single SAGE member,84.72,82.822,,327,0,20167,,,False
+pubmed,lit,lit_conf,-1,1,D1 uniform (screened),86.6,85.12,84.18,327,0,20167,,,False
+pubmed,lit,lit_conf,-1,1,D1 uniform,86.6,85.12,84.18,327,0,20167,,,False
+pubmed,lit,lit_conf,-1,1,D1 learnable,87.6,85.75,84.81,327,0,20167,,,False
+pubmed,lit,lit_conf,-1,1,mean single SAGE member,85.52000000000001,83.526,,327,0,20167,,,False
+pubmed,lit,lit_riskctl,-1,0,D1 uniform (screened),87.4,85.78,84.8,443,0,20167,0.3562987641117342,0.942644,False
+pubmed,lit,lit_riskctl,-1,0,D1 uniform,87.4,85.78,84.8,443,0,20167,0.3562987641117342,0.942644,False
+pubmed,lit,lit_riskctl,-1,0,D1 learnable,88.6,85.24,84.19,443,0,20167,0.3562987641117342,0.942644,False
+pubmed,lit,lit_riskctl,-1,0,mean single SAGE member,85.76,83.02799999999999,,443,0,20167,0.3562987641117342,0.942644,False
+pubmed,lit,lit_riskctl,-1,1,D1 uniform (screened),87.0,86.07,85.22,444,0,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,lit,lit_riskctl,-1,1,D1 uniform,86.6,85.68,84.88,444,0,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,lit,lit_riskctl,-1,1,D1 learnable,88.0,85.33,84.47,444,0,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,lit,lit_riskctl,-1,1,mean single SAGE member,84.88,83.0,,444,0,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,own,own_viewdis,-1,0,D1 uniform (screened),87.0,86.26,85.37,315,0,20167,,,False
+pubmed,own,own_viewdis,-1,0,D1 uniform,85.2,84.57,83.97,315,0,20167,,,False
+pubmed,own,own_viewdis,-1,0,D1 learnable,86.0,85.02,84.33,315,0,20167,,,False
+pubmed,own,own_viewdis,-1,0,mean single SAGE member,84.24,82.798,,315,0,20167,,,False
+pubmed,own,own_viewdis,-1,1,D1 uniform (screened),88.2,86.42,85.39,315,0,20167,,,False
+pubmed,own,own_viewdis,-1,1,D1 uniform,87.4,85.6,84.61,315,0,20167,,,False
+pubmed,own,own_viewdis,-1,1,D1 learnable,87.8,85.61,84.6,315,0,20167,,,False
+pubmed,own,own_viewdis,-1,1,mean single SAGE member,85.44,83.49,,315,0,20167,,,False
+pubmed,own,own_attn,-1,0,D1 uniform (screened),88.6,85.7,84.64,183,0,20167,,,False
+pubmed,own,own_attn,-1,0,D1 uniform,86.4,84.56,83.67,183,0,20167,,,False
+pubmed,own,own_attn,-1,0,D1 learnable,87.0,84.78,83.83,183,0,20167,,,False
+pubmed,own,own_attn,-1,0,mean single SAGE member,84.47999999999999,82.17999999999999,,183,0,20167,,,False
+pubmed,own,own_attn,-1,1,D1 uniform (screened),86.8,85.41,84.55,183,0,20167,,,False
+pubmed,own,own_attn,-1,1,D1 uniform,86.6,84.94,84.16,183,0,20167,,,False
+pubmed,own,own_attn,-1,1,D1 learnable,87.4,85.02,84.18,183,0,20167,,,False
+pubmed,own,own_attn,-1,1,mean single SAGE member,84.32000000000001,82.298,,183,0,20167,,,False
+pubmed,own,own_bandit,-1,0,D1 uniform (screened),85.8,85.1,84.32,263,0,20167,,,False
+pubmed,own,own_bandit,-1,0,D1 uniform,85.8,85.1,84.32,263,0,20167,,,False
+pubmed,own,own_bandit,-1,0,D1 learnable,87.4,85.63,84.72,263,0,20167,,,False
+pubmed,own,own_bandit,-1,0,mean single SAGE member,85.0,83.14200000000001,,263,0,20167,,,False
+pubmed,own,own_bandit,-1,1,D1 uniform (screened),86.0,85.26,84.43,263,0,20167,,,False
+pubmed,own,own_bandit,-1,1,D1 uniform,86.0,85.26,84.43,263,0,20167,,,False
+pubmed,own,own_bandit,-1,1,D1 learnable,87.4,85.84,84.91,263,0,20167,,,False
+pubmed,own,own_bandit,-1,1,mean single SAGE member,85.36,83.414,,263,0,20167,,,False
+pubmed,own,own_calcls,-1,0,D1 uniform (screened),87.2,84.5,83.69,90,0,20167,,,False
+pubmed,own,own_calcls,-1,0,D1 uniform,86.6,84.24,83.45,90,0,20167,,,False
+pubmed,own,own_calcls,-1,0,D1 learnable,87.2,83.41,82.59,90,0,20167,,,False
+pubmed,own,own_calcls,-1,0,mean single SAGE member,84.84,82.432,,90,0,20167,,,False
+pubmed,own,own_calcls,-1,1,D1 uniform (screened),87.0,85.71,84.83,90,0,20167,,,False
+pubmed,own,own_calcls,-1,1,D1 uniform,86.4,84.68,83.92,90,0,20167,,,False
+pubmed,own,own_calcls,-1,1,D1 learnable,86.8,84.24,83.48,90,0,20167,,,False
+pubmed,own,own_calcls,-1,1,mean single SAGE member,84.36,82.862,,90,0,20167,,,False
+pubmed,own,own_verifier_w,-1,0,D1 uniform (screened),87.0,85.2,84.44,450,0,20167,0.3562987641117342,0.942644,False
+pubmed,own,own_verifier_w,-1,0,D1 uniform,87.0,85.2,84.44,450,0,20167,0.3562987641117342,0.942644,False
+pubmed,own,own_verifier_w,-1,0,D1 learnable,87.6,84.96,84.15,450,0,20167,0.3562987641117342,0.942644,False
+pubmed,own,own_verifier_w,-1,0,mean single SAGE member,85.16,83.33,,450,0,20167,0.3562987641117342,0.942644,False
+pubmed,own,own_verifier_w,-1,1,D1 uniform (screened),86.8,85.42,84.22,450,0,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,own,own_verifier_w,-1,1,D1 uniform,86.4,84.52,83.43,450,0,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,own,own_verifier_w,-1,1,D1 learnable,87.0,84.52,83.47,450,0,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,own,own_verifier_w,-1,1,mean single SAGE member,84.52000000000001,82.424,,450,0,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,diva,diva_mi,-1,0,D1 uniform (screened),84.2,82.04,81.36,119,581,20167,,,False
+pubmed,diva,diva_mi,-1,0,D1 uniform,84.2,82.04,81.36,119,581,20167,,,False
+pubmed,diva,diva_mi,-1,0,D1 learnable,85.2,80.59,79.97,119,581,20167,,,False
+pubmed,diva,diva_mi,-1,0,mean single SAGE member,82.4,80.538,,119,581,20167,,,False
+pubmed,diva,diva_mi,-1,1,D1 uniform (screened),85.8,83.8,83.05,119,581,20167,,,False
+pubmed,diva,diva_mi,-1,1,D1 uniform,85.2,82.77,82.06,119,581,20167,,,False
+pubmed,diva,diva_mi,-1,1,D1 learnable,85.6,82.87,82.13,119,581,20167,,,False
+pubmed,diva,diva_mi,-1,1,mean single SAGE member,83.67999999999999,81.488,,119,581,20167,,,False
+pubmed,diva,diva_mi_nosoft,-1,0,D1 uniform (screened),86.4,83.75,82.85,119,581,20167,,,False
+pubmed,diva,diva_mi_nosoft,-1,0,D1 uniform,86.4,83.75,82.85,119,581,20167,,,False
+pubmed,diva,diva_mi_nosoft,-1,0,D1 learnable,86.8,83.1,82.34,119,581,20167,,,False
+pubmed,diva,diva_mi_nosoft,-1,0,mean single SAGE member,83.96000000000001,81.14,,119,581,20167,,,False
+pubmed,diva,diva_mi_nosoft,-1,1,D1 uniform (screened),86.0,83.48,82.62,119,581,20167,,,False
+pubmed,diva,diva_mi_nosoft,-1,1,D1 uniform,86.0,83.48,82.62,119,581,20167,,,False
+pubmed,diva,diva_mi_nosoft,-1,1,D1 learnable,86.6,83.22,82.41,119,581,20167,,,False
+pubmed,diva,diva_mi_nosoft,-1,1,mean single SAGE member,83.76,81.648,,119,581,20167,,,False
+pubmed,diva,diva_mi_noedge,-1,0,D1 uniform (screened),86.2,83.72,83.06,119,0,20167,,,False
+pubmed,diva,diva_mi_noedge,-1,0,D1 uniform,86.0,83.3,82.63,119,0,20167,,,False
+pubmed,diva,diva_mi_noedge,-1,0,D1 learnable,86.4,83.62,82.86,119,0,20167,,,False
+pubmed,diva,diva_mi_noedge,-1,0,mean single SAGE member,84.6,82.596,,119,0,20167,,,False
+pubmed,diva,diva_mi_noedge,-1,1,D1 uniform (screened),86.6,84.91,84.06,119,0,20167,,,False
+pubmed,diva,diva_mi_noedge,-1,1,D1 uniform,85.8,83.12,82.46,119,0,20167,,,False
+pubmed,diva,diva_mi_noedge,-1,1,D1 learnable,86.8,83.72,82.96,119,0,20167,,,False
+pubmed,diva,diva_mi_noedge,-1,1,mean single SAGE member,84.16,81.716,,119,0,20167,,,False
+pubmed,diva,diva_full,-1,0,D1 uniform (screened),85.0,82.69,81.77,443,2024,20167,0.3562987641117342,0.942644,False
+pubmed,diva,diva_full,-1,0,D1 uniform,85.0,82.69,81.77,443,2024,20167,0.3562987641117342,0.942644,False
+pubmed,diva,diva_full,-1,0,D1 learnable,86.4,82.77,81.85,443,2024,20167,0.3562987641117342,0.942644,False
+pubmed,diva,diva_full,-1,0,mean single SAGE member,84.0,81.126,,443,2024,20167,0.3562987641117342,0.942644,False
+pubmed,diva,diva_full,-1,1,D1 uniform (screened),84.0,82.87,82.1,444,2029,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,diva,diva_full,-1,1,D1 uniform,84.0,82.87,82.1,444,2029,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,diva,diva_full,-1,1,D1 learnable,85.0,82.76,81.99,444,2029,20167,0.3564333867924296,0.9395200000000001,False
+pubmed,diva,diva_full,-1,1,mean single SAGE member,83.48,81.376,,444,2029,20167,0.3564333867924296,0.9395200000000001,False
+wikics,baseline,fx_A,-1,0,D1 uniform (screened),84.68,82.73,80.92,0,0,12701,,,False
+wikics,baseline,fx_A,-1,0,D1 uniform,84.68,82.73,80.92,0,0,12701,,,False
+wikics,baseline,fx_A,-1,0,D1 learnable,85.3,82.4,80.61,0,0,12701,,,False
+wikics,baseline,fx_A,-1,0,mean single SAGE member,84.104,81.758,,0,0,12701,,,False
+wikics,baseline,fx_A,-1,1,D1 uniform (screened),84.96,82.95,81.21,0,0,12701,,,False
+wikics,baseline,fx_A,-1,1,D1 uniform,84.96,82.95,81.21,0,0,12701,,,False
+wikics,baseline,fx_A,-1,1,D1 learnable,85.19,83.1,81.41,0,0,12701,,,False
+wikics,baseline,fx_A,-1,1,mean single SAGE member,84.00399999999999,82.122,,0,0,12701,,,False
+wikics,baseline,ref_plain,-1,0,D1 uniform (screened),84.96,83.36,81.92,1000,2,12701,,,False
+wikics,baseline,ref_plain,-1,0,D1 uniform,84.96,83.36,81.92,1000,2,12701,,,False
+wikics,baseline,ref_plain,-1,0,D1 learnable,85.92,83.56,82.09,1000,2,12701,,,False
+wikics,baseline,ref_plain,-1,0,mean single SAGE member,84.296,82.442,,1000,2,12701,,,False
+wikics,baseline,ref_plain,-1,1,D1 uniform (screened),85.25,83.34,81.8,1000,2,12701,,,False
+wikics,baseline,ref_plain,-1,1,D1 uniform,85.25,83.34,81.8,1000,2,12701,,,False
+wikics,baseline,ref_plain,-1,1,D1 learnable,85.59,83.26,81.62,1000,2,12701,,,False
+wikics,baseline,ref_plain,-1,1,mean single SAGE member,84.556,82.25,,1000,2,12701,,,False
+wikics,baseline,ref_selected,-1,0,D1 uniform (screened),85.02,83.34,82.05,1000,2,12701,,,False
+wikics,baseline,ref_selected,-1,0,D1 uniform,85.02,83.34,82.05,1000,2,12701,,,False
+wikics,baseline,ref_selected,-1,0,D1 learnable,85.59,83.48,82.19,1000,2,12701,,,False
+wikics,baseline,ref_selected,-1,0,mean single SAGE member,84.396,82.268,,1000,2,12701,,,False
+wikics,baseline,ref_selected,-1,1,D1 uniform (screened),85.02,83.34,81.85,1000,2,12701,,,False
+wikics,baseline,ref_selected,-1,1,D1 uniform,85.02,83.34,81.85,1000,2,12701,,,False
+wikics,baseline,ref_selected,-1,1,D1 learnable,85.3,83.6,82.03,1000,2,12701,,,False
+wikics,baseline,ref_selected,-1,1,mean single SAGE member,84.43,82.22999999999999,,1000,2,12701,,,False
+wikics,baseline,com_vote,-1,0,D1 uniform (screened),85.36,83.48,82.05,598,1,12701,,,False
+wikics,baseline,com_vote,-1,0,D1 uniform,85.36,83.48,82.05,598,1,12701,,,False
+wikics,baseline,com_vote,-1,0,D1 learnable,86.04,83.5,82.21,598,1,12701,,,False
+wikics,baseline,com_vote,-1,0,mean single SAGE member,84.43199999999999,82.282,,598,1,12701,,,False
+wikics,baseline,com_vote,-1,1,D1 uniform (screened),84.79,83.55,82.19,598,1,12701,,,False
+wikics,baseline,com_vote,-1,1,D1 uniform,84.79,83.55,82.19,598,1,12701,,,False
+wikics,baseline,com_vote,-1,1,D1 learnable,85.36,83.09,81.23,598,1,12701,,,False
+wikics,baseline,com_vote,-1,1,mean single SAGE member,84.54400000000001,82.244,,598,1,12701,,,False
+wikics,baseline,com_full,-1,0,D1 uniform (screened),85.25,83.21,81.49,598,2974,12701,,,False
+wikics,baseline,com_full,-1,0,D1 uniform,85.25,83.21,81.49,598,2974,12701,,,False
+wikics,baseline,com_full,-1,0,D1 learnable,85.75,83.19,81.53,598,2974,12701,,,False
+wikics,baseline,com_full,-1,0,mean single SAGE member,84.45400000000001,82.37,,598,2974,12701,,,False
+wikics,baseline,com_full,-1,1,D1 uniform (screened),85.3,83.17,81.54,598,2974,12701,,,False
+wikics,baseline,com_full,-1,1,D1 uniform,85.3,83.17,81.54,598,2974,12701,,,False
+wikics,baseline,com_full,-1,1,D1 learnable,85.53,83.22,81.57,598,2974,12701,,,False
+wikics,baseline,com_full,-1,1,mean single SAGE member,84.498,82.398,,598,2974,12701,,,False
+wikics,lit,lit_cl,-1,0,D1 uniform (screened),84.96,83.19,81.8,468,1,12701,,,False
+wikics,lit,lit_cl,-1,0,D1 uniform,84.96,83.19,81.8,468,1,12701,,,False
+wikics,lit,lit_cl,-1,0,D1 learnable,86.04,83.26,81.68,468,1,12701,,,False
+wikics,lit,lit_cl,-1,0,mean single SAGE member,84.41,82.32000000000001,,468,1,12701,,,False
+wikics,lit,lit_cl,-1,1,D1 uniform (screened),85.19,83.15,81.65,468,1,12701,,,False
+wikics,lit,lit_cl,-1,1,D1 uniform,85.19,83.15,81.65,468,1,12701,,,False
+wikics,lit,lit_cl,-1,1,D1 learnable,85.42,83.19,81.78,468,1,12701,,,False
+wikics,lit,lit_cl,-1,1,mean single SAGE member,84.35,82.224,,468,1,12701,,,False
+wikics,lit,lit_carto,-1,0,D1 uniform (screened),84.91,83.41,82.06,1000,2,12701,,,False
+wikics,lit,lit_carto,-1,0,D1 uniform,84.91,83.41,82.06,1000,2,12701,,,False
+wikics,lit,lit_carto,-1,0,D1 learnable,85.53,82.86,81.33,1000,2,12701,,,False
+wikics,lit,lit_carto,-1,0,mean single SAGE member,84.16,82.39,,1000,2,12701,,,False
+wikics,lit,lit_carto,-1,1,D1 uniform (screened),85.13,83.55,82.04,1000,2,12701,,,False
+wikics,lit,lit_carto,-1,1,D1 uniform,85.13,83.55,82.04,1000,2,12701,,,False
+wikics,lit,lit_carto,-1,1,D1 learnable,85.42,83.46,81.85,1000,2,12701,,,False
+wikics,lit,lit_carto,-1,1,mean single SAGE member,84.308,82.41600000000001,,1000,2,12701,,,False
+wikics,lit,lit_galign,-1,0,D1 uniform (screened),85.47,83.26,81.81,595,2,12701,,,False
+wikics,lit,lit_galign,-1,0,D1 uniform,85.47,83.26,81.81,595,2,12701,,,False
+wikics,lit,lit_galign,-1,0,D1 learnable,86.38,83.46,82.11,595,2,12701,,,False
+wikics,lit,lit_galign,-1,0,mean single SAGE member,84.90599999999999,82.116,,595,2,12701,,,False
+wikics,lit,lit_galign,-1,1,D1 uniform (screened),85.98,83.6,82.44,595,2,12701,,,False
+wikics,lit,lit_galign,-1,1,D1 uniform,85.98,83.6,82.44,595,2,12701,,,False
+wikics,lit,lit_galign,-1,1,D1 learnable,86.6,83.53,82.21,595,2,12701,,,False
+wikics,lit,lit_galign,-1,1,mean single SAGE member,85.076,82.474,,595,2,12701,,,False
+wikics,lit,lit_smallloss,-1,0,D1 uniform (screened),85.19,83.55,82.16,700,1,12701,,,False
+wikics,lit,lit_smallloss,-1,0,D1 uniform,85.19,83.55,82.16,700,1,12701,,,False
+wikics,lit,lit_smallloss,-1,0,D1 learnable,85.7,83.27,81.97,700,1,12701,,,False
+wikics,lit,lit_smallloss,-1,0,mean single SAGE member,84.454,82.518,,700,1,12701,,,False
+wikics,lit,lit_smallloss,-1,1,D1 uniform (screened),85.25,83.62,82.24,700,1,12701,,,False
+wikics,lit,lit_smallloss,-1,1,D1 uniform,85.25,83.62,82.24,700,1,12701,,,False
+wikics,lit,lit_smallloss,-1,1,D1 learnable,85.75,83.72,82.26,700,1,12701,,,False
+wikics,lit,lit_smallloss,-1,1,mean single SAGE member,84.498,82.532,,700,1,12701,,,False
+wikics,lit,lit_upl,-1,0,D1 uniform (screened),85.13,83.34,82.02,735,1,12701,,,False
+wikics,lit,lit_upl,-1,0,D1 uniform,85.13,83.34,82.02,735,1,12701,,,False
+wikics,lit,lit_upl,-1,0,D1 learnable,85.7,83.44,82.11,735,1,12701,,,False
+wikics,lit,lit_upl,-1,0,mean single SAGE member,84.464,81.92999999999999,,735,1,12701,,,False
+wikics,lit,lit_upl,-1,1,D1 uniform (screened),85.13,83.63,82.14,740,1,12701,,,False
+wikics,lit,lit_upl,-1,1,D1 uniform,85.13,83.63,82.14,740,1,12701,,,False
+wikics,lit,lit_upl,-1,1,D1 learnable,85.47,83.5,81.91,740,1,12701,,,False
+wikics,lit,lit_upl,-1,1,mean single SAGE member,84.52000000000001,82.50800000000001,,740,1,12701,,,False
+wikics,lit,lit_peer,-1,0,D1 uniform (screened),85.19,83.31,82.06,604,1,12701,,,False
+wikics,lit,lit_peer,-1,0,D1 uniform,85.19,83.31,82.06,604,1,12701,,,False
+wikics,lit,lit_peer,-1,0,D1 learnable,85.92,83.27,81.85,604,1,12701,,,False
+wikics,lit,lit_peer,-1,0,mean single SAGE member,84.376,82.144,,604,1,12701,,,False
+wikics,lit,lit_peer,-1,1,D1 uniform (screened),84.96,83.5,82.11,604,1,12701,,,False
+wikics,lit,lit_peer,-1,1,D1 uniform,84.96,83.5,82.11,604,1,12701,,,False
+wikics,lit,lit_peer,-1,1,D1 learnable,85.25,83.51,81.85,604,1,12701,,,False
+wikics,lit,lit_peer,-1,1,mean single SAGE member,84.432,82.522,,604,1,12701,,,False
+wikics,lit,lit_flex,-1,0,D1 uniform (screened),85.3,83.58,82.38,602,1,12701,,,False
+wikics,lit,lit_flex,-1,0,D1 uniform,85.3,83.58,82.38,602,1,12701,,,False
+wikics,lit,lit_flex,-1,0,D1 learnable,85.75,83.29,82.03,602,1,12701,,,False
+wikics,lit,lit_flex,-1,0,mean single SAGE member,84.55799999999999,82.678,,602,1,12701,,,False
+wikics,lit,lit_flex,-1,1,D1 uniform (screened),85.3,83.8,82.36,602,1,12701,,,False
+wikics,lit,lit_flex,-1,1,D1 uniform,85.3,83.8,82.36,602,1,12701,,,False
+wikics,lit,lit_flex,-1,1,D1 learnable,85.75,83.72,82.2,602,1,12701,,,False
+wikics,lit,lit_flex,-1,1,mean single SAGE member,84.636,82.28200000000001,,602,1,12701,,,False
+wikics,lit,lit_disc,-1,0,D1 uniform (screened),85.25,83.62,82.18,700,1,12701,,,False
+wikics,lit,lit_disc,-1,0,D1 uniform,85.25,83.62,82.18,700,1,12701,,,False
+wikics,lit,lit_disc,-1,0,D1 learnable,86.09,83.63,82.35,700,1,12701,,,False
+wikics,lit,lit_disc,-1,0,mean single SAGE member,84.4,82.074,,700,1,12701,,,False
+wikics,lit,lit_disc,-1,1,D1 uniform (screened),85.25,83.34,82.1,700,1,12701,,,False
+wikics,lit,lit_disc,-1,1,D1 uniform,85.25,83.34,82.1,700,1,12701,,,False
+wikics,lit,lit_disc,-1,1,D1 learnable,85.92,83.44,82.13,700,1,12701,,,False
+wikics,lit,lit_disc,-1,1,mean single SAGE member,84.69200000000001,82.154,,700,1,12701,,,False
+wikics,lit,lit_conf,-1,0,D1 uniform (screened),84.96,83.29,81.98,809,1,12701,,,False
+wikics,lit,lit_conf,-1,0,D1 uniform,84.96,83.29,81.98,809,1,12701,,,False
+wikics,lit,lit_conf,-1,0,D1 learnable,85.81,83.21,81.84,809,1,12701,,,False
+wikics,lit,lit_conf,-1,0,mean single SAGE member,84.26,82.30199999999999,,809,1,12701,,,False
+wikics,lit,lit_conf,-1,1,D1 uniform (screened),85.02,83.21,81.67,809,1,12701,,,False
+wikics,lit,lit_conf,-1,1,D1 uniform,85.02,83.21,81.67,809,1,12701,,,False
+wikics,lit,lit_conf,-1,1,D1 learnable,85.81,83.17,81.67,809,1,12701,,,False
+wikics,lit,lit_conf,-1,1,mean single SAGE member,84.536,82.494,,809,1,12701,,,False
+wikics,lit,lit_riskctl,-1,0,D1 uniform (screened),84.85,83.24,81.67,909,1,12701,0.27335755007128604,0.9432548689652617,False
+wikics,lit,lit_riskctl,-1,0,D1 uniform,84.85,83.24,81.67,909,1,12701,0.27335755007128604,0.9432548689652617,False
+wikics,lit,lit_riskctl,-1,0,D1 learnable,85.53,82.81,81.06,909,1,12701,0.27335755007128604,0.9432548689652617,False
+wikics,lit,lit_riskctl,-1,0,mean single SAGE member,84.29400000000001,82.616,,909,1,12701,0.27335755007128604,0.9432548689652617,False
+wikics,lit,lit_riskctl,-1,1,D1 uniform (screened),85.02,83.7,82.28,922,1,12701,0.25907239251115277,0.9458793664265643,False
+wikics,lit,lit_riskctl,-1,1,D1 uniform,85.02,83.7,82.28,922,1,12701,0.25907239251115277,0.9458793664265643,False
+wikics,lit,lit_riskctl,-1,1,D1 learnable,85.7,83.75,82.24,922,1,12701,0.25907239251115277,0.9458793664265643,False
+wikics,lit,lit_riskctl,-1,1,mean single SAGE member,84.53200000000001,82.486,,922,1,12701,0.25907239251115277,0.9458793664265643,False
+wikics,own,own_viewdis,-1,0,D1 uniform (screened),84.96,83.44,82.03,700,1,12701,,,False
+wikics,own,own_viewdis,-1,0,D1 uniform,84.96,83.44,82.03,700,1,12701,,,False
+wikics,own,own_viewdis,-1,0,D1 learnable,85.59,83.31,81.86,700,1,12701,,,False
+wikics,own,own_viewdis,-1,0,mean single SAGE member,84.306,82.164,,700,1,12701,,,False
+wikics,own,own_viewdis,-1,1,D1 uniform (screened),85.25,83.68,82.22,700,1,12701,,,False
+wikics,own,own_viewdis,-1,1,D1 uniform,85.25,83.68,82.22,700,1,12701,,,False
+wikics,own,own_viewdis,-1,1,D1 learnable,85.7,83.7,82.28,700,1,12701,,,False
+wikics,own,own_viewdis,-1,1,mean single SAGE member,84.41,82.502,,700,1,12701,,,False
+wikics,own,own_attn,-1,0,D1 uniform (screened),85.13,83.63,82.21,614,1,12701,,,False
+wikics,own,own_attn,-1,0,D1 uniform,85.13,83.63,82.21,614,1,12701,,,False
+wikics,own,own_attn,-1,0,D1 learnable,85.87,83.36,81.84,614,1,12701,,,False
+wikics,own,own_attn,-1,0,mean single SAGE member,84.532,82.51599999999999,,614,1,12701,,,False
+wikics,own,own_attn,-1,1,D1 uniform (screened),84.96,83.62,82.19,614,1,12701,,,False
+wikics,own,own_attn,-1,1,D1 uniform,84.96,83.62,82.19,614,1,12701,,,False
+wikics,own,own_attn,-1,1,D1 learnable,85.53,83.62,82.21,614,1,12701,,,False
+wikics,own,own_attn,-1,1,mean single SAGE member,84.434,82.338,,614,1,12701,,,False
+wikics,own,own_bandit,-1,0,D1 uniform (screened),85.02,83.36,82.04,600,1,12701,,,False
+wikics,own,own_bandit,-1,0,D1 uniform,85.02,83.36,82.04,600,1,12701,,,False
+wikics,own,own_bandit,-1,0,D1 learnable,85.7,83.32,81.88,600,1,12701,,,False
+wikics,own,own_bandit,-1,0,mean single SAGE member,84.396,82.45599999999999,,600,1,12701,,,False
+wikics,own,own_bandit,-1,1,D1 uniform (screened),85.25,83.29,81.83,600,1,12701,,,False
+wikics,own,own_bandit,-1,1,D1 uniform,85.25,83.29,81.83,600,1,12701,,,False
+wikics,own,own_bandit,-1,1,D1 learnable,85.42,83.09,81.64,600,1,12701,,,False
+wikics,own,own_bandit,-1,1,mean single SAGE member,84.45599999999999,82.172,,600,1,12701,,,False
+wikics,own,own_calcls,-1,0,D1 uniform (screened),85.13,83.02,81.62,418,0,12701,,,False
+wikics,own,own_calcls,-1,0,D1 uniform,85.13,83.02,81.62,418,0,12701,,,False
+wikics,own,own_calcls,-1,0,D1 learnable,85.53,82.85,81.47,418,0,12701,,,False
+wikics,own,own_calcls,-1,0,mean single SAGE member,84.21600000000001,82.046,,418,0,12701,,,False
+wikics,own,own_calcls,-1,1,D1 uniform (screened),85.02,83.0,81.45,418,0,12701,,,False
+wikics,own,own_calcls,-1,1,D1 uniform,85.02,83.0,81.45,418,0,12701,,,False
+wikics,own,own_calcls,-1,1,D1 learnable,85.59,83.1,81.55,418,0,12701,,,False
+wikics,own,own_calcls,-1,1,mean single SAGE member,84.22800000000001,82.128,,418,0,12701,,,False
+wikics,own,own_verifier_w,-1,0,D1 uniform (screened),84.96,83.03,81.73,1000,2,12701,0.27335755007128604,0.9432548689652617,False
+wikics,own,own_verifier_w,-1,0,D1 uniform,84.96,83.03,81.73,1000,2,12701,0.27335755007128604,0.9432548689652617,False
+wikics,own,own_verifier_w,-1,0,D1 learnable,85.59,83.41,82.05,1000,2,12701,0.27335755007128604,0.9432548689652617,False
+wikics,own,own_verifier_w,-1,0,mean single SAGE member,84.25,82.154,,1000,2,12701,0.27335755007128604,0.9432548689652617,False
+wikics,own,own_verifier_w,-1,1,D1 uniform (screened),85.36,83.84,82.43,1000,2,12701,0.25907239251115277,0.9458793664265643,False
+wikics,own,own_verifier_w,-1,1,D1 uniform,85.36,83.84,82.43,1000,2,12701,0.25907239251115277,0.9458793664265643,False
+wikics,own,own_verifier_w,-1,1,D1 learnable,85.81,83.91,82.52,1000,2,12701,0.25907239251115277,0.9458793664265643,False
+wikics,own,own_verifier_w,-1,1,mean single SAGE member,84.54400000000001,82.526,,1000,2,12701,0.25907239251115277,0.9458793664265643,False
+wikics,diva,diva_mi,-1,0,D1 uniform (screened),85.19,83.36,81.58,465,2325,12701,,,False
+wikics,diva,diva_mi,-1,0,D1 uniform,85.19,83.36,81.58,465,2325,12701,,,False
+wikics,diva,diva_mi,-1,0,D1 learnable,85.47,82.78,81.42,465,2325,12701,,,False
+wikics,diva,diva_mi,-1,0,mean single SAGE member,84.45599999999999,82.298,,465,2325,12701,,,False
+wikics,diva,diva_mi,-1,1,D1 uniform (screened),84.96,83.15,81.42,465,2325,12701,,,False
+wikics,diva,diva_mi,-1,1,D1 uniform,84.96,83.15,81.42,465,2325,12701,,,False
+wikics,diva,diva_mi,-1,1,D1 learnable,85.47,83.24,81.5,465,2325,12701,,,False
+wikics,diva,diva_mi,-1,1,mean single SAGE member,84.284,82.288,,465,2325,12701,,,False
+wikics,diva,diva_mi_nosoft,-1,0,D1 uniform (screened),85.19,83.32,81.66,465,2325,12701,,,False
+wikics,diva,diva_mi_nosoft,-1,0,D1 uniform,85.19,83.32,81.66,465,2325,12701,,,False
+wikics,diva,diva_mi_nosoft,-1,0,D1 learnable,85.64,83.24,81.56,465,2325,12701,,,False
+wikics,diva,diva_mi_nosoft,-1,0,mean single SAGE member,84.43199999999999,82.236,,465,2325,12701,,,False
+wikics,diva,diva_mi_nosoft,-1,1,D1 uniform (screened),85.02,83.07,81.31,465,2325,12701,,,False
+wikics,diva,diva_mi_nosoft,-1,1,D1 uniform,85.02,83.07,81.31,465,2325,12701,,,False
+wikics,diva,diva_mi_nosoft,-1,1,D1 learnable,85.19,82.97,81.19,465,2325,12701,,,False
+wikics,diva,diva_mi_nosoft,-1,1,mean single SAGE member,84.512,82.042,,465,2325,12701,,,False
+wikics,diva,diva_mi_noedge,-1,0,D1 uniform (screened),85.08,82.85,81.41,465,1,12701,,,False
+wikics,diva,diva_mi_noedge,-1,0,D1 uniform,85.08,82.85,81.41,465,1,12701,,,False
+wikics,diva,diva_mi_noedge,-1,0,D1 learnable,85.42,82.59,81.22,465,1,12701,,,False
+wikics,diva,diva_mi_noedge,-1,0,mean single SAGE member,84.48800000000001,82.196,,465,1,12701,,,False
+wikics,diva,diva_mi_noedge,-1,1,D1 uniform (screened),85.08,83.12,81.72,465,1,12701,,,False
+wikics,diva,diva_mi_noedge,-1,1,D1 uniform,85.08,83.12,81.72,465,1,12701,,,False
+wikics,diva,diva_mi_noedge,-1,1,D1 learnable,85.7,83.14,81.53,465,1,12701,,,False
+wikics,diva,diva_mi_noedge,-1,1,mean single SAGE member,84.34,82.166,,465,1,12701,,,False
+wikics,diva,diva_full,-1,0,D1 uniform (screened),85.87,83.84,82.54,909,3898,12701,0.27335755007128604,0.9432548689652617,False
+wikics,diva,diva_full,-1,0,D1 uniform,85.87,83.84,82.54,909,3898,12701,0.27335755007128604,0.9432548689652617,False
+wikics,diva,diva_full,-1,0,D1 learnable,85.98,83.79,82.41,909,3898,12701,0.27335755007128604,0.9432548689652617,False
+wikics,diva,diva_full,-1,0,mean single SAGE member,85.17999999999999,83.126,,909,3898,12701,0.27335755007128604,0.9432548689652617,False
+wikics,diva,diva_full,-1,1,D1 uniform (screened),85.75,83.72,82.43,922,3963,12701,0.25907239251115277,0.9458793664265643,False
+wikics,diva,diva_full,-1,1,D1 uniform,85.75,83.72,82.43,922,3963,12701,0.25907239251115277,0.9458793664265643,False
+wikics,diva,diva_full,-1,1,D1 learnable,85.92,83.85,82.54,922,3963,12701,0.25907239251115277,0.9458793664265643,False
+wikics,diva,diva_full,-1,1,mean single SAGE member,85.088,82.936,,922,3963,12701,0.25907239251115277,0.9458793664265643,False

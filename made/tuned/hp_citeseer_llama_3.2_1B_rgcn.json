@@ -1,0 +1,13 @@
+{
+ "best": {
+  "hidden_dim": 64,
+  "num_layers": 2,
+  "dropout": 0.7,
+  "lr": 0.005,
+  "weight_decay": 0.005,
+  "epochs": 200,
+  "early_stop": 50,
+  "batch_norm": 0
+ },
+ "val": 77.39375000000001
+}

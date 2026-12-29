@@ -1,0 +1,146 @@
+{
+ "best": {
+  "detector": "hybrid",
+  "alpha": 0.5,
+  "p": 0.0
+ },
+ "val": 90.00187500000001,
+ "grid": [
+  {
+   "detector": "none",
+   "alpha": NaN,
+   "p": 0.0,
+   "val": 90.00187500000001
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 5.0,
+   "val": 89.70250000000001
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 5.0,
+   "val": 89.54124999999999
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 5.0,
+   "val": 89.53999999999999
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 5.0,
+   "val": 89.391875
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 10.0,
+   "val": 89.240625
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 10.0,
+   "val": 89.19437500000001
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 5.0,
+   "val": 89.136875
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 10.0,
+   "val": 88.953125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 10.0,
+   "val": 88.89437500000001
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 10.0,
+   "val": 88.58437500000001
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 20.0,
+   "val": 88.38625
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 20.0,
+   "val": 88.225
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 20.0,
+   "val": 88.179375
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 20.0,
+   "val": 88.133125
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 20.0,
+   "val": 87.799375
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 30.0,
+   "val": 87.38374999999999
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 30.0,
+   "val": 87.13125
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 30.0,
+   "val": 86.91125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 30.0,
+   "val": 86.866875
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 30.0,
+   "val": 86.86625000000001
+  }
+ ],
+ "noises": [
+  "none",
+  "random:0.2"
+ ],
+ "seeds": [
+  42,
+  43,
+  44,
+  45
+ ]
+}

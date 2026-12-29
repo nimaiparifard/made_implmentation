@@ -1,0 +1,65 @@
+dataset,cfg,repeat,val,test,extra_edges,edge_rule,cos_thr,ep_thr,top_k,mode
+reddit,knn,0,54.32,54.28,19605,knn,0.9,0.7,5,plain
+reddit,knn,1,59.56,60.33,19605,knn,0.9,0.7,5,plain
+reddit,noedge,0,53.86,54.66,0,knn,0.9,0.7,5,plain+noedge
+reddit,noedge,1,50.78,50.86,0,knn,0.9,0.7,5,plain+noedge
+reddit,cos cos>0.7 ep>0.7 k=5,0,54.32,54.28,19605,cos,0.7,0.7,5,plain
+reddit,cos cos>0.7 ep>0.7 k=5,1,59.56,60.33,19605,cos,0.7,0.7,5,plain
+reddit,cos cos>0.7 ep>0.7 k=10,0,58.74,59.87,39210,cos,0.7,0.7,10,plain
+reddit,cos cos>0.7 ep>0.7 k=10,1,57.21,56.88,39210,cos,0.7,0.7,10,plain
+reddit,cos cos>0.9 ep>0.7 k=5,0,59.71,59.71,18454,cos,0.9,0.7,5,plain
+reddit,cos cos>0.9 ep>0.7 k=5,1,51.48,51.77,18454,cos,0.9,0.7,5,plain
+reddit,cos cos>0.9 ep>0.7 k=10,0,53.58,53.78,35605,cos,0.9,0.7,10,plain
+reddit,cos cos>0.9 ep>0.7 k=10,1,58.55,58.82,35605,cos,0.9,0.7,10,plain
+reddit,ep cos>0.9 ep>0.7 k=5,0,60.35,59.87,19605,ep,0.9,0.7,5,plain
+reddit,ep cos>0.9 ep>0.7 k=5,1,54.56,54.54,19605,ep,0.9,0.7,5,plain
+reddit,ep cos>0.9 ep>0.7 k=10,0,60.41,60.55,39210,ep,0.9,0.7,10,plain
+reddit,ep cos>0.9 ep>0.7 k=10,1,59.62,59.79,39210,ep,0.9,0.7,10,plain
+reddit,hybrid cos>0.7 ep>0.5 k=5,0,57.67,57.67,1,hybrid,0.7,0.5,5,plain
+reddit,hybrid cos>0.7 ep>0.5 k=5,1,56.66,57.64,1,hybrid,0.7,0.5,5,plain
+reddit,hybrid cos>0.7 ep>0.5 k=10,0,51.11,51.35,3,hybrid,0.7,0.5,10,plain
+reddit,hybrid cos>0.7 ep>0.5 k=10,1,50.75,50.89,3,hybrid,0.7,0.5,10,plain
+reddit,hybrid cos>0.7 ep>0.7 k=5,0,57.67,57.67,1,hybrid,0.7,0.7,5,plain
+reddit,hybrid cos>0.7 ep>0.7 k=5,1,56.66,57.64,1,hybrid,0.7,0.7,5,plain
+reddit,hybrid cos>0.7 ep>0.7 k=10,0,51.11,51.35,3,hybrid,0.7,0.7,10,plain
+reddit,hybrid cos>0.7 ep>0.7 k=10,1,50.75,50.89,3,hybrid,0.7,0.7,10,plain
+reddit,hybrid cos>0.9 ep>0.5 k=5,0,57.67,57.67,1,hybrid,0.9,0.5,5,plain
+reddit,hybrid cos>0.9 ep>0.5 k=5,1,56.66,57.64,1,hybrid,0.9,0.5,5,plain
+reddit,hybrid cos>0.9 ep>0.5 k=10,0,51.11,51.35,3,hybrid,0.9,0.5,10,plain
+reddit,hybrid cos>0.9 ep>0.5 k=10,1,50.75,50.89,3,hybrid,0.9,0.5,10,plain
+reddit,hybrid cos>0.9 ep>0.7 k=5,0,57.67,57.67,1,hybrid,0.9,0.7,5,plain
+reddit,hybrid cos>0.9 ep>0.7 k=5,1,56.66,57.64,1,hybrid,0.9,0.7,5,plain
+reddit,hybrid cos>0.9 ep>0.7 k=10,0,51.11,51.35,3,hybrid,0.9,0.7,10,plain
+reddit,hybrid cos>0.9 ep>0.7 k=10,1,50.75,50.89,3,hybrid,0.9,0.7,10,plain
+computer,knn,0,79.74,80.01,5515,knn,0.9,0.7,5,plain
+computer,knn,1,81.62,81.71,5515,knn,0.9,0.7,5,plain
+computer,noedge,0,81.29,81.61,0,knn,0.9,0.7,5,plain+noedge
+computer,noedge,1,79.01,79.77,0,knn,0.9,0.7,5,plain+noedge
+computer,cos cos>0.7 ep>0.7 k=5,0,79.74,80.01,5515,cos,0.7,0.7,5,plain
+computer,cos cos>0.7 ep>0.7 k=5,1,81.62,81.71,5515,cos,0.7,0.7,5,plain
+computer,cos cos>0.7 ep>0.7 k=10,0,69.52,70.07,11030,cos,0.7,0.7,10,plain
+computer,cos cos>0.7 ep>0.7 k=10,1,82.53,83.04,11030,cos,0.7,0.7,10,plain
+computer,cos cos>0.9 ep>0.7 k=5,0,74.22,74.21,5510,cos,0.9,0.7,5,plain
+computer,cos cos>0.9 ep>0.7 k=5,1,82.59,82.76,5510,cos,0.9,0.7,5,plain
+computer,cos cos>0.9 ep>0.7 k=10,0,69.49,70.04,11003,cos,0.9,0.7,10,plain
+computer,cos cos>0.9 ep>0.7 k=10,1,81.86,81.87,11003,cos,0.9,0.7,10,plain
+computer,ep cos>0.9 ep>0.7 k=5,0,80.44,81.06,5515,ep,0.9,0.7,5,plain
+computer,ep cos>0.9 ep>0.7 k=5,1,80.61,81.27,5515,ep,0.9,0.7,5,plain
+computer,ep cos>0.9 ep>0.7 k=10,0,79.26,79.73,11030,ep,0.9,0.7,10,plain
+computer,ep cos>0.9 ep>0.7 k=10,1,62.77,62.76,11030,ep,0.9,0.7,10,plain
+computer,hybrid cos>0.7 ep>0.5 k=5,0,64.11,64.43,27,hybrid,0.7,0.5,5,plain
+computer,hybrid cos>0.7 ep>0.5 k=5,1,78.88,79.21,27,hybrid,0.7,0.5,5,plain
+computer,hybrid cos>0.7 ep>0.5 k=10,0,78.94,79.42,61,hybrid,0.7,0.5,10,plain
+computer,hybrid cos>0.7 ep>0.5 k=10,1,79.71,79.8,61,hybrid,0.7,0.5,10,plain
+computer,hybrid cos>0.7 ep>0.7 k=5,0,64.11,64.43,27,hybrid,0.7,0.7,5,plain
+computer,hybrid cos>0.7 ep>0.7 k=5,1,78.88,79.21,27,hybrid,0.7,0.7,5,plain
+computer,hybrid cos>0.7 ep>0.7 k=10,0,78.94,79.42,61,hybrid,0.7,0.7,10,plain
+computer,hybrid cos>0.7 ep>0.7 k=10,1,79.71,79.8,61,hybrid,0.7,0.7,10,plain
+computer,hybrid cos>0.9 ep>0.5 k=5,0,64.11,64.43,27,hybrid,0.9,0.5,5,plain
+computer,hybrid cos>0.9 ep>0.5 k=5,1,78.88,79.21,27,hybrid,0.9,0.5,5,plain
+computer,hybrid cos>0.9 ep>0.5 k=10,0,78.94,79.42,61,hybrid,0.9,0.5,10,plain
+computer,hybrid cos>0.9 ep>0.5 k=10,1,79.71,79.8,61,hybrid,0.9,0.5,10,plain
+computer,hybrid cos>0.9 ep>0.7 k=5,0,64.11,64.43,27,hybrid,0.9,0.7,5,plain
+computer,hybrid cos>0.9 ep>0.7 k=5,1,78.88,79.21,27,hybrid,0.9,0.7,5,plain
+computer,hybrid cos>0.9 ep>0.7 k=10,0,78.94,79.42,61,hybrid,0.9,0.7,10,plain
+computer,hybrid cos>0.9 ep>0.7 k=10,1,79.71,79.8,61,hybrid,0.9,0.7,10,plain

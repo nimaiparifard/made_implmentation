@@ -1,0 +1,65 @@
+dataset,cfg,repeat,val,test,extra_edges,edge_rule,cos_thr,ep_thr,top_k,mode
+pubmed,knn,0,85.0,82.62,2250,knn,0.9,0.7,5,plain
+pubmed,knn,1,85.6,82.08,2250,knn,0.9,0.7,5,plain
+pubmed,noedge,0,87.6,86.27,0,knn,0.9,0.7,5,plain+noedge
+pubmed,noedge,1,87.8,86.15,0,knn,0.9,0.7,5,plain+noedge
+pubmed,cos cos>0.7 ep>0.7 k=5,0,85.4,82.61,2250,cos,0.7,0.7,5,plain
+pubmed,cos cos>0.7 ep>0.7 k=5,1,85.8,81.69,2250,cos,0.7,0.7,5,plain
+pubmed,cos cos>0.7 ep>0.7 k=10,0,83.4,82.0,4500,cos,0.7,0.7,10,plain
+pubmed,cos cos>0.7 ep>0.7 k=10,1,85.6,82.91,4500,cos,0.7,0.7,10,plain
+pubmed,cos cos>0.9 ep>0.7 k=5,0,84.0,81.98,2103,cos,0.9,0.7,5,plain
+pubmed,cos cos>0.9 ep>0.7 k=5,1,82.6,81.83,2103,cos,0.9,0.7,5,plain
+pubmed,cos cos>0.9 ep>0.7 k=10,0,84.8,83.07,4012,cos,0.9,0.7,10,plain
+pubmed,cos cos>0.9 ep>0.7 k=10,1,83.2,81.05,4012,cos,0.9,0.7,10,plain
+pubmed,ep cos>0.9 ep>0.7 k=5,0,87.4,86.33,2193,ep,0.9,0.7,5,plain
+pubmed,ep cos>0.9 ep>0.7 k=5,1,83.6,84.08,2193,ep,0.9,0.7,5,plain
+pubmed,ep cos>0.9 ep>0.7 k=10,0,80.8,79.69,4499,ep,0.9,0.7,10,plain
+pubmed,ep cos>0.9 ep>0.7 k=10,1,77.4,71.19,4499,ep,0.9,0.7,10,plain
+pubmed,hybrid cos>0.7 ep>0.5 k=5,0,87.6,86.21,0,hybrid,0.7,0.5,5,plain
+pubmed,hybrid cos>0.7 ep>0.5 k=5,1,88.0,86.02,0,hybrid,0.7,0.5,5,plain
+pubmed,hybrid cos>0.7 ep>0.5 k=10,0,87.0,86.28,0,hybrid,0.7,0.5,10,plain
+pubmed,hybrid cos>0.7 ep>0.5 k=10,1,87.6,85.22,0,hybrid,0.7,0.5,10,plain
+pubmed,hybrid cos>0.7 ep>0.7 k=5,0,86.0,85.71,0,hybrid,0.7,0.7,5,plain
+pubmed,hybrid cos>0.7 ep>0.7 k=5,1,88.0,86.15,0,hybrid,0.7,0.7,5,plain
+pubmed,hybrid cos>0.7 ep>0.7 k=10,0,86.6,86.09,1,hybrid,0.7,0.7,10,plain
+pubmed,hybrid cos>0.7 ep>0.7 k=10,1,87.0,83.59,1,hybrid,0.7,0.7,10,plain
+pubmed,hybrid cos>0.9 ep>0.5 k=5,0,87.4,85.76,0,hybrid,0.9,0.5,5,plain
+pubmed,hybrid cos>0.9 ep>0.5 k=5,1,88.6,85.04,0,hybrid,0.9,0.5,5,plain
+pubmed,hybrid cos>0.9 ep>0.5 k=10,0,87.8,85.57,0,hybrid,0.9,0.5,10,plain
+pubmed,hybrid cos>0.9 ep>0.5 k=10,1,87.8,85.81,0,hybrid,0.9,0.5,10,plain
+pubmed,hybrid cos>0.9 ep>0.7 k=5,0,87.4,85.21,1,hybrid,0.9,0.7,5,plain
+pubmed,hybrid cos>0.9 ep>0.7 k=5,1,87.2,86.04,1,hybrid,0.9,0.7,5,plain
+pubmed,hybrid cos>0.9 ep>0.7 k=10,0,85.6,85.86,2,hybrid,0.9,0.7,10,plain
+pubmed,hybrid cos>0.9 ep>0.7 k=10,1,87.2,86.16,2,hybrid,0.9,0.7,10,plain
+wikics,knn,0,83.78,82.06,5000,knn,0.9,0.7,5,plain
+wikics,knn,1,83.78,82.2,5000,knn,0.9,0.7,5,plain
+wikics,noedge,0,84.4,82.71,0,knn,0.9,0.7,5,plain+noedge
+wikics,noedge,1,84.74,82.97,0,knn,0.9,0.7,5,plain+noedge
+wikics,cos cos>0.7 ep>0.7 k=5,0,83.72,82.18,5000,cos,0.7,0.7,5,plain
+wikics,cos cos>0.7 ep>0.7 k=5,1,83.78,82.2,5000,cos,0.7,0.7,5,plain
+wikics,cos cos>0.7 ep>0.7 k=10,0,84.17,82.09,10000,cos,0.7,0.7,10,plain
+wikics,cos cos>0.7 ep>0.7 k=10,1,83.55,82.08,10000,cos,0.7,0.7,10,plain
+wikics,cos cos>0.9 ep>0.7 k=5,0,84.28,82.49,4737,cos,0.9,0.7,5,plain
+wikics,cos cos>0.9 ep>0.7 k=5,1,83.78,82.25,4737,cos,0.9,0.7,5,plain
+wikics,cos cos>0.9 ep>0.7 k=10,0,84.17,82.4,9063,cos,0.9,0.7,10,plain
+wikics,cos cos>0.9 ep>0.7 k=10,1,83.49,81.91,9063,cos,0.9,0.7,10,plain
+wikics,ep cos>0.9 ep>0.7 k=5,0,84.17,82.25,4908,ep,0.9,0.7,5,plain
+wikics,ep cos>0.9 ep>0.7 k=5,1,84.0,82.09,4908,ep,0.9,0.7,5,plain
+wikics,ep cos>0.9 ep>0.7 k=10,0,84.23,82.5,9793,ep,0.9,0.7,10,plain
+wikics,ep cos>0.9 ep>0.7 k=10,1,84.45,82.37,9793,ep,0.9,0.7,10,plain
+wikics,hybrid cos>0.7 ep>0.5 k=5,0,84.4,82.69,1,hybrid,0.7,0.5,5,plain
+wikics,hybrid cos>0.7 ep>0.5 k=5,1,84.57,82.79,1,hybrid,0.7,0.5,5,plain
+wikics,hybrid cos>0.7 ep>0.5 k=10,0,84.57,82.62,2,hybrid,0.7,0.5,10,plain
+wikics,hybrid cos>0.7 ep>0.5 k=10,1,84.68,82.71,2,hybrid,0.7,0.5,10,plain
+wikics,hybrid cos>0.7 ep>0.7 k=5,0,84.4,82.49,2,hybrid,0.7,0.7,5,plain
+wikics,hybrid cos>0.7 ep>0.7 k=5,1,84.51,82.54,2,hybrid,0.7,0.7,5,plain
+wikics,hybrid cos>0.7 ep>0.7 k=10,0,84.57,82.64,10,hybrid,0.7,0.7,10,plain
+wikics,hybrid cos>0.7 ep>0.7 k=10,1,84.68,82.81,10,hybrid,0.7,0.7,10,plain
+wikics,hybrid cos>0.9 ep>0.5 k=5,0,84.4,82.69,1,hybrid,0.9,0.5,5,plain
+wikics,hybrid cos>0.9 ep>0.5 k=5,1,84.57,82.79,1,hybrid,0.9,0.5,5,plain
+wikics,hybrid cos>0.9 ep>0.5 k=10,0,84.57,82.62,2,hybrid,0.9,0.5,10,plain
+wikics,hybrid cos>0.9 ep>0.5 k=10,1,84.68,82.71,2,hybrid,0.9,0.5,10,plain
+wikics,hybrid cos>0.9 ep>0.7 k=5,0,84.4,82.49,2,hybrid,0.9,0.7,5,plain
+wikics,hybrid cos>0.9 ep>0.7 k=5,1,84.51,82.54,2,hybrid,0.9,0.7,5,plain
+wikics,hybrid cos>0.9 ep>0.7 k=10,0,84.57,82.69,10,hybrid,0.9,0.7,10,plain
+wikics,hybrid cos>0.9 ep>0.7 k=10,1,84.68,82.81,10,hybrid,0.9,0.7,10,plain

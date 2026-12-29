@@ -1,0 +1,97 @@
+dataset,llm,seed,method,val,test,f1,cfg
+cora,gemma2_2B,42,D1 uniform,89.85,89.85,89.23,
+cora,gemma2_2B,42,D1 learnable,90.77,89.85,89.6,
+cora,gemma2_2B,42,library uniform (68),89.67,89.85,88.84,
+cora,gemma2_2B,42,global top-k by val,90.59,89.67,88.93,k=10
+cora,gemma2_2B,42,Caruana selection,90.22,89.48,87.97,
+cora,gemma2_2B,42,oracle (any member right),,97.78597950935364,,
+cora,gemma2_2B,42,"GLIDE (all axes, graph+feature)",91.7,90.04,89.68,"a=0.3,lam=1.0,kappa=4.0,topk8"
+cora,gemma2_2B,42,GLIDE graph-only region,91.7,90.04,89.68,"a=0.3,lam=1.0,kappa=4.0,topk8"
+cora,gemma2_2B,42,KNORA-like feature-only region,90.59,89.3,88.29,"a=0.1,lam=0.0,kappa=1.0,topk20"
+cora,gemma2_2B,42,"GLIDE, library = init only",90.77,89.67,89.32,"a=0.1,lam=0.0,kappa=4.0,topk2"
+cora,gemma2_2B,42,"GLIDE, library = init+encoder",91.14,88.93,88.1,"a=0.3,lam=1.0,kappa=4.0,topk3"
+cora,gemma2_2B,42,"GLIDE, library = init+encoder+view",91.14,88.75,87.77,"a=0.3,lam=1.0,kappa=4.0,topk3"
+cora,gemma2_2B,43,D1 uniform,92.8,86.72,85.17,
+cora,gemma2_2B,43,D1 learnable,93.36,86.9,85.1,
+cora,gemma2_2B,43,library uniform (68),93.36,87.82,86.27,
+cora,gemma2_2B,43,global top-k by val,94.1,87.64,85.99,k=20
+cora,gemma2_2B,43,Caruana selection,93.36,87.08,85.61,
+cora,gemma2_2B,43,oracle (any member right),,97.97047972679138,,
+cora,gemma2_2B,43,"GLIDE (all axes, graph+feature)",94.65,88.56,87.34,"a=0.1,lam=0.5,kappa=0.25,soft30"
+cora,gemma2_2B,43,GLIDE graph-only region,94.1,87.82,86.63,"a=0.1,lam=1.0,kappa=1.0,soft30"
+cora,gemma2_2B,43,KNORA-like feature-only region,94.46,88.38,86.75,"a=0.1,lam=0.0,kappa=1.0,soft30"
+cora,gemma2_2B,43,"GLIDE, library = init only",93.17,86.72,85.12,"a=0.1,lam=1.0,kappa=1.0,soft30"
+cora,gemma2_2B,43,"GLIDE, library = init+encoder",93.91,87.64,86.29,"a=0.1,lam=1.0,kappa=0.25,topk8"
+cora,gemma2_2B,43,"GLIDE, library = init+encoder+view",94.28,87.45,85.7,"a=0.1,lam=0.0,kappa=1.0,topk20"
+cora,gemma2_2B,44,D1 uniform,91.51,88.75,87.41,
+cora,gemma2_2B,44,D1 learnable,92.07,88.38,87.5,
+cora,gemma2_2B,44,library uniform (68),92.07,89.67,88.96,
+cora,gemma2_2B,44,global top-k by val,92.07,88.38,87.49,k=5
+cora,gemma2_2B,44,Caruana selection,91.51,89.3,88.35,
+cora,gemma2_2B,44,oracle (any member right),,97.41697311401367,,
+cora,gemma2_2B,44,"GLIDE (all axes, graph+feature)",92.62,88.56,87.7,"a=0.1,lam=0.0,kappa=4.0,topk8"
+cora,gemma2_2B,44,GLIDE graph-only region,92.44,88.93,87.99,"a=0.1,lam=1.0,kappa=1.0,topk8"
+cora,gemma2_2B,44,KNORA-like feature-only region,92.62,88.56,87.7,"a=0.1,lam=0.0,kappa=4.0,topk8"
+cora,gemma2_2B,44,"GLIDE, library = init only",91.88,88.56,87.28,"a=0.1,lam=1.0,kappa=1.0,soft30"
+cora,gemma2_2B,44,"GLIDE, library = init+encoder",92.25,90.04,89.31,"a=0.3,lam=0.5,kappa=1.0,topk8"
+cora,gemma2_2B,44,"GLIDE, library = init+encoder+view",92.62,88.19,87.0,"a=0.1,lam=0.0,kappa=4.0,topk8"
+cora,gemma2_2B,45,D1 uniform,90.22,89.48,87.89,
+cora,gemma2_2B,45,D1 learnable,91.14,90.41,88.83,
+cora,gemma2_2B,45,library uniform (68),90.59,91.14,89.97,
+cora,gemma2_2B,45,global top-k by val,91.7,90.04,88.86,k=5
+cora,gemma2_2B,45,Caruana selection,91.88,89.85,88.71,
+cora,gemma2_2B,45,oracle (any member right),,98.15497994422913,,
+cora,gemma2_2B,45,"GLIDE (all axes, graph+feature)",92.07,90.41,89.08,"a=0.1,lam=0.5,kappa=4.0,topk3"
+cora,gemma2_2B,45,GLIDE graph-only region,92.07,91.14,89.86,"a=0.1,lam=1.0,kappa=0.25,topk20"
+cora,gemma2_2B,45,KNORA-like feature-only region,91.7,90.77,89.57,"a=0.1,lam=0.0,kappa=4.0,topk3"
+cora,gemma2_2B,45,"GLIDE, library = init only",91.51,89.85,88.16,"a=0.1,lam=1.0,kappa=0.25,soft30"
+cora,gemma2_2B,45,"GLIDE, library = init+encoder",92.8,90.59,88.62,"a=0.1,lam=1.0,kappa=4.0,topk8"
+cora,gemma2_2B,45,"GLIDE, library = init+encoder+view",92.07,90.59,89.16,"a=0.1,lam=0.5,kappa=4.0,soft30"
+citeseer,gemma2_2B,42,D1 uniform,76.14,80.09,74.71,
+citeseer,gemma2_2B,42,D1 learnable,77.55,81.82,76.55,
+citeseer,gemma2_2B,42,library uniform (68),76.92,82.29,78.12,
+citeseer,gemma2_2B,42,global top-k by val,79.28,80.88,77.88,k=5
+citeseer,gemma2_2B,42,Caruana selection,76.92,81.03,75.21,
+citeseer,gemma2_2B,42,oracle (any member right),,93.73040795326233,,
+citeseer,gemma2_2B,42,"GLIDE (all axes, graph+feature)",79.28,81.03,77.05,"a=0.1,lam=1.0,kappa=0.25,topk3"
+citeseer,gemma2_2B,42,GLIDE graph-only region,79.28,81.03,77.05,"a=0.1,lam=1.0,kappa=0.25,topk3"
+citeseer,gemma2_2B,42,KNORA-like feature-only region,78.96,80.09,76.86,"a=0.1,lam=0.0,kappa=1.0,topk3"
+citeseer,gemma2_2B,42,"GLIDE, library = init only",77.39,81.19,75.84,"a=0.1,lam=0.5,kappa=4.0,topk2"
+citeseer,gemma2_2B,42,"GLIDE, library = init+encoder",79.43,79.94,75.8,"a=0.1,lam=0.5,kappa=1.0,topk3"
+citeseer,gemma2_2B,42,"GLIDE, library = init+encoder+view",78.96,81.66,78.01,"a=0.1,lam=0.5,kappa=0.25,topk3"
+citeseer,gemma2_2B,43,D1 uniform,79.28,78.21,74.05,
+citeseer,gemma2_2B,43,D1 learnable,79.91,78.37,74.17,
+citeseer,gemma2_2B,43,library uniform (68),80.22,76.96,71.83,
+citeseer,gemma2_2B,43,global top-k by val,81.63,77.9,73.76,k=20
+citeseer,gemma2_2B,43,Caruana selection,79.91,77.59,73.08,
+citeseer,gemma2_2B,43,oracle (any member right),,91.53604507446289,,
+citeseer,gemma2_2B,43,"GLIDE (all axes, graph+feature)",82.1,78.68,74.54,"a=0.1,lam=1.0,kappa=0.25,topk20"
+citeseer,gemma2_2B,43,GLIDE graph-only region,82.1,78.68,74.54,"a=0.1,lam=1.0,kappa=0.25,topk20"
+citeseer,gemma2_2B,43,KNORA-like feature-only region,81.32,77.43,73.16,"a=0.1,lam=0.0,kappa=0.25,topk8"
+citeseer,gemma2_2B,43,"GLIDE, library = init only",80.22,77.12,73.07,"a=0.5,lam=0.5,kappa=4.0,topk2"
+citeseer,gemma2_2B,43,"GLIDE, library = init+encoder",82.26,77.74,73.82,"a=0.3,lam=0.5,kappa=0.25,topk8"
+citeseer,gemma2_2B,43,"GLIDE, library = init+encoder+view",81.63,77.43,73.82,"a=0.1,lam=1.0,kappa=0.25,topk3"
+citeseer,gemma2_2B,44,D1 uniform,79.75,79.0,75.33,
+citeseer,gemma2_2B,44,D1 learnable,81.16,78.53,75.22,
+citeseer,gemma2_2B,44,library uniform (68),80.53,79.0,75.07,
+citeseer,gemma2_2B,44,global top-k by val,82.1,79.78,76.52,k=5
+citeseer,gemma2_2B,44,Caruana selection,80.69,79.31,75.56,
+citeseer,gemma2_2B,44,oracle (any member right),,92.31974482536316,,
+citeseer,gemma2_2B,44,"GLIDE (all axes, graph+feature)",82.42,79.62,75.67,"a=0.5,lam=1.0,kappa=4.0,topk8"
+citeseer,gemma2_2B,44,GLIDE graph-only region,82.42,79.62,75.67,"a=0.5,lam=1.0,kappa=4.0,topk8"
+citeseer,gemma2_2B,44,KNORA-like feature-only region,81.63,79.0,74.81,"a=0.1,lam=0.0,kappa=1.0,soft30"
+citeseer,gemma2_2B,44,"GLIDE, library = init only",80.53,78.21,74.38,"a=0.1,lam=1.0,kappa=0.25,topk2"
+citeseer,gemma2_2B,44,"GLIDE, library = init+encoder",81.32,77.43,73.67,"a=0.1,lam=0.0,kappa=0.25,topk8"
+citeseer,gemma2_2B,44,"GLIDE, library = init+encoder+view",82.89,79.78,76.16,"a=0.3,lam=0.5,kappa=4.0,topk8"
+citeseer,gemma2_2B,45,D1 uniform,78.02,77.12,71.75,
+citeseer,gemma2_2B,45,D1 learnable,78.96,77.74,70.63,
+citeseer,gemma2_2B,45,library uniform (68),78.96,78.68,73.4,
+citeseer,gemma2_2B,45,global top-k by val,79.91,77.27,72.12,k=10
+citeseer,gemma2_2B,45,Caruana selection,77.71,77.74,72.58,
+citeseer,gemma2_2B,45,oracle (any member right),,92.78996586799622,,
+citeseer,gemma2_2B,45,"GLIDE (all axes, graph+feature)",79.75,79.31,74.61,"a=0.1,lam=0.0,kappa=1.0,soft10"
+citeseer,gemma2_2B,45,GLIDE graph-only region,79.43,78.84,73.84,"a=0.5,lam=1.0,kappa=4.0,topk3"
+citeseer,gemma2_2B,45,KNORA-like feature-only region,79.75,79.31,74.61,"a=0.1,lam=0.0,kappa=1.0,soft10"
+citeseer,gemma2_2B,45,"GLIDE, library = init only",78.49,77.59,72.12,"a=0.1,lam=0.5,kappa=4.0,soft10"
+citeseer,gemma2_2B,45,"GLIDE, library = init+encoder",79.59,78.84,73.53,"a=0.5,lam=0.5,kappa=1.0,soft10"
+citeseer,gemma2_2B,45,"GLIDE, library = init+encoder+view",80.06,78.68,73.69,"a=0.1,lam=0.0,kappa=4.0,topk20"

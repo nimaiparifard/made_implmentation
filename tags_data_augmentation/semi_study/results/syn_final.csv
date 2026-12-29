@@ -1,0 +1,379 @@
+dataset,arm,variant,repeat,n_nodes,n_train,method,val,test,f1,generator,m_per_class,lam,edge_rule,n_syn,n_kept,n_total
+cora,base,none,0,2708,140,D1 uniform,85.4,84.86,83.15,base,0,1.0,hybrid,0,,
+cora,base,none,0,2708,140,D1 uniform (screened),85.4,84.86,83.15,base,0,1.0,hybrid,0,5.0,5.0
+cora,base,none,0,2708,140,D1 learnable,86.6,85.59,84.08,base,0,1.0,hybrid,0,,
+cora,base,none,0,2708,140,D2 uniform (S2+S4),81.2,83.61,82.28,base,0,1.0,hybrid,0,,
+cora,base,none,0,2708,140,D2 uniform (screened),84.2,84.19,82.69,base,0,1.0,hybrid,0,3.0,10.0
+cora,base,none,0,2708,140,D2 learnable (S2+S4),82.8,83.41,82.23,base,0,1.0,hybrid,0,,
+cora,base,none,0,2708,140,MAD-E uniform (68-member library),83.6,84.19,82.89,base,0,1.0,hybrid,0,,
+cora,base,none,0,2708,140,MAD-E (screened),85.4,85.69,84.18,base,0,1.0,hybrid,0,28.0,68.0
+cora,base,none,0,2708,140,mean single SAGE member,,83.386,,base,0,1.0,hybrid,0,,
+cora,base,none,1,2708,140,D1 uniform,85.0,85.4,83.66,base,0,1.0,hybrid,0,,
+cora,base,none,1,2708,140,D1 uniform (screened),85.0,85.4,83.66,base,0,1.0,hybrid,0,5.0,5.0
+cora,base,none,1,2708,140,D1 learnable,85.4,85.54,83.93,base,0,1.0,hybrid,0,,
+cora,base,none,1,2708,140,D2 uniform (S2+S4),82.4,83.56,82.11,base,0,1.0,hybrid,0,,
+cora,base,none,1,2708,140,D2 uniform (screened),82.4,83.9,82.48,base,0,1.0,hybrid,0,6.0,10.0
+cora,base,none,1,2708,140,D2 learnable (S2+S4),84.0,82.35,81.16,base,0,1.0,hybrid,0,,
+cora,base,none,1,2708,140,MAD-E uniform (68-member library),81.4,81.62,79.5,base,0,1.0,hybrid,0,,
+cora,base,none,1,2708,140,MAD-E (screened),86.6,85.25,83.47,base,0,1.0,hybrid,0,27.0,68.0
+cora,base,none,1,2708,140,mean single SAGE member,,83.152,,base,0,1.0,hybrid,0,,
+cora,base,none,2,2708,140,D1 uniform,86.8,84.24,82.25,base,0,1.0,hybrid,0,,
+cora,base,none,2,2708,140,D1 uniform (screened),86.8,84.24,82.25,base,0,1.0,hybrid,0,5.0,5.0
+cora,base,none,2,2708,140,D1 learnable,87.0,84.57,82.64,base,0,1.0,hybrid,0,,
+cora,base,none,2,2708,140,D2 uniform (S2+S4),80.8,83.37,81.96,base,0,1.0,hybrid,0,,
+cora,base,none,2,2708,140,D2 uniform (screened),81.4,82.11,80.55,base,0,1.0,hybrid,0,3.0,10.0
+cora,base,none,2,2708,140,D2 learnable (S2+S4),81.6,81.58,79.99,base,0,1.0,hybrid,0,,
+cora,base,none,2,2708,140,MAD-E uniform (68-member library),82.8,84.86,83.42,base,0,1.0,hybrid,0,,
+cora,base,none,2,2708,140,MAD-E (screened),87.4,85.11,83.35,base,0,1.0,hybrid,0,24.0,68.0
+cora,base,none,2,2708,140,mean single SAGE member,,83.51,,base,0,1.0,hybrid,0,,
+cora,syn,gaussian,0,2848,280,D1 uniform,84.8,84.67,82.96,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,0,2848,280,D1 uniform (screened),84.8,84.67,82.96,gaussian,20,0.5,hybrid,140,5.0,5.0
+cora,syn,gaussian,0,2848,280,D1 learnable,85.6,84.57,82.6,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,0,2848,280,D2 uniform (S2+S4),81.4,83.17,81.31,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,0,2848,280,D2 uniform (screened),81.4,83.46,81.75,gaussian,20,0.5,hybrid,140,6.0,10.0
+cora,syn,gaussian,0,2848,280,D2 learnable (S2+S4),83.8,83.12,80.99,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,0,2848,280,MAD-E uniform (68-member library),82.8,85.06,83.4,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,0,2848,280,MAD-E (screened),83.2,85.06,83.22,gaussian,20,0.5,hybrid,140,33.0,68.0
+cora,syn,gaussian,0,2848,280,mean single SAGE member,,83.452,,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,1,2848,280,D1 uniform,86.4,85.54,83.68,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,1,2848,280,D1 uniform (screened),86.4,85.54,83.68,gaussian,20,0.5,hybrid,140,5.0,5.0
+cora,syn,gaussian,1,2848,280,D1 learnable,86.4,85.35,83.47,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,1,2848,280,D2 uniform (S2+S4),80.6,83.46,81.81,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,1,2848,280,D2 uniform (screened),80.8,84.14,82.45,gaussian,20,0.5,hybrid,140,5.0,10.0
+cora,syn,gaussian,1,2848,280,D2 learnable (S2+S4),82.6,84.24,82.81,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,1,2848,280,MAD-E uniform (68-member library),81.2,83.08,81.01,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,1,2848,280,MAD-E (screened),83.4,85.2,83.62,gaussian,20,0.5,hybrid,140,27.0,68.0
+cora,syn,gaussian,1,2848,280,mean single SAGE member,,83.6,,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,2,2848,280,D1 uniform,86.2,84.62,82.79,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,2,2848,280,D1 uniform (screened),86.2,84.62,82.79,gaussian,20,0.5,hybrid,140,5.0,5.0
+cora,syn,gaussian,2,2848,280,D1 learnable,86.8,84.14,82.33,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,2,2848,280,D2 uniform (S2+S4),83.2,83.32,81.92,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,2,2848,280,D2 uniform (screened),83.2,83.27,81.87,gaussian,20,0.5,hybrid,140,8.0,10.0
+cora,syn,gaussian,2,2848,280,D2 learnable (S2+S4),85.0,81.09,79.81,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,2,2848,280,MAD-E uniform (68-member library),84.6,84.57,83.15,gaussian,20,0.5,hybrid,140,,
+cora,syn,gaussian,2,2848,280,MAD-E (screened),85.8,84.96,83.11,gaussian,20,0.5,hybrid,140,24.0,68.0
+cora,syn,gaussian,2,2848,280,mean single SAGE member,,83.048,,gaussian,20,0.5,hybrid,140,,
+cora,syn,gmm,0,2848,280,D1 uniform,85.4,85.59,83.64,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,0,2848,280,D1 uniform (screened),85.4,85.59,83.64,gmm,20,0.5,hybrid,140,5.0,5.0
+cora,syn,gmm,0,2848,280,D1 learnable,86.6,85.01,82.94,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,0,2848,280,D2 uniform (S2+S4),80.2,83.32,81.75,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,0,2848,280,D2 uniform (screened),82.0,82.79,80.75,gmm,20,0.5,hybrid,140,6.0,10.0
+cora,syn,gmm,0,2848,280,D2 learnable (S2+S4),81.6,83.27,81.41,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,0,2848,280,MAD-E uniform (68-member library),82.4,84.57,83.18,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,0,2848,280,MAD-E (screened),86.4,85.2,83.34,gmm,20,0.5,hybrid,140,29.0,68.0
+cora,syn,gmm,0,2848,280,mean single SAGE member,,83.588,,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,1,2848,280,D1 uniform,86.0,85.11,83.4,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,1,2848,280,D1 uniform (screened),86.0,85.11,83.4,gmm,20,0.5,hybrid,140,5.0,5.0
+cora,syn,gmm,1,2848,280,D1 learnable,86.4,84.77,82.8,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,1,2848,280,D2 uniform (S2+S4),80.6,83.27,81.69,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,1,2848,280,D2 uniform (screened),80.6,83.08,81.12,gmm,20,0.5,hybrid,140,5.0,10.0
+cora,syn,gmm,1,2848,280,D2 learnable (S2+S4),82.0,81.67,80.03,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,1,2848,280,MAD-E uniform (68-member library),80.6,82.69,80.52,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,1,2848,280,MAD-E (screened),86.4,85.15,83.33,gmm,20,0.5,hybrid,140,24.0,68.0
+cora,syn,gmm,1,2848,280,mean single SAGE member,,83.59,,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,2,2848,280,D1 uniform,86.2,85.44,83.65,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,2,2848,280,D1 uniform (screened),86.2,85.44,83.65,gmm,20,0.5,hybrid,140,5.0,5.0
+cora,syn,gmm,2,2848,280,D1 learnable,87.2,85.15,83.25,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,2,2848,280,D2 uniform (S2+S4),81.6,82.64,81.34,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,2,2848,280,D2 uniform (screened),82.8,83.75,81.85,gmm,20,0.5,hybrid,140,3.0,10.0
+cora,syn,gmm,2,2848,280,D2 learnable (S2+S4),83.6,82.79,80.74,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,2,2848,280,MAD-E uniform (68-member library),83.4,84.14,82.82,gmm,20,0.5,hybrid,140,,
+cora,syn,gmm,2,2848,280,MAD-E (screened),86.2,85.3,83.39,gmm,20,0.5,hybrid,140,27.0,68.0
+cora,syn,gmm,2,2848,280,mean single SAGE member,,83.89,,gmm,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,0,2848,280,D1 uniform,86.2,84.82,82.78,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,0,2848,280,D1 uniform (screened),86.2,84.82,82.78,kmeans_gauss,20,0.5,hybrid,140,5.0,5.0
+cora,syn,kmeans_gauss,0,2848,280,D1 learnable,86.6,84.82,82.8,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,0,2848,280,D2 uniform (S2+S4),82.2,83.95,82.12,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,0,2848,280,D2 uniform (screened),83.0,84.33,82.42,kmeans_gauss,20,0.5,hybrid,140,4.0,10.0
+cora,syn,kmeans_gauss,0,2848,280,D2 learnable (S2+S4),83.4,83.32,81.41,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,0,2848,280,MAD-E uniform (68-member library),83.8,84.91,83.25,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,0,2848,280,MAD-E (screened),86.0,85.25,83.43,kmeans_gauss,20,0.5,hybrid,140,23.0,68.0
+cora,syn,kmeans_gauss,0,2848,280,mean single SAGE member,,83.02799999999999,,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,1,2848,280,D1 uniform,84.2,84.57,82.9,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,1,2848,280,D1 uniform (screened),84.2,84.57,82.9,kmeans_gauss,20,0.5,hybrid,140,5.0,5.0
+cora,syn,kmeans_gauss,1,2848,280,D1 learnable,85.4,82.64,80.93,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,1,2848,280,D2 uniform (S2+S4),81.4,82.59,81.25,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,1,2848,280,D2 uniform (screened),81.0,82.54,81.15,kmeans_gauss,20,0.5,hybrid,140,7.0,10.0
+cora,syn,kmeans_gauss,1,2848,280,D2 learnable (S2+S4),83.0,83.12,81.32,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,1,2848,280,MAD-E uniform (68-member library),79.8,81.33,79.4,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,1,2848,280,MAD-E (screened),86.4,84.91,83.08,kmeans_gauss,20,0.5,hybrid,140,19.0,68.0
+cora,syn,kmeans_gauss,1,2848,280,mean single SAGE member,,83.01599999999999,,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,2,2848,280,D1 uniform,87.0,84.86,82.94,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,2,2848,280,D1 uniform (screened),87.0,84.86,82.94,kmeans_gauss,20,0.5,hybrid,140,5.0,5.0
+cora,syn,kmeans_gauss,2,2848,280,D1 learnable,87.2,84.86,82.98,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,2,2848,280,D2 uniform (S2+S4),82.6,82.16,80.75,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,2,2848,280,D2 uniform (screened),82.8,82.54,81.1,kmeans_gauss,20,0.5,hybrid,140,6.0,10.0
+cora,syn,kmeans_gauss,2,2848,280,D2 learnable (S2+S4),83.2,81.82,80.54,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,2,2848,280,MAD-E uniform (68-member library),84.6,84.04,82.58,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,kmeans_gauss,2,2848,280,MAD-E (screened),87.6,85.35,83.5,kmeans_gauss,20,0.5,hybrid,140,21.0,68.0
+cora,syn,kmeans_gauss,2,2848,280,mean single SAGE member,,83.744,,kmeans_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,0,2848,280,D1 uniform,85.0,84.82,82.81,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,0,2848,280,D1 uniform (screened),85.0,84.82,82.81,agglo_gauss,20,0.5,hybrid,140,5.0,5.0
+cora,syn,agglo_gauss,0,2848,280,D1 learnable,86.2,84.19,82.12,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,0,2848,280,D2 uniform (S2+S4),80.8,81.87,80.41,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,0,2848,280,D2 uniform (screened),81.4,82.11,80.53,agglo_gauss,20,0.5,hybrid,140,5.0,10.0
+cora,syn,agglo_gauss,0,2848,280,D2 learnable (S2+S4),83.2,82.45,80.61,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,0,2848,280,MAD-E uniform (68-member library),82.2,83.41,81.82,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,0,2848,280,MAD-E (screened),86.6,85.01,82.95,agglo_gauss,20,0.5,hybrid,140,24.0,68.0
+cora,syn,agglo_gauss,0,2848,280,mean single SAGE member,,83.046,,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,1,2848,280,D1 uniform,85.8,85.06,83.12,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,1,2848,280,D1 uniform (screened),85.8,85.06,83.12,agglo_gauss,20,0.5,hybrid,140,5.0,5.0
+cora,syn,agglo_gauss,1,2848,280,D1 learnable,86.4,84.77,83.14,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,1,2848,280,D2 uniform (S2+S4),80.6,82.69,81.42,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,1,2848,280,D2 uniform (screened),82.4,82.83,81.11,agglo_gauss,20,0.5,hybrid,140,4.0,10.0
+cora,syn,agglo_gauss,1,2848,280,D2 learnable (S2+S4),83.2,82.54,80.75,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,1,2848,280,MAD-E uniform (68-member library),81.4,82.35,80.53,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,1,2848,280,MAD-E (screened),86.4,85.15,83.26,agglo_gauss,20,0.5,hybrid,140,23.0,68.0
+cora,syn,agglo_gauss,1,2848,280,mean single SAGE member,,83.238,,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,2,2848,280,D1 uniform,86.2,84.43,82.61,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,2,2848,280,D1 uniform (screened),86.2,84.43,82.61,agglo_gauss,20,0.5,hybrid,140,5.0,5.0
+cora,syn,agglo_gauss,2,2848,280,D1 learnable,87.8,84.43,82.67,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,2,2848,280,D2 uniform (S2+S4),83.6,83.27,82.13,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,2,2848,280,D2 uniform (screened),84.2,83.75,82.27,agglo_gauss,20,0.5,hybrid,140,5.0,10.0
+cora,syn,agglo_gauss,2,2848,280,D2 learnable (S2+S4),85.2,84.48,82.89,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,2,2848,280,MAD-E uniform (68-member library),85.2,84.48,83.25,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,agglo_gauss,2,2848,280,MAD-E (screened),84.8,84.28,82.72,agglo_gauss,20,0.5,hybrid,140,26.0,68.0
+cora,syn,agglo_gauss,2,2848,280,mean single SAGE member,,83.308,,agglo_gauss,20,0.5,hybrid,140,,
+cora,syn,smote,0,2848,280,D1 uniform,84.6,84.62,83.01,smote,20,0.5,hybrid,140,,
+cora,syn,smote,0,2848,280,D1 uniform (screened),84.6,84.62,83.01,smote,20,0.5,hybrid,140,5.0,5.0
+cora,syn,smote,0,2848,280,D1 learnable,85.4,84.57,83.17,smote,20,0.5,hybrid,140,,
+cora,syn,smote,0,2848,280,D2 uniform (S2+S4),80.4,83.17,82.02,smote,20,0.5,hybrid,140,,
+cora,syn,smote,0,2848,280,D2 uniform (screened),81.0,83.17,81.84,smote,20,0.5,hybrid,140,3.0,10.0
+cora,syn,smote,0,2848,280,D2 learnable (S2+S4),81.4,81.77,80.28,smote,20,0.5,hybrid,140,,
+cora,syn,smote,0,2848,280,MAD-E uniform (68-member library),83.0,84.53,83.24,smote,20,0.5,hybrid,140,,
+cora,syn,smote,0,2848,280,MAD-E (screened),85.8,84.96,83.1,smote,20,0.5,hybrid,140,26.0,68.0
+cora,syn,smote,0,2848,280,mean single SAGE member,,83.056,,smote,20,0.5,hybrid,140,,
+cora,syn,smote,1,2848,280,D1 uniform,84.6,86.12,84.62,smote,20,0.5,hybrid,140,,
+cora,syn,smote,1,2848,280,D1 uniform (screened),84.6,86.12,84.62,smote,20,0.5,hybrid,140,5.0,5.0
+cora,syn,smote,1,2848,280,D1 learnable,86.2,85.11,83.42,smote,20,0.5,hybrid,140,,
+cora,syn,smote,1,2848,280,D2 uniform (S2+S4),81.0,83.46,82.38,smote,20,0.5,hybrid,140,,
+cora,syn,smote,1,2848,280,D2 uniform (screened),80.6,83.12,81.96,smote,20,0.5,hybrid,140,7.0,10.0
+cora,syn,smote,1,2848,280,D2 learnable (S2+S4),82.2,82.74,81.5,smote,20,0.5,hybrid,140,,
+cora,syn,smote,1,2848,280,MAD-E uniform (68-member library),80.2,82.01,80.07,smote,20,0.5,hybrid,140,,
+cora,syn,smote,1,2848,280,MAD-E (screened),85.8,85.74,83.88,smote,20,0.5,hybrid,140,31.0,68.0
+cora,syn,smote,1,2848,280,mean single SAGE member,,84.382,,smote,20,0.5,hybrid,140,,
+cora,syn,smote,2,2848,280,D1 uniform,85.8,84.86,83.01,smote,20,0.5,hybrid,140,,
+cora,syn,smote,2,2848,280,D1 uniform (screened),85.8,84.86,83.01,smote,20,0.5,hybrid,140,5.0,5.0
+cora,syn,smote,2,2848,280,D1 learnable,87.0,84.57,82.86,smote,20,0.5,hybrid,140,,
+cora,syn,smote,2,2848,280,D2 uniform (S2+S4),82.2,83.03,81.87,smote,20,0.5,hybrid,140,,
+cora,syn,smote,2,2848,280,D2 uniform (screened),81.4,83.22,82.13,smote,20,0.5,hybrid,140,5.0,10.0
+cora,syn,smote,2,2848,280,D2 learnable (S2+S4),83.2,82.69,81.09,smote,20,0.5,hybrid,140,,
+cora,syn,smote,2,2848,280,MAD-E uniform (68-member library),83.2,84.82,83.61,smote,20,0.5,hybrid,140,,
+cora,syn,smote,2,2848,280,MAD-E (screened),86.4,85.15,83.43,smote,20,0.5,hybrid,140,29.0,68.0
+cora,syn,smote,2,2848,280,mean single SAGE member,,83.714,,smote,20,0.5,hybrid,140,,
+cora,syn,kde,0,2848,280,D1 uniform,85.6,85.25,83.45,kde,20,0.5,hybrid,140,,
+cora,syn,kde,0,2848,280,D1 uniform (screened),85.6,85.25,83.45,kde,20,0.5,hybrid,140,5.0,5.0
+cora,syn,kde,0,2848,280,D1 learnable,86.2,85.2,83.49,kde,20,0.5,hybrid,140,,
+cora,syn,kde,0,2848,280,D2 uniform (S2+S4),82.2,82.98,81.43,kde,20,0.5,hybrid,140,,
+cora,syn,kde,0,2848,280,D2 uniform (screened),82.0,82.88,81.22,kde,20,0.5,hybrid,140,7.0,10.0
+cora,syn,kde,0,2848,280,D2 learnable (S2+S4),83.2,83.56,81.71,kde,20,0.5,hybrid,140,,
+cora,syn,kde,0,2848,280,MAD-E uniform (68-member library),82.8,83.85,82.36,kde,20,0.5,hybrid,140,,
+cora,syn,kde,0,2848,280,MAD-E (screened),86.2,85.4,83.43,kde,20,0.5,hybrid,140,25.0,68.0
+cora,syn,kde,0,2848,280,mean single SAGE member,,84.15,,kde,20,0.5,hybrid,140,,
+cora,syn,kde,1,2848,280,D1 uniform,85.2,85.06,83.53,kde,20,0.5,hybrid,140,,
+cora,syn,kde,1,2848,280,D1 uniform (screened),85.2,85.06,83.53,kde,20,0.5,hybrid,140,5.0,5.0
+cora,syn,kde,1,2848,280,D1 learnable,87.4,85.01,83.37,kde,20,0.5,hybrid,140,,
+cora,syn,kde,1,2848,280,D2 uniform (S2+S4),81.6,83.37,81.92,kde,20,0.5,hybrid,140,,
+cora,syn,kde,1,2848,280,D2 uniform (screened),82.6,83.66,81.88,kde,20,0.5,hybrid,140,4.0,10.0
+cora,syn,kde,1,2848,280,D2 learnable (S2+S4),82.6,82.4,80.89,kde,20,0.5,hybrid,140,,
+cora,syn,kde,1,2848,280,MAD-E uniform (68-member library),81.0,82.01,79.95,kde,20,0.5,hybrid,140,,
+cora,syn,kde,1,2848,280,MAD-E (screened),86.4,85.44,83.63,kde,20,0.5,hybrid,140,28.0,68.0
+cora,syn,kde,1,2848,280,mean single SAGE member,,83.51,,kde,20,0.5,hybrid,140,,
+cora,syn,kde,2,2848,280,D1 uniform,85.6,85.25,83.51,kde,20,0.5,hybrid,140,,
+cora,syn,kde,2,2848,280,D1 uniform (screened),85.6,85.25,83.51,kde,20,0.5,hybrid,140,5.0,5.0
+cora,syn,kde,2,2848,280,D1 learnable,87.0,84.62,82.93,kde,20,0.5,hybrid,140,,
+cora,syn,kde,2,2848,280,D2 uniform (S2+S4),82.2,83.7,82.03,kde,20,0.5,hybrid,140,,
+cora,syn,kde,2,2848,280,D2 uniform (screened),82.6,83.9,82.41,kde,20,0.5,hybrid,140,5.0,10.0
+cora,syn,kde,2,2848,280,D2 learnable (S2+S4),83.6,82.5,80.77,kde,20,0.5,hybrid,140,,
+cora,syn,kde,2,2848,280,MAD-E uniform (68-member library),83.2,84.57,83.06,kde,20,0.5,hybrid,140,,
+cora,syn,kde,2,2848,280,MAD-E (screened),84.6,85.49,83.77,kde,20,0.5,hybrid,140,29.0,68.0
+cora,syn,kde,2,2848,280,mean single SAGE member,,83.384,,kde,20,0.5,hybrid,140,,
+citeseer,base,none,0,3186,120,D1 uniform,76.2,71.51,65.77,base,0,1.0,ep,0,,
+citeseer,base,none,0,3186,120,D1 uniform (screened),76.2,71.51,65.77,base,0,1.0,ep,0,5.0,5.0
+citeseer,base,none,0,3186,120,D1 learnable,76.0,71.36,65.66,base,0,1.0,ep,0,,
+citeseer,base,none,0,3186,120,D2 uniform (S2+S4),75.8,73.38,67.93,base,0,1.0,ep,0,,
+citeseer,base,none,0,3186,120,D2 uniform (screened),75.8,73.38,67.93,base,0,1.0,ep,0,9.0,10.0
+citeseer,base,none,0,3186,120,D2 learnable (S2+S4),76.2,71.67,67.42,base,0,1.0,ep,0,,
+citeseer,base,none,0,3186,120,MAD-E uniform (68-member library),76.2,72.92,67.3,base,0,1.0,ep,0,,
+citeseer,base,none,0,3186,120,MAD-E (screened),76.0,73.34,67.65,base,0,1.0,ep,0,45.0,68.0
+citeseer,base,none,0,3186,120,mean single SAGE member,,70.172,,base,0,1.0,ep,0,,
+citeseer,base,none,1,3186,120,D1 uniform,75.6,71.63,64.21,base,0,1.0,ep,0,,
+citeseer,base,none,1,3186,120,D1 uniform (screened),75.6,71.63,64.21,base,0,1.0,ep,0,5.0,5.0
+citeseer,base,none,1,3186,120,D1 learnable,76.2,71.75,65.22,base,0,1.0,ep,0,,
+citeseer,base,none,1,3186,120,D2 uniform (S2+S4),72.6,71.4,67.31,base,0,1.0,ep,0,,
+citeseer,base,none,1,3186,120,D2 uniform (screened),72.6,71.43,67.44,base,0,1.0,ep,0,8.0,10.0
+citeseer,base,none,1,3186,120,D2 learnable (S2+S4),75.8,70.89,67.27,base,0,1.0,ep,0,,
+citeseer,base,none,1,3186,120,MAD-E uniform (68-member library),74.0,72.17,67.4,base,0,1.0,ep,0,,
+citeseer,base,none,1,3186,120,MAD-E (screened),73.6,72.06,67.79,base,0,1.0,ep,0,43.0,68.0
+citeseer,base,none,1,3186,120,mean single SAGE member,,70.178,,base,0,1.0,ep,0,,
+citeseer,base,none,2,3186,120,D1 uniform,75.2,71.94,66.15,base,0,1.0,ep,0,,
+citeseer,base,none,2,3186,120,D1 uniform (screened),75.2,71.94,66.15,base,0,1.0,ep,0,5.0,5.0
+citeseer,base,none,2,3186,120,D1 learnable,77.2,71.36,66.91,base,0,1.0,ep,0,,
+citeseer,base,none,2,3186,120,D2 uniform (S2+S4),73.8,70.97,67.12,base,0,1.0,ep,0,,
+citeseer,base,none,2,3186,120,D2 uniform (screened),73.8,71.04,67.13,base,0,1.0,ep,0,9.0,10.0
+citeseer,base,none,2,3186,120,D2 learnable (S2+S4),76.0,70.89,65.58,base,0,1.0,ep,0,,
+citeseer,base,none,2,3186,120,MAD-E uniform (68-member library),73.2,69.6,65.62,base,0,1.0,ep,0,,
+citeseer,base,none,2,3186,120,MAD-E (screened),74.8,71.78,67.47,base,0,1.0,ep,0,44.0,68.0
+citeseer,base,none,2,3186,120,mean single SAGE member,,70.21000000000001,,base,0,1.0,ep,0,,
+citeseer,syn,gaussian,0,3306,240,D1 uniform,74.6,71.94,66.2,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,0,3306,240,D1 uniform (screened),74.6,71.94,66.2,gaussian,20,1.0,ep,120,5.0,5.0
+citeseer,syn,gaussian,0,3306,240,D1 learnable,75.8,71.9,66.46,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,0,3306,240,D2 uniform (S2+S4),74.6,72.84,65.56,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,0,3306,240,D2 uniform (screened),74.6,72.84,65.57,gaussian,20,1.0,ep,120,9.0,10.0
+citeseer,syn,gaussian,0,3306,240,D2 learnable (S2+S4),77.6,71.98,68.02,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,0,3306,240,MAD-E uniform (68-member library),77.0,73.34,66.2,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,0,3306,240,MAD-E (screened),75.8,73.27,66.01,gaussian,20,1.0,ep,120,36.0,68.0
+citeseer,syn,gaussian,0,3306,240,mean single SAGE member,,70.724,,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,1,3306,240,D1 uniform,77.0,72.72,66.13,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,1,3306,240,D1 uniform (screened),77.0,72.72,66.13,gaussian,20,1.0,ep,120,5.0,5.0
+citeseer,syn,gaussian,1,3306,240,D1 learnable,77.4,72.84,66.62,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,1,3306,240,D2 uniform (S2+S4),73.6,71.24,67.37,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,1,3306,240,D2 uniform (screened),73.6,71.24,67.37,gaussian,20,1.0,ep,120,9.0,10.0
+citeseer,syn,gaussian,1,3306,240,D2 learnable (S2+S4),75.0,69.29,65.15,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,1,3306,240,MAD-E uniform (68-member library),73.8,72.17,67.88,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,1,3306,240,MAD-E (screened),74.6,71.9,67.47,gaussian,20,1.0,ep,120,34.0,68.0
+citeseer,syn,gaussian,1,3306,240,mean single SAGE member,,71.51,,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,2,3306,240,D1 uniform,74.8,71.43,64.73,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,2,3306,240,D1 uniform (screened),74.8,71.43,64.73,gaussian,20,1.0,ep,120,5.0,5.0
+citeseer,syn,gaussian,2,3306,240,D1 learnable,76.0,71.4,64.92,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,2,3306,240,D2 uniform (S2+S4),70.4,70.42,67.0,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,2,3306,240,D2 uniform (screened),72.8,72.21,68.15,gaussian,20,1.0,ep,120,9.0,10.0
+citeseer,syn,gaussian,2,3306,240,D2 learnable (S2+S4),77.0,70.11,64.6,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,2,3306,240,MAD-E uniform (68-member library),70.2,68.63,65.55,gaussian,20,1.0,ep,120,,
+citeseer,syn,gaussian,2,3306,240,MAD-E (screened),74.2,72.76,68.28,gaussian,20,1.0,ep,120,41.0,68.0
+citeseer,syn,gaussian,2,3306,240,mean single SAGE member,,70.786,,gaussian,20,1.0,ep,120,,
+citeseer,syn,gmm,0,3306,240,D1 uniform,74.8,72.84,67.75,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,0,3306,240,D1 uniform (screened),74.8,72.84,67.75,gmm,20,0.5,ep,120,5.0,5.0
+citeseer,syn,gmm,0,3306,240,D1 learnable,75.4,72.02,67.26,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,0,3306,240,D2 uniform (S2+S4),74.6,71.9,63.62,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,0,3306,240,D2 uniform (screened),75.0,71.9,63.62,gmm,20,0.5,ep,120,9.0,10.0
+citeseer,syn,gmm,0,3306,240,D2 learnable (S2+S4),77.2,72.25,64.39,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,0,3306,240,MAD-E uniform (68-member library),76.8,73.46,65.84,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,0,3306,240,MAD-E (screened),76.0,72.99,64.6,gmm,20,0.5,ep,120,38.0,68.0
+citeseer,syn,gmm,0,3306,240,mean single SAGE member,,71.37,,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,1,3306,240,D1 uniform,76.4,72.92,66.02,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,1,3306,240,D1 uniform (screened),76.4,72.92,66.02,gmm,20,0.5,ep,120,5.0,5.0
+citeseer,syn,gmm,1,3306,240,D1 learnable,76.8,73.11,66.26,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,1,3306,240,D2 uniform (S2+S4),75.0,71.82,68.29,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,1,3306,240,D2 uniform (screened),74.8,71.82,68.29,gmm,20,0.5,ep,120,9.0,10.0
+citeseer,syn,gmm,1,3306,240,D2 learnable (S2+S4),76.2,71.98,66.25,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,1,3306,240,MAD-E uniform (68-member library),74.2,73.11,68.82,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,1,3306,240,MAD-E (screened),75.0,72.84,68.76,gmm,20,0.5,ep,120,42.0,68.0
+citeseer,syn,gmm,1,3306,240,mean single SAGE member,,71.396,,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,2,3306,240,D1 uniform,74.6,71.82,65.52,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,2,3306,240,D1 uniform (screened),74.6,71.82,65.52,gmm,20,0.5,ep,120,5.0,5.0
+citeseer,syn,gmm,2,3306,240,D1 learnable,75.6,71.67,65.22,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,2,3306,240,D2 uniform (S2+S4),74.2,70.42,66.64,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,2,3306,240,D2 uniform (screened),75.2,71.98,67.88,gmm,20,0.5,ep,120,9.0,10.0
+citeseer,syn,gmm,2,3306,240,D2 learnable (S2+S4),75.6,71.51,67.28,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,2,3306,240,MAD-E uniform (68-member library),73.8,71.04,67.19,gmm,20,0.5,ep,120,,
+citeseer,syn,gmm,2,3306,240,MAD-E (screened),76.8,72.68,68.27,gmm,20,0.5,ep,120,44.0,68.0
+citeseer,syn,gmm,2,3306,240,mean single SAGE member,,70.60799999999999,,gmm,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,0,3306,240,D1 uniform,76.0,72.88,66.27,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,0,3306,240,D1 uniform (screened),76.0,72.88,66.27,kmeans_gauss,20,0.5,ep,120,5.0,5.0
+citeseer,syn,kmeans_gauss,0,3306,240,D1 learnable,76.0,72.92,66.21,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,0,3306,240,D2 uniform (S2+S4),75.0,72.37,64.28,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,0,3306,240,D2 uniform (screened),75.0,72.37,64.29,kmeans_gauss,20,0.5,ep,120,9.0,10.0
+citeseer,syn,kmeans_gauss,0,3306,240,D2 learnable (S2+S4),76.6,72.21,64.24,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,0,3306,240,MAD-E uniform (68-member library),75.4,73.19,65.86,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,0,3306,240,MAD-E (screened),76.4,72.92,64.67,kmeans_gauss,20,0.5,ep,120,32.0,68.0
+citeseer,syn,kmeans_gauss,0,3306,240,mean single SAGE member,,71.27799999999999,,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,1,3306,240,D1 uniform,76.8,72.95,66.19,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,1,3306,240,D1 uniform (screened),76.8,72.95,66.19,kmeans_gauss,20,0.5,ep,120,5.0,5.0
+citeseer,syn,kmeans_gauss,1,3306,240,D1 learnable,77.0,73.03,65.68,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,1,3306,240,D2 uniform (S2+S4),74.4,72.45,67.96,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,1,3306,240,D2 uniform (screened),74.4,72.45,67.96,kmeans_gauss,20,0.5,ep,120,9.0,10.0
+citeseer,syn,kmeans_gauss,1,3306,240,D2 learnable (S2+S4),76.0,73.42,68.9,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,1,3306,240,MAD-E uniform (68-member library),75.2,72.95,67.91,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,1,3306,240,MAD-E (screened),74.8,72.8,68.04,kmeans_gauss,20,0.5,ep,120,35.0,68.0
+citeseer,syn,kmeans_gauss,1,3306,240,mean single SAGE member,,71.756,,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,2,3306,240,D1 uniform,75.8,72.17,65.5,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,2,3306,240,D1 uniform (screened),75.8,72.17,65.5,kmeans_gauss,20,0.5,ep,120,5.0,5.0
+citeseer,syn,kmeans_gauss,2,3306,240,D1 learnable,75.8,71.43,66.07,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,2,3306,240,D2 uniform (S2+S4),72.0,70.19,66.47,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,2,3306,240,D2 uniform (screened),74.4,71.86,67.69,kmeans_gauss,20,0.5,ep,120,9.0,10.0
+citeseer,syn,kmeans_gauss,2,3306,240,D2 learnable (S2+S4),77.0,72.72,67.45,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,2,3306,240,MAD-E uniform (68-member library),70.4,66.8,63.84,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,kmeans_gauss,2,3306,240,MAD-E (screened),74.8,72.45,68.22,kmeans_gauss,20,0.5,ep,120,37.0,68.0
+citeseer,syn,kmeans_gauss,2,3306,240,mean single SAGE member,,70.548,,kmeans_gauss,20,0.5,ep,120,,
+citeseer,syn,agglo_gauss,0,3306,240,D1 uniform,75.2,73.19,64.65,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,0,3306,240,D1 uniform (screened),75.2,73.19,64.65,agglo_gauss,20,1.0,ep,120,5.0,5.0
+citeseer,syn,agglo_gauss,0,3306,240,D1 learnable,76.4,73.07,64.57,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,0,3306,240,D2 uniform (S2+S4),74.2,72.06,62.87,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,0,3306,240,D2 uniform (screened),74.2,72.21,63.02,agglo_gauss,20,1.0,ep,120,8.0,10.0
+citeseer,syn,agglo_gauss,0,3306,240,D2 learnable (S2+S4),77.8,72.02,65.92,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,0,3306,240,MAD-E uniform (68-member library),76.2,73.3,65.08,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,0,3306,240,MAD-E (screened),75.4,73.27,64.22,agglo_gauss,20,1.0,ep,120,41.0,68.0
+citeseer,syn,agglo_gauss,0,3306,240,mean single SAGE member,,70.958,,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,1,3306,240,D1 uniform,76.0,73.42,65.09,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,1,3306,240,D1 uniform (screened),76.0,73.42,65.09,agglo_gauss,20,1.0,ep,120,5.0,5.0
+citeseer,syn,agglo_gauss,1,3306,240,D1 learnable,77.2,73.34,65.78,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,1,3306,240,D2 uniform (S2+S4),72.4,71.51,67.75,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,1,3306,240,D2 uniform (screened),73.2,72.45,68.15,agglo_gauss,20,1.0,ep,120,7.0,10.0
+citeseer,syn,agglo_gauss,1,3306,240,D2 learnable (S2+S4),76.2,72.37,67.41,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,1,3306,240,MAD-E uniform (68-member library),72.6,72.68,68.3,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,1,3306,240,MAD-E (screened),75.6,73.85,68.95,agglo_gauss,20,1.0,ep,120,30.0,68.0
+citeseer,syn,agglo_gauss,1,3306,240,mean single SAGE member,,71.44200000000001,,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,2,3306,240,D1 uniform,75.6,72.88,66.03,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,2,3306,240,D1 uniform (screened),75.6,72.88,66.03,agglo_gauss,20,1.0,ep,120,5.0,5.0
+citeseer,syn,agglo_gauss,2,3306,240,D1 learnable,76.2,73.19,66.67,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,2,3306,240,D2 uniform (S2+S4),73.6,69.95,66.08,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,2,3306,240,D2 uniform (screened),75.8,72.37,68.05,agglo_gauss,20,1.0,ep,120,8.0,10.0
+citeseer,syn,agglo_gauss,2,3306,240,D2 learnable (S2+S4),77.8,72.29,68.13,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,2,3306,240,MAD-E uniform (68-member library),72.0,66.13,63.04,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,agglo_gauss,2,3306,240,MAD-E (screened),76.6,72.72,68.22,agglo_gauss,20,1.0,ep,120,36.0,68.0
+citeseer,syn,agglo_gauss,2,3306,240,mean single SAGE member,,70.546,,agglo_gauss,20,1.0,ep,120,,
+citeseer,syn,smote,0,3306,240,D1 uniform,75.2,72.8,67.61,smote,20,0.5,ep,120,,
+citeseer,syn,smote,0,3306,240,D1 uniform (screened),75.2,72.8,67.61,smote,20,0.5,ep,120,5.0,5.0
+citeseer,syn,smote,0,3306,240,D1 learnable,75.4,72.68,67.04,smote,20,0.5,ep,120,,
+citeseer,syn,smote,0,3306,240,D2 uniform (S2+S4),75.2,73.54,68.42,smote,20,0.5,ep,120,,
+citeseer,syn,smote,0,3306,240,D2 uniform (screened),75.2,73.58,68.45,smote,20,0.5,ep,120,9.0,10.0
+citeseer,syn,smote,0,3306,240,D2 learnable (S2+S4),77.6,71.75,65.2,smote,20,0.5,ep,120,,
+citeseer,syn,smote,0,3306,240,MAD-E uniform (68-member library),77.2,73.19,67.6,smote,20,0.5,ep,120,,
+citeseer,syn,smote,0,3306,240,MAD-E (screened),76.2,74.05,68.87,smote,20,0.5,ep,120,46.0,68.0
+citeseer,syn,smote,0,3306,240,mean single SAGE member,,71.224,,smote,20,0.5,ep,120,,
+citeseer,syn,smote,1,3306,240,D1 uniform,76.6,73.19,65.74,smote,20,0.5,ep,120,,
+citeseer,syn,smote,1,3306,240,D1 uniform (screened),76.6,73.19,65.74,smote,20,0.5,ep,120,5.0,5.0
+citeseer,syn,smote,1,3306,240,D1 learnable,77.4,72.99,64.78,smote,20,0.5,ep,120,,
+citeseer,syn,smote,1,3306,240,D2 uniform (S2+S4),74.4,71.04,67.22,smote,20,0.5,ep,120,,
+citeseer,syn,smote,1,3306,240,D2 uniform (screened),74.4,71.04,67.22,smote,20,0.5,ep,120,9.0,10.0
+citeseer,syn,smote,1,3306,240,D2 learnable (S2+S4),75.6,70.81,66.55,smote,20,0.5,ep,120,,
+citeseer,syn,smote,1,3306,240,MAD-E uniform (68-member library),75.6,71.75,67.31,smote,20,0.5,ep,120,,
+citeseer,syn,smote,1,3306,240,MAD-E (screened),77.6,73.81,68.36,smote,20,0.5,ep,120,40.0,68.0
+citeseer,syn,smote,1,3306,240,mean single SAGE member,,72.168,,smote,20,0.5,ep,120,,
+citeseer,syn,smote,2,3306,240,D1 uniform,76.8,72.06,65.53,smote,20,0.5,ep,120,,
+citeseer,syn,smote,2,3306,240,D1 uniform (screened),76.8,72.06,65.53,smote,20,0.5,ep,120,5.0,5.0
+citeseer,syn,smote,2,3306,240,D1 learnable,77.2,72.06,65.25,smote,20,0.5,ep,120,,
+citeseer,syn,smote,2,3306,240,D2 uniform (S2+S4),72.2,69.88,66.71,smote,20,0.5,ep,120,,
+citeseer,syn,smote,2,3306,240,D2 uniform (screened),74.0,71.24,67.83,smote,20,0.5,ep,120,9.0,10.0
+citeseer,syn,smote,2,3306,240,D2 learnable (S2+S4),76.6,70.89,65.55,smote,20,0.5,ep,120,,
+citeseer,syn,smote,2,3306,240,MAD-E uniform (68-member library),71.6,67.77,65.07,smote,20,0.5,ep,120,,
+citeseer,syn,smote,2,3306,240,MAD-E (screened),74.8,71.75,68.27,smote,20,0.5,ep,120,37.0,68.0
+citeseer,syn,smote,2,3306,240,mean single SAGE member,,71.084,,smote,20,0.5,ep,120,,
+citeseer,syn,kde,0,3546,480,D1 uniform,76.4,72.8,65.42,kde,60,0.5,ep,360,,
+citeseer,syn,kde,0,3546,480,D1 uniform (screened),76.4,72.8,65.42,kde,60,0.5,ep,360,5.0,5.0
+citeseer,syn,kde,0,3546,480,D1 learnable,77.2,72.37,65.47,kde,60,0.5,ep,360,,
+citeseer,syn,kde,0,3546,480,D2 uniform (S2+S4),74.8,72.1,67.74,kde,60,0.5,ep,360,,
+citeseer,syn,kde,0,3546,480,D2 uniform (screened),74.8,72.17,67.8,kde,60,0.5,ep,360,9.0,10.0
+citeseer,syn,kde,0,3546,480,D2 learnable (S2+S4),77.4,72.37,64.45,kde,60,0.5,ep,360,,
+citeseer,syn,kde,0,3546,480,MAD-E uniform (68-member library),76.2,72.21,67.7,kde,60,0.5,ep,360,,
+citeseer,syn,kde,0,3546,480,MAD-E (screened),75.6,72.72,68.22,kde,60,0.5,ep,360,33.0,68.0
+citeseer,syn,kde,0,3546,480,mean single SAGE member,,71.16,,kde,60,0.5,ep,360,,
+citeseer,syn,kde,1,3546,480,D1 uniform,75.6,73.15,67.19,kde,60,0.5,ep,360,,
+citeseer,syn,kde,1,3546,480,D1 uniform (screened),75.6,73.15,67.19,kde,60,0.5,ep,360,5.0,5.0
+citeseer,syn,kde,1,3546,480,D1 learnable,76.4,72.95,67.47,kde,60,0.5,ep,360,,
+citeseer,syn,kde,1,3546,480,D2 uniform (S2+S4),72.6,71.01,67.87,kde,60,0.5,ep,360,,
+citeseer,syn,kde,1,3546,480,D2 uniform (screened),72.6,70.97,67.93,kde,60,0.5,ep,360,9.0,10.0
+citeseer,syn,kde,1,3546,480,D2 learnable (S2+S4),75.8,71.12,67.99,kde,60,0.5,ep,360,,
+citeseer,syn,kde,1,3546,480,MAD-E uniform (68-member library),74.8,72.29,68.56,kde,60,0.5,ep,360,,
+citeseer,syn,kde,1,3546,480,MAD-E (screened),74.8,72.1,68.66,kde,60,0.5,ep,360,41.0,68.0
+citeseer,syn,kde,1,3546,480,mean single SAGE member,,71.738,,kde,60,0.5,ep,360,,
+citeseer,syn,kde,2,3546,480,D1 uniform,75.4,71.98,66.33,kde,60,0.5,ep,360,,
+citeseer,syn,kde,2,3546,480,D1 uniform (screened),75.4,71.98,66.33,kde,60,0.5,ep,360,5.0,5.0
+citeseer,syn,kde,2,3546,480,D1 learnable,76.2,72.14,66.9,kde,60,0.5,ep,360,,
+citeseer,syn,kde,2,3546,480,D2 uniform (S2+S4),71.4,70.46,66.67,kde,60,0.5,ep,360,,
+citeseer,syn,kde,2,3546,480,D2 uniform (screened),73.0,72.06,67.88,kde,60,0.5,ep,360,9.0,10.0
+citeseer,syn,kde,2,3546,480,D2 learnable (S2+S4),76.0,71.55,67.08,kde,60,0.5,ep,360,,
+citeseer,syn,kde,2,3546,480,MAD-E uniform (68-member library),69.6,68.78,65.26,kde,60,0.5,ep,360,,
+citeseer,syn,kde,2,3546,480,MAD-E (screened),74.2,72.21,67.74,kde,60,0.5,ep,360,40.0,68.0
+citeseer,syn,kde,2,3546,480,mean single SAGE member,,70.7,,kde,60,0.5,ep,360,,

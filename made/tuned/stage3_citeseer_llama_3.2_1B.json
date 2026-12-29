@@ -1,0 +1,146 @@
+{
+ "best": {
+  "detector": "hybrid",
+  "alpha": 0.5,
+  "p": 0.0
+ },
+ "val": 78.09125,
+ "grid": [
+  {
+   "detector": "none",
+   "alpha": NaN,
+   "p": 0.0,
+   "val": 78.09125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 5.0,
+   "val": 77.9325
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 5.0,
+   "val": 77.875
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 5.0,
+   "val": 77.87375
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 5.0,
+   "val": 77.81562500000001
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 5.0,
+   "val": 77.805625
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 10.0,
+   "val": 77.7275
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 10.0,
+   "val": 77.726875
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 10.0,
+   "val": 77.658125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 10.0,
+   "val": 77.570625
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 20.0,
+   "val": 77.404375
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 20.0,
+   "val": 77.40375
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 10.0,
+   "val": 77.364375
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 20.0,
+   "val": 77.236875
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 20.0,
+   "val": 77.216875
+  },
+  {
+   "detector": "cosine",
+   "alpha": 0.0,
+   "p": 30.0,
+   "val": 77.15875
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 20.0,
+   "val": 77.09875
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.5,
+   "p": 30.0,
+   "val": 76.99125000000001
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.25,
+   "p": 30.0,
+   "val": 76.923125
+  },
+  {
+   "detector": "hybrid",
+   "alpha": 0.75,
+   "p": 30.0,
+   "val": 76.90375
+  },
+  {
+   "detector": "structure",
+   "alpha": 1.0,
+   "p": 30.0,
+   "val": 76.854375
+  }
+ ],
+ "noises": [
+  "none",
+  "random:0.2"
+ ],
+ "seeds": [
+  42,
+  43,
+  44,
+  45
+ ]
+}

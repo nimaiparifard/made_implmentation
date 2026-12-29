@@ -1,0 +1,11 @@
+{
+ "computer": {
+  "cfg": "cos cos>0.7 ep>0.7 k=5",
+  "edge_rule": "cos",
+  "cos_thr": 0.7,
+  "ep_thr": 0.7,
+  "top_k": 5,
+  "val": 80.68,
+  "test": 80.86
+ }
+}

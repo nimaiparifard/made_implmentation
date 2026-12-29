@@ -1,0 +1,97 @@
+dataset,llm,seed,method,val,test,f1,cfg
+cora,smollm2_1.7B,42,D1 uniform,89.3,89.11,87.88,
+cora,smollm2_1.7B,42,D1 learnable,90.41,89.3,88.27,
+cora,smollm2_1.7B,42,library uniform (68),90.59,88.01,85.71,
+cora,smollm2_1.7B,42,global top-k by val,91.33,88.01,85.88,k=20
+cora,smollm2_1.7B,42,Caruana selection,88.56,88.01,85.77,
+cora,smollm2_1.7B,42,oracle (any member right),,97.97047972679138,,
+cora,smollm2_1.7B,42,"GLIDE (all axes, graph+feature)",91.88,88.01,85.69,"a=0.1,lam=1.0,kappa=4.0,topk8"
+cora,smollm2_1.7B,42,GLIDE graph-only region,91.88,88.01,85.69,"a=0.1,lam=1.0,kappa=4.0,topk8"
+cora,smollm2_1.7B,42,KNORA-like feature-only region,91.14,87.45,85.36,"a=0.1,lam=0.0,kappa=4.0,topk20"
+cora,smollm2_1.7B,42,"GLIDE, library = init only",90.04,87.82,86.17,"a=0.1,lam=0.0,kappa=0.25,topk2"
+cora,smollm2_1.7B,42,"GLIDE, library = init+encoder",90.96,88.19,86.62,"a=0.1,lam=0.5,kappa=4.0,topk3"
+cora,smollm2_1.7B,42,"GLIDE, library = init+encoder+view",92.07,87.82,85.77,"a=0.3,lam=1.0,kappa=4.0,topk3"
+cora,smollm2_1.7B,43,D1 uniform,91.88,88.01,86.64,
+cora,smollm2_1.7B,43,D1 learnable,92.62,87.27,85.62,
+cora,smollm2_1.7B,43,library uniform (68),93.17,87.82,86.35,
+cora,smollm2_1.7B,43,global top-k by val,93.54,88.01,86.76,k=20
+cora,smollm2_1.7B,43,Caruana selection,92.25,88.01,86.32,
+cora,smollm2_1.7B,43,oracle (any member right),,97.78597950935364,,
+cora,smollm2_1.7B,43,"GLIDE (all axes, graph+feature)",94.28,87.82,86.51,"a=0.1,lam=0.5,kappa=4.0,topk20"
+cora,smollm2_1.7B,43,GLIDE graph-only region,93.91,88.19,87.04,"a=0.3,lam=1.0,kappa=4.0,topk20"
+cora,smollm2_1.7B,43,KNORA-like feature-only region,94.1,87.27,85.6,"a=0.1,lam=0.0,kappa=0.25,topk3"
+cora,smollm2_1.7B,43,"GLIDE, library = init only",92.99,86.9,85.02,"a=0.1,lam=0.5,kappa=0.25,topk2"
+cora,smollm2_1.7B,43,"GLIDE, library = init+encoder",93.54,87.82,86.44,"a=0.5,lam=1.0,kappa=1.0,soft30"
+cora,smollm2_1.7B,43,"GLIDE, library = init+encoder+view",93.91,88.01,86.72,"a=0.5,lam=0.5,kappa=0.25,soft10"
+cora,smollm2_1.7B,44,D1 uniform,90.96,88.19,87.1,
+cora,smollm2_1.7B,44,D1 learnable,91.7,87.08,85.68,
+cora,smollm2_1.7B,44,library uniform (68),91.7,88.75,87.65,
+cora,smollm2_1.7B,44,global top-k by val,92.62,88.75,87.49,k=5
+cora,smollm2_1.7B,44,Caruana selection,91.33,89.67,88.65,
+cora,smollm2_1.7B,44,oracle (any member right),,97.23247289657593,,
+cora,smollm2_1.7B,44,"GLIDE (all axes, graph+feature)",93.17,89.48,88.66,"a=0.1,lam=0.0,kappa=4.0,topk3"
+cora,smollm2_1.7B,44,GLIDE graph-only region,92.62,89.11,87.83,"a=0.1,lam=1.0,kappa=4.0,topk3"
+cora,smollm2_1.7B,44,KNORA-like feature-only region,93.17,89.48,88.66,"a=0.1,lam=0.0,kappa=4.0,topk3"
+cora,smollm2_1.7B,44,"GLIDE, library = init only",91.33,87.64,86.4,"a=0.3,lam=1.0,kappa=1.0,topk2"
+cora,smollm2_1.7B,44,"GLIDE, library = init+encoder",91.33,88.75,87.53,"a=0.1,lam=0.0,kappa=0.25,soft10"
+cora,smollm2_1.7B,44,"GLIDE, library = init+encoder+view",92.8,88.93,87.67,"a=0.1,lam=1.0,kappa=4.0,topk8"
+cora,smollm2_1.7B,45,D1 uniform,90.59,89.85,88.29,
+cora,smollm2_1.7B,45,D1 learnable,91.51,90.04,88.43,
+cora,smollm2_1.7B,45,library uniform (68),90.59,91.33,90.1,
+cora,smollm2_1.7B,45,global top-k by val,92.44,90.22,89.0,k=5
+cora,smollm2_1.7B,45,Caruana selection,92.44,88.75,87.18,
+cora,smollm2_1.7B,45,oracle (any member right),,97.41697311401367,,
+cora,smollm2_1.7B,45,"GLIDE (all axes, graph+feature)",92.44,90.22,89.09,"a=0.3,lam=1.0,kappa=1.0,topk3"
+cora,smollm2_1.7B,45,GLIDE graph-only region,92.44,90.22,89.09,"a=0.3,lam=1.0,kappa=1.0,topk3"
+cora,smollm2_1.7B,45,KNORA-like feature-only region,92.25,90.22,88.88,"a=0.1,lam=0.0,kappa=0.25,topk8"
+cora,smollm2_1.7B,45,"GLIDE, library = init only",91.14,90.22,88.78,"a=0.1,lam=1.0,kappa=1.0,topk3"
+cora,smollm2_1.7B,45,"GLIDE, library = init+encoder",91.7,90.04,88.52,"a=0.3,lam=1.0,kappa=0.25,topk8"
+cora,smollm2_1.7B,45,"GLIDE, library = init+encoder+view",91.88,90.96,90.01,"a=0.3,lam=0.5,kappa=0.25,soft30"
+citeseer,smollm2_1.7B,42,D1 uniform,78.18,78.21,72.44,
+citeseer,smollm2_1.7B,42,D1 learnable,78.34,78.21,72.77,
+citeseer,smollm2_1.7B,42,library uniform (68),78.02,81.19,77.14,
+citeseer,smollm2_1.7B,42,global top-k by val,78.96,79.78,74.99,k=40
+citeseer,smollm2_1.7B,42,Caruana selection,76.77,79.62,75.2,
+citeseer,smollm2_1.7B,42,oracle (any member right),,93.26018691062927,,
+citeseer,smollm2_1.7B,42,"GLIDE (all axes, graph+feature)",79.75,80.56,75.98,"a=0.5,lam=0.5,kappa=4.0,topk3"
+citeseer,smollm2_1.7B,42,GLIDE graph-only region,79.12,81.35,76.47,"a=0.1,lam=1.0,kappa=4.0,topk3"
+citeseer,smollm2_1.7B,42,KNORA-like feature-only region,79.12,79.47,74.62,"a=0.1,lam=0.0,kappa=0.25,topk3"
+citeseer,smollm2_1.7B,42,"GLIDE, library = init only",78.34,78.21,72.11,"a=0.1,lam=0.5,kappa=4.0,soft10"
+citeseer,smollm2_1.7B,42,"GLIDE, library = init+encoder",78.49,80.25,75.32,"a=0.1,lam=0.0,kappa=0.25,soft10"
+citeseer,smollm2_1.7B,42,"GLIDE, library = init+encoder+view",78.65,80.41,75.73,"a=0.3,lam=1.0,kappa=0.25,topk20"
+citeseer,smollm2_1.7B,43,D1 uniform,80.38,76.8,72.67,
+citeseer,smollm2_1.7B,43,D1 learnable,80.85,76.96,72.48,
+citeseer,smollm2_1.7B,43,library uniform (68),79.59,75.71,67.45,
+citeseer,smollm2_1.7B,43,global top-k by val,81.48,77.59,73.2,k=10
+citeseer,smollm2_1.7B,43,Caruana selection,80.38,78.37,73.94,
+citeseer,smollm2_1.7B,43,oracle (any member right),,92.00626611709595,,
+citeseer,smollm2_1.7B,43,"GLIDE (all axes, graph+feature)",82.1,77.27,72.71,"a=0.3,lam=0.5,kappa=1.0,topk8"
+citeseer,smollm2_1.7B,43,GLIDE graph-only region,81.79,77.59,72.8,"a=0.1,lam=1.0,kappa=1.0,topk8"
+citeseer,smollm2_1.7B,43,KNORA-like feature-only region,81.63,77.12,72.26,"a=0.1,lam=0.0,kappa=0.25,soft30"
+citeseer,smollm2_1.7B,43,"GLIDE, library = init only",81.16,76.49,71.94,"a=0.5,lam=0.5,kappa=0.25,soft30"
+citeseer,smollm2_1.7B,43,"GLIDE, library = init+encoder",81.63,77.9,73.34,"a=0.1,lam=1.0,kappa=1.0,soft10"
+citeseer,smollm2_1.7B,43,"GLIDE, library = init+encoder+view",81.79,78.37,73.63,"a=0.1,lam=1.0,kappa=0.25,topk8"
+citeseer,smollm2_1.7B,44,D1 uniform,78.96,78.06,74.0,
+citeseer,smollm2_1.7B,44,D1 learnable,81.16,77.12,72.7,
+citeseer,smollm2_1.7B,44,library uniform (68),77.55,77.9,72.47,
+citeseer,smollm2_1.7B,44,global top-k by val,80.69,78.53,74.39,k=5
+citeseer,smollm2_1.7B,44,Caruana selection,80.22,78.21,73.25,
+citeseer,smollm2_1.7B,44,oracle (any member right),,93.26018691062927,,
+citeseer,smollm2_1.7B,44,"GLIDE (all axes, graph+feature)",81.0,78.68,74.48,"a=0.3,lam=1.0,kappa=1.0,topk3"
+citeseer,smollm2_1.7B,44,GLIDE graph-only region,81.0,78.68,74.48,"a=0.3,lam=1.0,kappa=1.0,topk3"
+citeseer,smollm2_1.7B,44,KNORA-like feature-only region,80.06,78.68,74.12,"a=0.1,lam=0.0,kappa=0.25,topk20"
+citeseer,smollm2_1.7B,44,"GLIDE, library = init only",80.22,78.06,73.3,"a=0.1,lam=0.5,kappa=0.25,soft30"
+citeseer,smollm2_1.7B,44,"GLIDE, library = init+encoder",81.16,78.53,74.35,"a=0.1,lam=0.0,kappa=1.0,topk20"
+citeseer,smollm2_1.7B,44,"GLIDE, library = init+encoder+view",80.85,77.9,74.3,"a=0.5,lam=1.0,kappa=0.25,topk3"
+citeseer,smollm2_1.7B,45,D1 uniform,78.65,78.21,73.38,
+citeseer,smollm2_1.7B,45,D1 learnable,79.43,77.12,71.85,
+citeseer,smollm2_1.7B,45,library uniform (68),78.02,80.25,75.06,
+citeseer,smollm2_1.7B,45,global top-k by val,78.96,78.68,74.37,k=40
+citeseer,smollm2_1.7B,45,Caruana selection,78.65,78.06,74.19,
+citeseer,smollm2_1.7B,45,oracle (any member right),,93.41692328453064,,
+citeseer,smollm2_1.7B,45,"GLIDE (all axes, graph+feature)",79.75,78.84,74.12,"a=0.5,lam=1.0,kappa=4.0,topk3"
+citeseer,smollm2_1.7B,45,GLIDE graph-only region,79.75,78.84,74.12,"a=0.5,lam=1.0,kappa=4.0,topk3"
+citeseer,smollm2_1.7B,45,KNORA-like feature-only region,79.12,79.0,73.8,"a=0.1,lam=0.0,kappa=0.25,soft10"
+citeseer,smollm2_1.7B,45,"GLIDE, library = init only",79.59,78.37,73.32,"a=0.1,lam=1.0,kappa=0.25,soft30"
+citeseer,smollm2_1.7B,45,"GLIDE, library = init+encoder",79.59,78.84,74.73,"a=0.1,lam=1.0,kappa=1.0,topk8"
+citeseer,smollm2_1.7B,45,"GLIDE, library = init+encoder+view",79.59,79.15,74.5,"a=0.1,lam=1.0,kappa=0.25,topk8"

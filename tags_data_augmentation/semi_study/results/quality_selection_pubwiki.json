@@ -1,0 +1,18 @@
+{
+ "pubmed": {
+  "cfg": "mode=smallloss|keep_frac=0.85|aug_lambda=1.0",
+  "val": 88.9,
+  "test": 87.07,
+  "mode": "smallloss",
+  "keep_frac": 0.85,
+  "aug_lambda": 1.0
+ },
+ "wikics": {
+  "cfg": "mode=flex|flex_T=0.9|aug_lambda=0.25",
+  "val": 85.445,
+  "test": 83.22,
+  "mode": "flex",
+  "flex_T": 0.9,
+  "aug_lambda": 0.25
+ }
+}

@@ -1,0 +1,33 @@
+dataset,seed,pool,n,val,test,min_member_test
+cora,42,D1,5,88.56,89.3,87.82
+cora,42,D1 filtered,5,88.56,89.3,87.82
+cora,42,ABTT2,5,88.75,89.67,88.01
+cora,42,ABTT2 filtered,5,88.75,89.67,88.01
+cora,43,D1,5,92.99,86.53,86.16
+cora,43,D1 filtered,5,92.99,86.53,86.16
+cora,43,ABTT2,5,92.44,86.16,85.79
+cora,43,ABTT2 filtered,5,92.44,86.16,85.79
+cora,44,D1,5,91.51,89.48,88.01
+cora,44,D1 filtered,5,91.51,89.48,88.01
+cora,44,ABTT2,5,90.41,88.38,86.9
+cora,44,ABTT2 filtered,5,90.41,88.38,86.9
+cora,45,D1,5,90.96,90.41,88.38
+cora,45,D1 filtered,5,90.96,90.41,88.38
+cora,45,ABTT2,5,89.11,89.11,85.98
+cora,45,ABTT2 filtered,5,89.11,89.11,85.98
+citeseer,42,D1,5,77.55,79.94,18.5
+citeseer,42,D1 filtered,4,76.92,80.88,78.37
+citeseer,42,ABTT2,5,73.94,78.06,66.93
+citeseer,42,ABTT2 filtered,5,73.94,78.06,66.93
+citeseer,43,D1,5,79.12,77.59,75.24
+citeseer,43,D1 filtered,5,79.12,77.59,75.24
+citeseer,43,ABTT2,5,76.61,75.55,69.59
+citeseer,43,ABTT2 filtered,5,76.61,75.55,69.59
+citeseer,44,D1,5,79.75,77.59,22.57
+citeseer,44,D1 filtered,4,80.22,77.27,76.8
+citeseer,44,ABTT2,5,77.24,77.59,62.07
+citeseer,44,ABTT2 filtered,4,76.14,77.59,72.73
+citeseer,45,D1,5,77.24,78.37,76.18
+citeseer,45,D1 filtered,5,77.24,78.37,76.18
+citeseer,45,ABTT2,5,76.92,75.71,70.38
+citeseer,45,ABTT2 filtered,5,76.92,75.71,70.38

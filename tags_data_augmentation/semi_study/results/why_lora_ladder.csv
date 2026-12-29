@@ -1,0 +1,361 @@
+dataset,lora_seed,init,setting,test,val
+cora,-1,pissa,base | public labels,74.90328550338745,71.60000205039978
+cora,-1,pissa,aug-adapter | public labels,71.51837348937988,67.40000247955322
+cora,-1,pissa,aug-adapter | public + pseudo labels,67.21469759941101,60.39999723434448
+cora,-1,pissa,aug-adapter | public + auditor labels,72.8723406791687,68.00000071525574
+cora,-1,pissa,aug-adapter | public + shuffled labels,47.19535708427429,45.60000002384186
+cora,-1,pissa,aug-adapter | public + random labels,45.55125832557678,48.19999933242798
+cora,-1,orthogonal,base | public labels,74.46808218955994,71.60000205039978
+cora,-1,orthogonal,aug-adapter | public labels,63.92650008201599,59.3999981880188
+cora,-1,orthogonal,aug-adapter | public + pseudo labels,60.78336834907532,54.00000214576721
+cora,-1,orthogonal,aug-adapter | public + auditor labels,67.40812659263611,61.400002241134644
+cora,-1,orthogonal,aug-adapter | public + shuffled labels,53.38491201400757,52.60000228881836
+cora,-1,orthogonal,aug-adapter | public + random labels,52.22437381744385,52.799999713897705
+cora,-1,gaussian,base | public labels,73.50096702575684,70.80000042915344
+cora,-1,gaussian,aug-adapter | public labels,67.84332394599915,63.999998569488525
+cora,-1,gaussian,aug-adapter | public + pseudo labels,64.55512642860413,59.79999899864197
+cora,-1,gaussian,aug-adapter | public + auditor labels,73.50096702575684,65.79999923706055
+cora,-1,gaussian,aug-adapter | public + shuffled labels,45.64796984195709,45.60000002384186
+cora,-1,gaussian,aug-adapter | public + random labels,49.564796686172485,50.199997425079346
+cora,-1,loftq,base | public labels,74.46808218955994,72.60000109672546
+cora,-1,loftq,aug-adapter | public labels,74.27465915679932,68.19999814033508
+cora,-1,loftq,aug-adapter | public + pseudo labels,67.6982581615448,61.19999885559082
+cora,-1,loftq,aug-adapter | public + auditor labels,78.14313173294067,73.19999933242798
+cora,-1,loftq,aug-adapter | public + shuffled labels,43.66537630558014,40.40000140666962
+cora,-1,loftq,aug-adapter | public + random labels,43.230172991752625,41.999998688697815
+cora,-1,eva,base | public labels,74.46808218955994,74.19999837875366
+cora,-1,eva,aug-adapter | public labels,75.19342303276062,70.80000042915344
+cora,-1,eva,aug-adapter | public + pseudo labels,69.5841372013092,63.200002908706665
+cora,-1,eva,aug-adapter | public + auditor labels,78.52997779846191,74.00000095367432
+cora,-1,eva,aug-adapter | public + shuffled labels,45.01934349536896,44.600000977516174
+cora,-1,eva,aug-adapter | public + random labels,46.32495045661926,43.20000112056732
+cora,43,pissa,base | public labels,71.47002220153809,67.79999732971191
+cora,43,pissa,aug-adapter | public labels,74.0812361240387,68.00000071525574
+cora,43,pissa,aug-adapter | public + pseudo labels,67.89168119430542,60.00000238418579
+cora,43,pissa,aug-adapter | public + auditor labels,74.61315393447876,68.00000071525574
+cora,43,pissa,aug-adapter | public + shuffled labels,40.37717580795288,34.99999940395355
+cora,43,pissa,aug-adapter | public + random labels,38.05609345436096,37.99999952316284
+cora,43,orthogonal,base | public labels,72.58220314979553,67.40000247955322
+cora,43,orthogonal,aug-adapter | public labels,67.89168119430542,62.40000128746033
+cora,43,orthogonal,aug-adapter | public + pseudo labels,64.07156586647034,56.599998474121094
+cora,43,orthogonal,aug-adapter | public + auditor labels,69.77756023406982,63.80000114440918
+cora,43,orthogonal,aug-adapter | public + shuffled labels,47.5338488817215,47.999998927116394
+cora,43,orthogonal,aug-adapter | public + random labels,46.71179950237274,44.600000977516174
+cora,43,gaussian,base | public labels,71.56673073768616,69.40000057220459
+cora,43,gaussian,aug-adapter | public labels,72.53385186195374,64.99999761581421
+cora,43,gaussian,aug-adapter | public + pseudo labels,67.16634631156921,58.60000252723694
+cora,43,gaussian,aug-adapter | public + auditor labels,73.45260977745056,66.79999828338623
+cora,43,gaussian,aug-adapter | public + shuffled labels,39.07156586647034,38.40000033378601
+cora,43,gaussian,aug-adapter | public + random labels,45.11605501174927,41.4000004529953
+cora,43,loftq,base | public labels,72.92069792747498,71.60000205039978
+cora,43,loftq,aug-adapter | public labels,74.56479668617249,70.59999704360962
+cora,43,loftq,aug-adapter | public + pseudo labels,68.27852725982666,61.000001430511475
+cora,43,loftq,aug-adapter | public + auditor labels,74.46808218955994,66.60000085830688
+cora,43,loftq,aug-adapter | public + shuffled labels,35.154739022254944,31.00000023841858
+cora,43,loftq,aug-adapter | public + random labels,35.58994233608246,37.20000088214874
+cora,43,eva,base | public labels,73.98452758789062,71.60000205039978
+cora,43,eva,aug-adapter | public labels,75.33848881721497,71.39999866485596
+cora,43,eva,aug-adapter | public + pseudo labels,68.08510422706604,60.600000619888306
+cora,43,eva,aug-adapter | public + auditor labels,78.62669229507446,75.40000081062317
+cora,43,eva,aug-adapter | public + shuffled labels,38.297873735427856,39.19999897480011
+cora,43,eva,aug-adapter | public + random labels,39.845260977745056,39.399999380111694
+cora,44,pissa,base | public labels,72.38878011703491,69.19999718666077
+cora,44,pissa,aug-adapter | public labels,72.72727489471436,68.80000233650208
+cora,44,pissa,aug-adapter | public + pseudo labels,68.42359900474548,60.00000238418579
+cora,44,pissa,aug-adapter | public + auditor labels,73.64603281021118,69.9999988079071
+cora,44,pissa,aug-adapter | public + shuffled labels,46.61508798599243,46.20000123977661
+cora,44,pissa,aug-adapter | public + random labels,45.30947804450989,44.80000138282776
+cora,44,orthogonal,base | public labels,72.34042286872864,70.20000219345093
+cora,44,orthogonal,aug-adapter | public labels,65.42553305625916,58.60000252723694
+cora,44,orthogonal,aug-adapter | public + pseudo labels,62.42746710777283,54.79999780654907
+cora,44,orthogonal,aug-adapter | public + auditor labels,69.48742866516113,63.200002908706665
+cora,44,orthogonal,aug-adapter | public + shuffled labels,46.32495045661926,46.00000083446503
+cora,44,orthogonal,aug-adapter | public + random labels,45.35783231258392,41.80000126361847
+cora,44,gaussian,base | public labels,71.9535768032074,71.20000123977661
+cora,44,gaussian,aug-adapter | public labels,67.64990091323853,63.200002908706665
+cora,44,gaussian,aug-adapter | public + pseudo labels,65.23211002349854,59.60000157356262
+cora,44,gaussian,aug-adapter | public + auditor labels,75.53191781044006,71.79999947547913
+cora,44,gaussian,aug-adapter | public + shuffled labels,49.03288185596466,45.60000002384186
+cora,44,gaussian,aug-adapter | public + random labels,44.24564838409424,41.80000126361847
+cora,44,loftq,base | public labels,73.40425252914429,71.20000123977661
+cora,44,loftq,aug-adapter | public labels,74.46808218955994,70.80000042915344
+cora,44,loftq,aug-adapter | public + pseudo labels,69.43907141685486,62.59999871253967
+cora,44,loftq,aug-adapter | public + auditor labels,74.95164275169373,69.80000138282776
+cora,44,loftq,aug-adapter | public + shuffled labels,42.746615409851074,39.59999978542328
+cora,44,loftq,aug-adapter | public + random labels,38.4429395198822,37.40000128746033
+cora,44,eva,base | public labels,73.21082949638367,71.79999947547913
+cora,44,eva,aug-adapter | public labels,75.33848881721497,69.80000138282776
+cora,44,eva,aug-adapter | public + pseudo labels,69.14893388748169,60.39999723434448
+cora,44,eva,aug-adapter | public + auditor labels,78.3365547657013,75.19999742507935
+cora,44,eva,aug-adapter | public + shuffled labels,44.92263197898865,41.200000047683716
+cora,44,eva,aug-adapter | public + random labels,41.102513670921326,39.80000019073486
+citeseer,-1,pissa,base | public labels,68.97895336151123,67.40000247955322
+citeseer,-1,pissa,aug-adapter | public labels,69.79734897613525,69.40000057220459
+citeseer,-1,pissa,aug-adapter | public + pseudo labels,67.65393614768982,66.20000004768372
+citeseer,-1,pissa,aug-adapter | public + auditor labels,68.82306933403015,69.59999799728394
+citeseer,-1,pissa,aug-adapter | public + shuffled labels,36.905691027641296,39.399999380111694
+citeseer,-1,pissa,aug-adapter | public + random labels,38.464537262916565,36.000001430511475
+citeseer,-1,orthogonal,base | public labels,67.96570420265198,66.39999747276306
+citeseer,-1,orthogonal,aug-adapter | public labels,68.82306933403015,66.60000085830688
+citeseer,-1,orthogonal,aug-adapter | public + pseudo labels,67.26422309875488,64.20000195503235
+citeseer,-1,orthogonal,aug-adapter | public + auditor labels,69.60249543190002,66.39999747276306
+citeseer,-1,orthogonal,aug-adapter | public + shuffled labels,43.21901798248291,45.80000042915344
+citeseer,-1,orthogonal,aug-adapter | public + random labels,45.83008587360382,46.00000083446503
+citeseer,-1,gaussian,base | public labels,67.61496663093567,63.40000033378601
+citeseer,-1,gaussian,aug-adapter | public labels,68.511301279068,65.6000018119812
+citeseer,-1,gaussian,aug-adapter | public + pseudo labels,66.60171747207642,66.60000085830688
+citeseer,-1,gaussian,aug-adapter | public + auditor labels,68.27747225761414,68.4000015258789
+citeseer,-1,gaussian,aug-adapter | public + shuffled labels,39.12704586982727,38.80000114440918
+citeseer,-1,gaussian,aug-adapter | public + random labels,37.061575055122375,39.80000019073486
+citeseer,-1,loftq,base | public labels,67.42010712623596,66.20000004768372
+citeseer,-1,loftq,aug-adapter | public labels,70.10911703109741,68.80000233650208
+citeseer,-1,loftq,aug-adapter | public + pseudo labels,67.69290566444397,66.39999747276306
+citeseer,-1,loftq,aug-adapter | public + auditor labels,68.55027079582214,68.4000015258789
+citeseer,-1,loftq,aug-adapter | public + shuffled labels,38.503506779670715,38.999998569488525
+citeseer,-1,loftq,aug-adapter | public + random labels,37.64614164829254,39.80000019073486
+citeseer,-1,eva,base | public labels,67.65393614768982,65.79999923706055
+citeseer,-1,eva,aug-adapter | public labels,70.84957361221313,70.20000219345093
+citeseer,-1,eva,aug-adapter | public + pseudo labels,68.16056370735168,67.00000166893005
+citeseer,-1,eva,aug-adapter | public + auditor labels,70.26500105857849,69.40000057220459
+citeseer,-1,eva,aug-adapter | public + shuffled labels,39.51675891876221,39.80000019073486
+citeseer,-1,eva,aug-adapter | public + random labels,42.32268035411835,43.00000071525574
+citeseer,43,pissa,base | public labels,67.7318811416626,65.20000100135803
+citeseer,43,pissa,aug-adapter | public labels,69.8363184928894,67.79999732971191
+citeseer,43,pissa,aug-adapter | public + pseudo labels,68.31644773483276,65.39999842643738
+citeseer,43,pissa,aug-adapter | public + auditor labels,67.61496663093567,66.00000262260437
+citeseer,43,pissa,aug-adapter | public + shuffled labels,39.945441484451294,40.20000100135803
+citeseer,43,pissa,aug-adapter | public + random labels,42.40062236785889,42.399999499320984
+citeseer,43,orthogonal,base | public labels,67.8098201751709,67.1999990940094
+citeseer,43,orthogonal,aug-adapter | public labels,68.66718530654907,67.79999732971191
+citeseer,43,orthogonal,aug-adapter | public + pseudo labels,67.30319857597351,65.20000100135803
+citeseer,43,orthogonal,aug-adapter | public + auditor labels,68.97895336151123,68.19999814033508
+citeseer,43,orthogonal,aug-adapter | public + shuffled labels,42.634451389312744,45.19999921321869
+citeseer,43,orthogonal,aug-adapter | public + random labels,51.48090124130249,51.80000066757202
+citeseer,43,gaussian,base | public labels,69.44661140441895,66.79999828338623
+citeseer,43,gaussian,aug-adapter | public labels,69.56352591514587,68.00000071525574
+citeseer,43,gaussian,aug-adapter | public + pseudo labels,66.60171747207642,66.20000004768372
+citeseer,43,gaussian,aug-adapter | public + auditor labels,67.14730858802795,68.4000015258789
+citeseer,43,gaussian,aug-adapter | public + shuffled labels,40.41309356689453,39.80000019073486
+citeseer,43,gaussian,aug-adapter | public + random labels,42.712393403053284,42.399999499320984
+citeseer,43,loftq,base | public labels,67.49805212020874,65.20000100135803
+citeseer,43,loftq,aug-adapter | public labels,71.74590826034546,70.20000219345093
+citeseer,43,loftq,aug-adapter | public + pseudo labels,68.62821578979492,68.00000071525574
+citeseer,43,loftq,aug-adapter | public + auditor labels,70.07014751434326,70.39999961853027
+citeseer,43,loftq,aug-adapter | public + shuffled labels,41.54325723648071,40.40000140666962
+citeseer,43,loftq,aug-adapter | public + random labels,43.10210347175598,44.80000138282776
+citeseer,43,eva,base | public labels,67.88776516914368,66.00000262260437
+citeseer,43,eva,aug-adapter | public labels,71.04442715644836,68.4000015258789
+citeseer,43,eva,aug-adapter | public + pseudo labels,68.0826187133789,67.1999990940094
+citeseer,43,eva,aug-adapter | public + auditor labels,70.4598605632782,71.39999866485596
+citeseer,43,eva,aug-adapter | public + shuffled labels,38.503506779670715,37.79999911785126
+citeseer,43,eva,aug-adapter | public + random labels,42.12782680988312,41.600000858306885
+citeseer,44,pissa,base | public labels,69.29072737693787,67.40000247955322
+citeseer,44,pissa,aug-adapter | public labels,69.40763592720032,69.40000057220459
+citeseer,44,pissa,aug-adapter | public + pseudo labels,68.00467371940613,67.00000166893005
+citeseer,44,pissa,aug-adapter | public + auditor labels,69.56352591514587,69.9999988079071
+citeseer,44,pissa,aug-adapter | public + shuffled labels,37.41231560707092,33.399999141693115
+citeseer,44,pissa,aug-adapter | public + random labels,40.53000807762146,35.40000021457672
+citeseer,44,orthogonal,base | public labels,39.867499470710754,38.199999928474426
+citeseer,44,orthogonal,aug-adapter | public labels,68.93998384475708,67.59999990463257
+citeseer,44,orthogonal,aug-adapter | public + pseudo labels,66.99142456054688,65.39999842643738
+citeseer,44,orthogonal,aug-adapter | public + auditor labels,68.511301279068,66.60000085830688
+citeseer,44,orthogonal,aug-adapter | public + shuffled labels,40.14029502868652,41.999998688697815
+citeseer,44,orthogonal,aug-adapter | public + random labels,39.945441484451294,40.20000100135803
+citeseer,44,gaussian,base | public labels,67.1083390712738,66.00000262260437
+citeseer,44,gaussian,aug-adapter | public labels,68.511301279068,65.6000018119812
+citeseer,44,gaussian,aug-adapter | public + pseudo labels,66.60171747207642,66.60000085830688
+citeseer,44,gaussian,aug-adapter | public + auditor labels,68.27747225761414,68.4000015258789
+citeseer,44,gaussian,aug-adapter | public + shuffled labels,39.20498788356781,38.80000114440918
+citeseer,44,gaussian,aug-adapter | public + random labels,37.9579097032547,39.19999897480011
+citeseer,44,loftq,base | public labels,67.8098201751709,65.6000018119812
+citeseer,44,loftq,aug-adapter | public labels,70.10911703109741,68.80000233650208
+citeseer,44,loftq,aug-adapter | public + pseudo labels,67.69290566444397,66.39999747276306
+citeseer,44,loftq,aug-adapter | public + auditor labels,68.55027079582214,68.4000015258789
+citeseer,44,loftq,aug-adapter | public + shuffled labels,37.52922713756561,35.19999980926514
+citeseer,44,loftq,aug-adapter | public + random labels,34.09976661205292,30.19999861717224
+citeseer,44,eva,base | public labels,67.53702163696289,65.20000100135803
+citeseer,44,eva,aug-adapter | public labels,70.84957361221313,70.20000219345093
+citeseer,44,eva,aug-adapter | public + pseudo labels,68.16056370735168,67.00000166893005
+citeseer,44,eva,aug-adapter | public + auditor labels,70.26500105857849,69.40000057220459
+citeseer,44,eva,aug-adapter | public + shuffled labels,38.77630531787872,40.79999923706055
+citeseer,44,eva,aug-adapter | public + random labels,37.33437359333038,37.20000088214874
+pubmed,-1,pissa,base | public labels,75.7738709449768,75.59999823570251
+pubmed,-1,pissa,aug-adapter | public labels,84.50697064399719,82.99999833106995
+pubmed,-1,pissa,aug-adapter | public + pseudo labels,82.71650075912476,80.40000200271606
+pubmed,-1,pissa,aug-adapter | public + auditor labels,83.67698788642883,81.80000185966492
+pubmed,-1,pissa,aug-adapter | public + shuffled labels,64.82747793197632,65.6000018119812
+pubmed,-1,pissa,aug-adapter | public + random labels,54.063791036605835,50.40000081062317
+pubmed,-1,orthogonal,base | public labels,71.78577184677124,69.80000138282776
+pubmed,-1,orthogonal,aug-adapter | public labels,84.52262878417969,85.00000238418579
+pubmed,-1,orthogonal,aug-adapter | public + pseudo labels,85.12293100357056,84.20000076293945
+pubmed,-1,orthogonal,aug-adapter | public + auditor labels,83.19151997566223,80.59999942779541
+pubmed,-1,orthogonal,aug-adapter | public + shuffled labels,66.39870405197144,69.9999988079071
+pubmed,-1,orthogonal,aug-adapter | public + random labels,58.338987827301025,56.599998474121094
+pubmed,-1,gaussian,base | public labels,74.43232536315918,75.0
+pubmed,-1,gaussian,aug-adapter | public labels,87.4667227268219,86.40000224113464
+pubmed,-1,gaussian,aug-adapter | public + pseudo labels,83.60912203788757,83.99999737739563
+pubmed,-1,gaussian,aug-adapter | public + auditor labels,83.59346389770508,80.40000200271606
+pubmed,-1,gaussian,aug-adapter | public + shuffled labels,63.762593269348145,67.00000166893005
+pubmed,-1,gaussian,aug-adapter | public + random labels,53.6983847618103,53.60000133514404
+pubmed,-1,loftq,base | public labels,75.95134973526001,75.99999904632568
+pubmed,-1,loftq,aug-adapter | public labels,82.08487629890442,78.39999794960022
+pubmed,-1,loftq,aug-adapter | public + pseudo labels,81.17137551307678,78.60000133514404
+pubmed,-1,loftq,aug-adapter | public + auditor labels,81.77689909934998,80.0000011920929
+pubmed,-1,loftq,aug-adapter | public + shuffled labels,56.470221281051636,54.00000214576721
+pubmed,-1,loftq,aug-adapter | public + random labels,52.06974148750305,50.40000081062317
+pubmed,-1,eva,base | public labels,76.11839175224304,75.19999742507935
+pubmed,-1,eva,aug-adapter | public labels,82.2780191898346,79.19999957084656
+pubmed,-1,eva,aug-adapter | public + pseudo labels,82.80001878738403,79.00000214576721
+pubmed,-1,eva,aug-adapter | public + auditor labels,83.2071840763092,81.80000185966492
+pubmed,-1,eva,aug-adapter | public + shuffled labels,57.80654549598694,56.80000185966492
+pubmed,-1,eva,aug-adapter | public + random labels,53.30166816711426,52.60000228881836
+pubmed,43,pissa,base | public labels,75.04828572273254,74.80000257492065
+pubmed,43,pissa,aug-adapter | public labels,86.75158023834229,86.40000224113464
+pubmed,43,pissa,aug-adapter | public + pseudo labels,84.81494784355164,84.20000076293945
+pubmed,43,pissa,aug-adapter | public + auditor labels,80.85294961929321,77.7999997138977
+pubmed,43,pissa,aug-adapter | public + shuffled labels,58.767032623291016,60.39999723434448
+pubmed,43,pissa,aug-adapter | public + random labels,66.55008792877197,64.99999761581421
+pubmed,43,orthogonal,base | public labels,70.16234397888184,70.80000042915344
+pubmed,43,orthogonal,aug-adapter | public labels,86.8768572807312,87.59999871253967
+pubmed,43,orthogonal,aug-adapter | public + pseudo labels,85.90593338012695,85.79999804496765
+pubmed,43,orthogonal,aug-adapter | public + auditor labels,85.43091416358948,83.39999914169312
+pubmed,43,orthogonal,aug-adapter | public + shuffled labels,59.77449417114258,61.59999966621399
+pubmed,43,orthogonal,aug-adapter | public + random labels,64.08623456954956,65.39999842643738
+pubmed,43,gaussian,base | public labels,75.8939266204834,74.59999918937683
+pubmed,43,gaussian,aug-adapter | public labels,85.4361355304718,86.40000224113464
+pubmed,43,gaussian,aug-adapter | public + pseudo labels,85.95813512802124,85.00000238418579
+pubmed,43,gaussian,aug-adapter | public + auditor labels,83.48384499549866,81.80000185966492
+pubmed,43,gaussian,aug-adapter | public + shuffled labels,60.4583203792572,62.59999871253967
+pubmed,43,gaussian,aug-adapter | public + random labels,68.14741492271423,69.9999988079071
+pubmed,43,loftq,base | public labels,76.01398825645447,75.40000081062317
+pubmed,43,loftq,aug-adapter | public labels,85.2534294128418,83.99999737739563
+pubmed,43,loftq,aug-adapter | public + pseudo labels,84.69489216804504,81.80000185966492
+pubmed,43,loftq,aug-adapter | public + auditor labels,82.42418169975281,81.80000185966492
+pubmed,43,loftq,aug-adapter | public + shuffled labels,57.6760470867157,57.8000009059906
+pubmed,43,loftq,aug-adapter | public + random labels,60.077255964279175,56.99999928474426
+pubmed,43,eva,base | public labels,76.00876688957214,75.0
+pubmed,43,eva,aug-adapter | public labels,84.89325046539307,83.79999995231628
+pubmed,43,eva,aug-adapter | public + pseudo labels,83.80748629570007,81.99999928474426
+pubmed,43,eva,aug-adapter | public + auditor labels,81.0304343700409,81.00000023841858
+pubmed,43,eva,aug-adapter | public + shuffled labels,59.02281403541565,58.799999952316284
+pubmed,43,eva,aug-adapter | public + random labels,58.568668365478516,57.40000009536743
+pubmed,44,pissa,base | public labels,75.99310874938965,74.40000176429749
+pubmed,44,pissa,aug-adapter | public labels,87.8425657749176,86.59999966621399
+pubmed,44,pissa,aug-adapter | public + pseudo labels,85.55097579956055,84.3999981880188
+pubmed,44,pissa,aug-adapter | public + auditor labels,82.87832140922546,81.80000185966492
+pubmed,44,pissa,aug-adapter | public + shuffled labels,61.30396127700806,57.8000009059906
+pubmed,44,pissa,aug-adapter | public + random labels,66.59184694290161,63.200002908706665
+pubmed,44,orthogonal,base | public labels,71.40992879867554,70.20000219345093
+pubmed,44,orthogonal,aug-adapter | public labels,85.51965355873108,85.6000006198883
+pubmed,44,orthogonal,aug-adapter | public + pseudo labels,84.22508835792542,82.8000009059906
+pubmed,44,orthogonal,aug-adapter | public + auditor labels,82.24669694900513,79.19999957084656
+pubmed,44,orthogonal,aug-adapter | public + shuffled labels,60.547059774398804,59.60000157356262
+pubmed,44,orthogonal,aug-adapter | public + random labels,67.68283247947693,66.20000004768372
+pubmed,44,gaussian,base | public labels,75.54419040679932,75.40000081062317
+pubmed,44,gaussian,aug-adapter | public labels,89.38769102096558,88.99999856948853
+pubmed,44,gaussian,aug-adapter | public + pseudo labels,87.41452097892761,86.40000224113464
+pubmed,44,gaussian,aug-adapter | public + auditor labels,84.24074649810791,81.40000104904175
+pubmed,44,gaussian,aug-adapter | public + shuffled labels,66.04374647140503,65.79999923706055
+pubmed,44,gaussian,aug-adapter | public + random labels,73.73284101486206,74.19999837875366
+pubmed,44,loftq,base | public labels,76.38983130455017,75.40000081062317
+pubmed,44,loftq,aug-adapter | public labels,84.6844494342804,83.39999914169312
+pubmed,44,loftq,aug-adapter | public + pseudo labels,83.77094268798828,81.80000185966492
+pubmed,44,loftq,aug-adapter | public + auditor labels,81.82387351989746,82.20000267028809
+pubmed,44,loftq,aug-adapter | public + shuffled labels,54.523152112960815,51.20000243186951
+pubmed,44,loftq,aug-adapter | public + random labels,59.84235405921936,53.39999794960022
+pubmed,44,eva,base | public labels,76.22278928756714,75.19999742507935
+pubmed,44,eva,aug-adapter | public labels,83.63000750541687,81.99999928474426
+pubmed,44,eva,aug-adapter | public + pseudo labels,82.49725699424744,79.79999780654907
+pubmed,44,eva,aug-adapter | public + auditor labels,81.34885430335999,81.40000104904175
+pubmed,44,eva,aug-adapter | public + shuffled labels,53.734928369522095,48.80000054836273
+pubmed,44,eva,aug-adapter | public + random labels,60.60447692871094,53.79999876022339
+wikics,-1,pissa,base | public labels,79.85291481018066,80.32786846160889
+wikics,-1,pissa,aug-adapter | public labels,80.28048276901245,80.61051368713379
+wikics,-1,pissa,aug-adapter | public + pseudo labels,78.8951575756073,79.59299087524414
+wikics,-1,pissa,aug-adapter | public + auditor labels,80.29758930206299,81.96721076965332
+wikics,-1,pissa,aug-adapter | public + shuffled labels,65.81152677536011,67.49575734138489
+wikics,-1,pissa,aug-adapter | public + random labels,63.0750834941864,65.51724076271057
+wikics,-1,orthogonal,base | public labels,79.73319888114929,80.2713394165039
+wikics,-1,orthogonal,aug-adapter | public labels,78.65571975708008,79.25381660461426
+wikics,-1,orthogonal,aug-adapter | public + pseudo labels,78.77544164657593,79.76257801055908
+wikics,-1,orthogonal,aug-adapter | public + auditor labels,79.56216931343079,81.28886222839355
+wikics,-1,orthogonal,aug-adapter | public + shuffled labels,72.51582145690918,73.54437708854675
+wikics,-1,orthogonal,aug-adapter | public + random labels,72.96048998832703,73.7139642238617
+wikics,-1,gaussian,base | public labels,79.8358142375946,80.32786846160889
+wikics,-1,gaussian,aug-adapter | public labels,81.23824000358582,81.40192031860352
+wikics,-1,gaussian,aug-adapter | public + pseudo labels,80.12655973434448,79.7060489654541
+wikics,-1,gaussian,aug-adapter | public + auditor labels,81.27244710922241,82.70209431648254
+wikics,-1,gaussian,aug-adapter | public + shuffled labels,68.99264454841614,69.86998319625854
+wikics,-1,gaussian,aug-adapter | public + random labels,68.05199384689331,68.8524603843689
+wikics,-1,loftq,base | public labels,80.4344117641449,81.06274604797363
+wikics,-1,loftq,aug-adapter | public labels,81.71712160110474,82.75862336158752
+wikics,-1,loftq,aug-adapter | public + pseudo labels,80.34889698028564,81.4584493637085
+wikics,-1,loftq,aug-adapter | public + auditor labels,81.2040388584137,82.8151524066925
+wikics,-1,loftq,aug-adapter | public + shuffled labels,65.76021909713745,67.83493757247925
+wikics,-1,loftq,aug-adapter | public + random labels,64.27227854728699,65.40418267250061
+wikics,-1,eva,base | public labels,80.28048276901245,80.72357177734375
+wikics,-1,eva,aug-adapter | public labels,80.9988021850586,81.91068172454834
+wikics,-1,eva,aug-adapter | public + pseudo labels,79.28852438926697,80.04522323608398
+wikics,-1,eva,aug-adapter | public + auditor labels,80.12655973434448,80.66704273223877
+wikics,-1,eva,aug-adapter | public + shuffled labels,62.886953353881836,63.93442749977112
+wikics,-1,eva,aug-adapter | public + random labels,60.0307822227478,62.012434005737305
+wikics,43,pissa,base | public labels,79.51086163520813,81.06274604797363
+wikics,43,pissa,aug-adapter | public labels,81.11852407455444,82.0237398147583
+wikics,43,pissa,aug-adapter | public + pseudo labels,79.8700213432312,81.23233318328857
+wikics,43,pissa,aug-adapter | public + auditor labels,82.17889666557312,82.92821049690247
+wikics,43,pissa,aug-adapter | public + shuffled labels,69.14657354354858,69.30469274520874
+wikics,43,pissa,aug-adapter | public + random labels,68.99264454841614,70.37874460220337
+wikics,43,orthogonal,base | public labels,80.4002046585083,81.1758041381836
+wikics,43,orthogonal,aug-adapter | public labels,79.8358142375946,81.51497840881348
+wikics,43,orthogonal,aug-adapter | public + pseudo labels,78.41628193855286,80.2713394165039
+wikics,43,orthogonal,aug-adapter | public + auditor labels,80.82777261734009,81.91068172454834
+wikics,43,orthogonal,aug-adapter | public + shuffled labels,69.36890482902527,71.33973836898804
+wikics,43,orthogonal,aug-adapter | public + random labels,69.62544918060303,71.50932550430298
+wikics,43,gaussian,base | public labels,79.15170192718506,80.04522323608398
+wikics,43,gaussian,aug-adapter | public labels,80.67384958267212,82.19332695007324
+wikics,43,gaussian,aug-adapter | public + pseudo labels,79.81870770454407,81.96721076965332
+wikics,43,gaussian,aug-adapter | public + auditor labels,81.47768378257751,82.5325071811676
+wikics,43,gaussian,aug-adapter | public + shuffled labels,71.21601104736328,72.97908663749695
+wikics,43,gaussian,aug-adapter | public + random labels,71.64357900619507,74.05313849449158
+wikics,43,loftq,base | public labels,79.20300960540771,80.10175228118896
+wikics,43,loftq,aug-adapter | public labels,81.32375478744507,81.91068172454834
+wikics,43,loftq,aug-adapter | public + pseudo labels,80.77646493911743,81.1758041381836
+wikics,43,loftq,aug-adapter | public + auditor labels,81.63160681724548,83.38044285774231
+wikics,43,loftq,aug-adapter | public + shuffled labels,66.35881662368774,67.72187948226929
+wikics,43,loftq,aug-adapter | public + random labels,65.55498838424683,67.6653504371643
+wikics,43,eva,base | public labels,79.30562496185303,80.66704273223877
+wikics,43,eva,aug-adapter | public labels,80.86197972297668,81.79762363433838
+wikics,43,eva,aug-adapter | public + pseudo labels,79.57926988601685,80.04522323608398
+wikics,43,eva,aug-adapter | public + auditor labels,80.29758930206299,81.96721076965332
+wikics,43,eva,aug-adapter | public + shuffled labels,63.930219411849976,63.651782274246216
+wikics,43,eva,aug-adapter | public + random labels,63.12639117240906,64.16054368019104
+wikics,44,pissa,base | public labels,79.16880249977112,79.25381660461426
+wikics,44,pissa,aug-adapter | public labels,81.88814520835876,82.8151524066925
+wikics,44,pissa,aug-adapter | public + pseudo labels,80.16076683998108,80.72357177734375
+wikics,44,pissa,aug-adapter | public + auditor labels,81.03300929069519,82.92821049690247
+wikics,44,pissa,aug-adapter | public + shuffled labels,66.2390947341919,67.60882139205933
+wikics,44,pissa,aug-adapter | public + random labels,65.50367474555969,67.38269925117493
+wikics,44,orthogonal,base | public labels,75.66273212432861,77.21876502037048
+wikics,44,orthogonal,aug-adapter | public labels,80.63964247703552,81.00621700286865
+wikics,44,orthogonal,aug-adapter | public + pseudo labels,79.25431728363037,80.61051368713379
+wikics,44,orthogonal,aug-adapter | public + auditor labels,81.11852407455444,82.19332695007324
+wikics,44,orthogonal,aug-adapter | public + shuffled labels,70.29245495796204,72.63991236686707
+wikics,44,orthogonal,aug-adapter | public + random labels,71.52385711669922,74.22272562980652
+wikics,44,gaussian,base | public labels,79.81870770454407,81.00621700286865
+wikics,44,gaussian,aug-adapter | public labels,80.81067204475403,82.3063850402832
+wikics,44,gaussian,aug-adapter | public + pseudo labels,79.92132902145386,81.23233318328857
+wikics,44,gaussian,aug-adapter | public + auditor labels,81.39216899871826,83.15432667732239
+wikics,44,gaussian,aug-adapter | public + shuffled labels,69.31759715080261,71.00056409835815
+wikics,44,gaussian,aug-adapter | public + random labels,69.88199353218079,70.77444791793823
+wikics,44,loftq,base | public labels,79.32273149490356,80.72357177734375
+wikics,44,loftq,aug-adapter | public labels,81.51188492774963,82.70209431648254
+wikics,44,loftq,aug-adapter | public + pseudo labels,80.65674901008606,80.49745559692383
+wikics,44,loftq,aug-adapter | public + auditor labels,81.54609203338623,83.38044285774231
+wikics,44,loftq,aug-adapter | public + shuffled labels,64.58012461662292,67.04352498054504
+wikics,44,loftq,aug-adapter | public + random labels,65.09320735931396,66.98699593544006
+wikics,44,eva,base | public labels,79.27142381668091,81.28886222839355
+wikics,44,eva,aug-adapter | public labels,80.84487915039062,82.41944313049316
+wikics,44,eva,aug-adapter | public + pseudo labels,79.76740002632141,81.1758041381836
+wikics,44,eva,aug-adapter | public + auditor labels,81.52899146080017,82.70209431648254
+wikics,44,eva,aug-adapter | public + shuffled labels,64.5459234714508,64.16054368019104
+wikics,44,eva,aug-adapter | public + random labels,63.46844434738159,65.85641503334045
